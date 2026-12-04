@@ -35,15 +35,16 @@ async function reserve(e,kind,limit){
 async function unique(e,key){
  const r=await run(e,"INSERT OR IGNORE INTO seen(key,ts) VALUES(?,?)",key,now());return r.meta.changes===1;
 }
-async function ai(e,question,history=[],mode="chat"){
- if(!await reserve(e,"ai",32))return null;
+async function ai(e,question,history=[],mode="chat",onUnavailable=()=>{}){
+ if(!await reserve(e,"ai",32)){onUnavailable("limit");return null}
  try{
  const prompt=mode==="news"?NEWS_PERSONA:mode==="transmission"?TRANSMISSION_PERSONA:PERSONA;
  const result=await e.AI.run(MODEL,{messages:[{role:"system",content:prompt},...history,{role:"user",content:trim(question,1200)}],max_tokens:150,temperature:mode==="news"?.45:.75});
  const output=trim(result.response,700);
- if(!output||/https?:\/\/|t\.me\/|seed phrase|private key|contract address:/i.test(output))return null;
+ if(!output){onUnavailable("empty");return null}
+ if(/https?:\/\/|t\.me\/|seed phrase|private key|contract address:/i.test(output)){onUnavailable("filtered");return null}
  return output;
- }catch{return null}
+ }catch{onUnavailable("unavailable");return null}
 }
 function unxml(s){return trim(s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,"$1").replace(/<[^>]*>/g," ").replace(/&(?:amp|lt|gt|quot|apos|#39|#8217|#8216|#8220|#8221);/g,m=>({"&amp;":"&","&lt;":"<","&gt;":">","&quot;":'"',"&apos;":"'","&#39;":"'","&#8217;":"’","&#8216;":"‘","&#8220;":"“","&#8221;":"”"}[m]||m)).replace(/\s+/g," "),260)}
 function field(item,tag){return unxml(item.match(new RegExp("<"+tag+"(?:\\s[^>]*)?>([\\s\\S]*?)</"+tag+">","i"))?.[1]||"")}
@@ -115,12 +116,23 @@ async function update(e,u){
  }
  if(!(isReply||mention||ask)||!txt)return;
  if(!await unique(e,"tg:"+u.update_id))return;
- if(!await unique(e,"reply:"+id+":"+Math.floor(now()/30)))return;
+ const signalNotice=async(message)=>{
+ if((await settings(e))?.active&&await unique(e,"notice:"+id+":"+Math.floor(now()/20)))await send(e,id,message,m.message_id);
+ };
+ if(!await unique(e,"reply-v4:"+id+":"+Math.floor(now()/8))){
+ await signalNotice("SIGNAL BUSY. Try again in a few seconds.");return;
+ }
  const query=trim(txt.replace(/^\/ask(?:@ContrabandAOWBot)?\s*/i,"").replace(/@ContrabandAOWBot/gi,""),500);
- if(!query)return;
+ if(!query){await signalNotice("Signal received. State your question.");return}
  const {results}=await e.DB.prepare("SELECT q,a FROM memory WHERE chat=? AND ts>? ORDER BY id DESC LIMIT 3").bind(id,now()-604800).all();
  const history=results.reverse().filter(x=>!/(?:facilitate communication|management of knowledge|provide information and context)/i.test(x.a)).flatMap(x=>[{role:"user",content:x.q},{role:"assistant",content:x.a}]);
- const answer=await ai(e,query,history);if(!answer||!(await settings(e))?.active)return;
+ let failure="";
+ const answer=await ai(e,query,history,"chat",reason=>{failure=reason});
+ if(!(await settings(e))?.active)return;
+ if(!answer){
+ const messages={limit:"DAILY SIGNAL LIMIT REACHED. Channel resets at midnight UTC.",filtered:"That response could not be transmitted. Try rephrasing the question.",empty:"No intelligible response received. Try again.",unavailable:"SIGNAL INTERRUPTED. Try again shortly."};
+ await signalNotice(messages[failure]||"SIGNAL INTERRUPTED. Try again shortly.");return;
+ }
  await send(e,id,answer,m.message_id);
  // Retain only short public group exchanges for seven days.
  await run(e,"INSERT INTO memory(ts,chat,q,a) VALUES(?,?,?,?)",now(),id,query,answer);
@@ -176,7 +188,7 @@ export default {
     const u=await req.json();if(!Number.isSafeInteger(u.update_id))return json({ok:false},400);
     ctx.waitUntil(update(e,u).catch(()=>console.warn("telegram update failed")));return json({ok:true});
    }
-   if(p==="/")return json({name:"CONTRABAND",service:"Agents of War",setup:"/setup",revision:"contraband-personality-v3"});
+   if(p==="/")return json({name:"CONTRABAND",service:"Agents of War",setup:"/setup",revision:"contraband-personality-v4"});
    return json({ok:false},404);
   }catch{return json({ok:false,error:"Operation failed. Check bindings, permissions and bot DM."},503)}
  },
