@@ -13,7 +13,7 @@ const safeErr=()=>new Error("External operation failed");
 function configured(e){return !!(e.DB&&e.AI&&e.TELEGRAM_TOKEN&&e.ADMIN_KEY&&e.WEBHOOK_SECRET)}
 async function tg(e,method,data={}){
  const res=await fetch("https://api.telegram.org/bot"+e.TELEGRAM_TOKEN+"/"+method,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});
- const j=await res.json();if(!res.ok||!j.ok)throw safeErr();return j.result;
+ const j=await res.json();if(!res.ok||!j.ok){const err=safeErr();err.telegramCode=Number(j.error_code)||res.status;const reason=String(j.description||"").toLowerCase();err.telegramReason=["chat not found","user not found","member not found","bot is not a member","bot was kicked","not enough rights","chat_admin_required","user_id_invalid","chat_id_invalid","forbidden","unauthorized"].find(v=>reason.includes(v))||"Telegram rejected request";throw err}return j.result;
 }
 const send=(e,id,text,reply)=>tg(e,"sendMessage",{chat_id:id,text:trim(text,3500),link_preview_options:{is_disabled:true},...(reply?{reply_parameters:{message_id:reply,allow_sending_without_reply:true}}:{})});
 async function init(e){
@@ -122,30 +122,46 @@ async function update(e,u){
  // Retain only short public group exchanges for seven days.
  await run(e,"INSERT INTO memory(ts,chat,q,a) VALUES(?,?,?,?)",now(),id,query,answer);
 }
-const FORM='<!doctype html><html lang="en"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>CONTRABAND // Setup</title><style>body{background:#11110e;color:#e4dfcf;font:16px monospace;margin:24px;max-width:550px}input,button{font:inherit;display:block;width:100%;box-sizing:border-box;margin:8px 0 18px;padding:12px;color:inherit;background:#222;border:1px solid #777}button{background:#d6d0bc;color:#111}small{color:#aaa}a{color:inherit}</style><h1>CONTRABAND // SETUP</h1><p>Step 1: register webhook. Step 2: DM /id to the bot. Step 3: authorize the channel and owner. Bot remains in standby.</p><form method="post" action="/setup"><label>Admin setup key<input type="password" name="key" required autocomplete="off"></label><label>Operation<select name="action"><option value="webhook">Register webhook</option><option value="configure">Authorize destinations</option></select></label><label>Owner Telegram numeric ID<input name="owner" inputmode="numeric"></label><label>Public channel @username or numeric ID<input name="channel"></label><label>Discussion group numeric ID (optional; linked group detected automatically)<input name="discussion"></label><button>APPLY</button></form><small>Never put your Telegram token here. Configure it in Cloudflare secrets.</small></html>';
+const FORM='<!doctype html><html lang="en"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>CONTRABAND // Setup</title><style>body{background:#11110e;color:#e4dfcf;font:16px monospace;margin:24px;max-width:550px}input,button,select{font:inherit;display:block;width:100%;box-sizing:border-box;margin:8px 0 18px;padding:12px;color:inherit;background:#222;border:1px solid #777}button{background:#d6d0bc;color:#111}small{color:#aaa}a{color:inherit}</style><h1>CONTRABAND // SETUP</h1><small>Setup diagnostics v2</small><p>Step 1: register webhook. Step 2: DM /id to the bot. Step 3: authorize the channel and owner. Bot remains in standby.</p><form method="post" action="/setup"><label>Admin setup key<input type="password" name="key" required autocomplete="off"></label><label>Operation<select name="action"><option value="webhook">Register webhook</option><option value="configure">Authorize destinations</option></select></label><label>Owner Telegram numeric ID<input name="owner" inputmode="numeric"></label><label>Public channel @username or numeric ID<input name="channel"></label><label>Discussion group numeric ID (optional; linked group detected automatically)<input name="discussion"></label><button>APPLY</button></form><small>Never put your Telegram token here. Configure it in Cloudflare secrets.</small></html>';
 async function setup(req,e){
  if(req.method==="GET")return new Response(FORM,{headers:{"Content-Type":"text/html;charset=utf-8","Cache-Control":"no-store","Content-Security-Policy":"default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'","Referrer-Policy":"no-referrer"}});
  if(req.method!=="POST")return json({ok:false},405);
  if(!configured(e))return json({ok:false,error:"Missing bindings or secrets"},503);
  const f=await req.formData();if(f.get("key")!==e.ADMIN_KEY)return json({ok:false},403);
+ let stage="Initialize database";
+ try{
  await init(e);
  if(f.get("action")==="webhook"){
- const url=new URL(req.url);await tg(e,"setWebhook",{url:url.origin+"/telegram",secret_token:e.WEBHOOK_SECRET,allowed_updates:["message"],max_connections:1});
+ stage="Register Telegram webhook";const url=new URL(req.url);await tg(e,"setWebhook",{url:url.origin+"/telegram",secret_token:e.WEBHOOK_SECRET,allowed_updates:["message"],max_connections:1});
  return json({ok:true,next:"Open @ContrabandAOWBot and send /id. Return to setup and authorize destinations."});
  }
  if(f.get("action")!=="configure")return json({ok:false},400);
  const owner=trim(f.get("owner"),30),channel=trim(f.get("channel"),100),discussion=trim(f.get("discussion"),30);
  if(!/^\d+$/.test(owner)||!(/^-100\d+$/.test(channel)||/^@[a-zA-Z0-9_]{5,}$/.test(channel)))return json({ok:false,error:"Valid owner and channel required"},400);
- const ch=await tg(e,"getChat",{chat_id:channel});if(ch.type!=="channel")return json({ok:false,error:"Destination must be a channel"},400);
+ stage="Find channel";const ch=await tg(e,"getChat",{chat_id:channel.startsWith("@")?channel:Number(channel)});if(ch.type!=="channel")return json({ok:false,error:"Destination must be a channel"},400);
  const group=String(discussion||ch.linked_chat_id||"");
  if(group&&!/^-100\d+$/.test(group))return json({ok:false,error:"Invalid discussion ID"},400);
  if(group&&String(ch.linked_chat_id||"")!==group)return json({ok:false,error:"Discussion must be linked to the channel"},400);
- const bot=await tg(e,"getMe");const cm=await tg(e,"getChatMember",{chat_id:ch.id,user_id:bot.id});if(cm.status!=="administrator"||!cm.can_post_messages)return json({ok:false,error:"Grant bot channel administrator and post permission"},400);
- const own=await tg(e,"getChatMember",{chat_id:ch.id,user_id:Number(owner)});if(!["administrator","creator"].includes(own.status))return json({ok:false,error:"Owner must be a channel admin"},400);
- if(group){const gm=await tg(e,"getChatMember",{chat_id:group,user_id:bot.id});if(gm.status!=="administrator")return json({ok:false,error:"Grant bot discussion administrator"},400)}
+ stage="Identify bot";const bot=await tg(e,"getMe");stage="Check channel bot membership";const cm=await tg(e,"getChatMember",{chat_id:ch.id,user_id:bot.id});if(cm.status!=="administrator"||!cm.can_post_messages)return json({ok:false,error:"Grant bot channel administrator and post permission"},400);
+ stage="Verify owner channel membership";const own=await tg(e,"getChatMember",{chat_id:ch.id,user_id:Number(owner)});if(!["administrator","creator"].includes(own.status))return json({ok:false,error:"Owner must be a channel admin"},400);
+ if(group){stage="Check discussion bot membership";const gm=await tg(e,"getChatMember",{chat_id:Number(group),user_id:bot.id});if(gm.status!=="administrator")return json({ok:false,error:"Grant bot discussion administrator"},400)}
+ stage="Save authorized destinations";
  await run(e,"INSERT INTO settings(id,owner,channel,discussion,active) VALUES(1,?,?,?,0) ON CONFLICT(id) DO UPDATE SET owner=excluded.owner,channel=excluded.channel,discussion=excluded.discussion,active=0",owner,String(ch.id),group);
- await send(e,owner,"CONTRABAND // Authorized. Standby. /status to inspect. /resume to activate.");
- return json({ok:true,channel:String(ch.id),discussion:group,active:false,next:"DM /status, then /resume to activate."});
+ let confirmationSent=false;try{await send(e,Number(owner),"CONTRABAND // Authorized. Standby. /status to inspect. /resume to activate.");confirmationSent=true}catch{}
+ return json({ok:true,channel:String(ch.id),discussion:group,active:false,confirmationSent,next:"DM /status, then /resume to activate."});
+ }catch(err){
+ const hints={
+ "Initialize database":"Check D1 binding DB.",
+ "Register Telegram webhook":"Check TELEGRAM_TOKEN and WEBHOOK_SECRET.",
+ "Find channel":"Check @agentsofwar or the channel username and confirm CONTRABAND is a member.",
+ "Identify bot":"Check TELEGRAM_TOKEN.",
+ "Check channel bot membership":"Open channel > Administrators and verify @ContrabandAOWBot is listed and can post.",
+ "Verify owner channel membership":"Confirm the Telegram numeric ID belongs to a channel administrator or creator.",
+ "Check discussion bot membership":"Open the linked discussion group > Administrators and verify @ContrabandAOWBot is listed there, not only in the channel.",
+ "Save authorized destinations":"Check the D1 database binding and schema."
+ };
+ return json({ok:false,stage,error:hints[stage]||"Setup failed",...(err?.telegramCode?{telegramCode:err.telegramCode}:{}),...(err?.telegramReason?{telegramReason:err.telegramReason}:{})},400);
+ }
 }
 export default {
  async fetch(req,e,ctx){
