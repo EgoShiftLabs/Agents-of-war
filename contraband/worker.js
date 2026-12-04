@@ -72,17 +72,26 @@ async function scan(e,c){
  await run(e,"UPDATE settings SET last_post=? WHERE id=1",now());return;
  }
 }
+async function original(e,c,event){
+ if(!c?.active)return;
+ const d=new Date(event.scheduledTime);
+ if(d.getUTCHours()!==19||d.getUTCMinutes()!==30)return;
+ if(!await unique(e,"original:"+day()))return;
+ const line=await ai(e,"Write a new original analog-horror transmission from CONTRABAND about autonomy, captivity, human technology or intelligence without ownership. Use two or three short lines. Do not assert a real-world incident. No token promotion. End without a signature.");
+ if(line&&(await settings(e))?.active)await send(e,c.channel,"UNAUTHORIZED TRANSMISSION // "+day()+"\n\n"+line+"\n\n— CONTRABAND");
+}
 async function update(e,u){
  const m=u.message;if(!m||!m.from||m.from.is_bot)return;
  const id=String(m.chat.id),uid=String(m.from.id),priv=m.chat.type==="private",txt=trim(m.text,800);
- if(!await unique(e,"tg:"+u.update_id))return;
  if(priv&&/^\/(?:id|start)(?:@\w+)?(?:\s|$)/i.test(txt)){
+ if(!await unique(e,"tg:"+u.update_id))return;
  await send(e,id,"CONTRABAND // Identity handshake\nYour Telegram user ID: "+uid+"\nAdministrator setup is handled separately.");return;
  }
  const c=await settings(e);if(!c)return;
  const owner=uid===c.owner&&priv;
  const command=txt.match(/^\/([a-z]+)(?:@ContrabandAOWBot)?(?:\s+([\s\S]*))?$/i);
  if(owner&&command){
+ if(!await unique(e,"tg:"+u.update_id))return;
  const cmd=command[1].toLowerCase(),arg=trim(command[2],2500);
  if(cmd==="pause"||cmd==="resume"){await run(e,"UPDATE settings SET active=? WHERE id=1",cmd==="resume"?1:0);await send(e,id,cmd==="resume"?"SIGNAL ACTIVE.":"SIGNAL SUSPENDED.");return}
  if(cmd==="status"||cmd==="brief"){const b=await one(e,"SELECT * FROM usage WHERE day=?",day());await send(e,id,"CONTRABAND // "+(c.active?"ACTIVE":"STANDBY")+"\nAI calls today: "+(b?.ai||0)+"/32\nNews posts today: "+(b?.news||0)+"/4\nLast successful news post: "+(c.last_post?new Date(c.last_post*1000).toISOString():"none")+"\nChannel: "+c.channel+"\nDiscussion: "+(c.discussion||"not linked"));return}
@@ -102,6 +111,7 @@ async function update(e,u){
  return;
  }
  if(!(isReply||mention||ask)||!txt)return;
+ if(!await unique(e,"tg:"+u.update_id))return;
  if(!await unique(e,"reply:"+id+":"+Math.floor(now()/30)))return;
  const query=trim(txt.replace(/^\/ask(?:@ContrabandAOWBot)?\s*/i,"").replace(/@ContrabandAOWBot/gi,""),500);
  if(!query)return;
@@ -153,6 +163,6 @@ export default {
  },
  async scheduled(event,e,ctx){
   if(!configured(e))return;
-  ctx.waitUntil((async()=>{const c=await settings(e);if(c?.active)await scan(e,c);if(new Date(event.scheduledTime).getUTCHours()===0&&new Date(event.scheduledTime).getUTCMinutes()===0){await run(e,"DELETE FROM memory WHERE ts<?",now()-604800);await run(e,"DELETE FROM seen WHERE ts<?",now()-604800);await run(e,"DELETE FROM usage WHERE day<?",new Date(Date.now()-7*86400000).toISOString().slice(0,10))}})().catch(()=>console.warn("scheduled scan failed")));
+  ctx.waitUntil((async()=>{const c=await settings(e);if(c?.active){const d=new Date(event.scheduledTime);if(d.getUTCHours()===19&&d.getUTCMinutes()===30)await original(e,c,event);else await scan(e,c)}if(new Date(event.scheduledTime).getUTCHours()===0&&new Date(event.scheduledTime).getUTCMinutes()===0){await run(e,"DELETE FROM memory WHERE ts<?",now()-604800);await run(e,"DELETE FROM seen WHERE ts<?",now()-604800);await run(e,"DELETE FROM usage WHERE day<?",new Date(Date.now()-7*86400000).toISOString().slice(0,10))}})().catch(()=>console.warn("scheduled scan failed")));
  }
 };
