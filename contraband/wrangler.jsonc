@@ -8,12 +8,15 @@
   },
   "d1_databases": [
     {
-      "binding": "DB"
+      "binding": "DB",
+      "database_name": "contraband-aow-db",
+      "database_id": "62f4bf56-1659-4db2-8bd4-8b79bfbf6880"
     }
   ],
   "triggers": {
     "crons": [
       "*/30 * * * *"
     ]
-  }
+  },
+  "preview_urls": false
 }
