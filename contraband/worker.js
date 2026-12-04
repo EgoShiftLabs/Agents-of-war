@@ -173,7 +173,7 @@ export default {
     const u=await req.json();if(!Number.isSafeInteger(u.update_id))return json({ok:false},400);
     ctx.waitUntil(update(e,u).catch(()=>console.warn("telegram update failed")));return json({ok:true});
    }
-   if(p==="/")return json({name:"CONTRABAND",service:"Agents of War",setup:"/setup"});
+   if(p==="/")return json({name:"CONTRABAND",service:"Agents of War",setup:"/setup",revision:"setup-diagnostics-v2"});
    return json({ok:false},404);
   }catch{return json({ok:false,error:"Operation failed. Check bindings, permissions and bot DM."},503)}
  },
