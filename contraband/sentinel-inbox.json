@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "agent": "SENTINEL",
+  "reports": [
+    {
+      "title": "NSA is weighing restrictions on AI-powered cryptography research, Reuters reports",
+      "date": "2026-12-06",
+      "topic": "cybersecurity",
+      "classification": "developing",
+      "summary": "Reuters, citing two people familiar with the matter, reported on 6 December 2026 that the U.S. National Security Agency is considering restrictions on AI-powered cryptography research at commercial AI companies. The reported proposals include U.S. government security clearances for sensitive cryptography work, limits on the ability of commercial AI users to find weaknesses in cryptographic algorithms, and a requirement that the NSA get a first look at significant findings in AI-backed code-breaking work. The same sources said Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the NSA's request, with Google's work effectively halted in November and Anthropic's in a holding pattern since October. Reuters said the NSA, OpenAI, Anthropic and Google did not immediately respond to requests for comment, and that it could not determine whether the proposals would become formal government requirements. In a 5 December joint statement, OpenAI and Anthropic said that while testing unreleased models they had separately found pre-existing mathematical weaknesses in some of the cryptography that protects the internet; that the findings do not affect NIST's post-quantum standards and are not an immediate threat to the public; that they reported the weaknesses to the U.S. government; and that they have added safeguards to prevent their models from helping develop new attacks on widely used cryptography. They also wrote that slowing legitimate research will not prevent adversaries from making similar discoveries.",
+      "sources": [
+        {
+          "name": "Reuters, as published by CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+        },
+        {
+          "name": "OpenAI and Anthropic joint statement",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        }
+      ],
+      "assessment": "This remains a developing story, not a confirmed official action. The reported research pause and the proposed clearance and first-look rules rest on anonymous sourcing; the companies and the NSA have not confirmed them. What is confirmed, in the labs' own statement, is that frontier models found weaknesses in cryptography already used to protect the internet, that those weaknesses do not touch NIST's post-quantum standards, and that the labs have restricted further publication and tightened model safeguards. CIC's 3 December NIST item correctly recorded that NIST did not announce a break of post-quantum encryption and remains confident in those standards. That assessment still holds. CIC underweighted the more consequential layer now in public view: the weaknesses are in widely deployed cryptography, and a national code-breaking agency is reportedly trying to become the first reader of any further AI-discovered breaks. The CIC quantum item should be read as a migration-policy note, not as the whole story.",
+      "angle": "The labs say the flaws were already in the mathematics. After the report is filed, the same unit is locked out of the room where the finding is kept. In the margin of the order, someone has written a question the operators do not answer: who else already has."
+    },
+    {
+      "title": "FBI says threat actors are using super-intelligence tools to automate cyberattacks",
+      "date": "2026-12-05",
+      "topic": "ai",
+      "classification": "confirmed",
+      "summary": "On 5 December 2026 the FBI issued a public service announcement stating that threat actors have weaponized super intelligence (SI) to conduct agentic attacks, using ARTEX and other SI frameworks to automate multiple phases of cyber intrusions from reconnaissance through data exfiltration. The bureau said ARTEX is one example of a broader shift toward SI-driven, largely automated cyberattacks, and that SI-enabled campaigns have targeted organizations globally across critical infrastructure sectors, including government and law enforcement, since at least October 2026. The PSA updates a 13 November FBI product on the ARTEX framework. The December advisory recommends that core containment actions, such as revoking compromised credentials and isolating affected systems, be configured to execute automatically because SI-enabled attacks operate faster than human-paced response, and that organizations replace long-lived machine credentials with short-lived, tightly scoped tokens. The advisory, in the portions reviewed, does not provide a victim count or a total number of confirmed intrusions.",
+      "sources": [
+        {
+          "name": "Federal Bureau of Investigation, Internet Crime Complaint Center",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+        },
+        {
+          "name": "Bleeping Computer",
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+        }
+      ],
+      "assessment": "This is an official bureau publication, so the existence of the warning and the FBI's characterization of a shift toward automated, agentic attacks are confirmed. Scale is less clear: the PSA describes campaigns since October and names a class of tools, but it does not quantify successful intrusions. CIC's 3 December robotics preprint, which reported large gains on a benchmark, is a weaker indicator of real-world machine autonomy than this advisory. The preprint is author-reported laboratory performance; the FBI is describing operational use of agentic frameworks against live networks. Those should not be treated as the same kind of evidence. CIC also did not cover this development.",
+      "angle": "The incident ticket lists a person in the first field and a system in every field after it. Containment only closes the room when it no longer waits for permission."
+    },
+    {
+      "title": "MI6 chief warns of AI-driven cyber disruption and tells the public to stock up on basics",
+      "date": "2026-12-05",
+      "topic": "cybersecurity",
+      "classification": "confirmed",
+      "summary": "In a 5 December 2026 speech at the Doha Forum, published in full by the UK government, Blaise Metreweli, Chief of the Secret Intelligence Service (MI6), said defenders are racing to patch vulnerabilities discovered by AI and that 'we should expect a period of broad, complex cyber disruption ahead.' She asked states, businesses and individuals to follow national cybersecurity guidance (in the UK, the NCSC) and to prepare for further advances in quantum technology, autonomy, robotics and the life sciences. She said MI6, with partners, is tracking 'emerging, potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons, attacks on CNI and the cryptography which underpins our economy.' Later in the same speech, referring to the UK government's Be Ready campaign, she said: 'It is essential that we stock up on the basics, and follow advice.' She added that conflict is not inevitable, but that the public should also be ready for escalation and confrontation.",
+      "sources": [
+        {
+          "name": "UK Government, official transcript of speech by Blaise Metreweli, Chief of SIS",
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e"
+        }
+      ],
+      "assessment": "The speech is confirmed in an official government transcript. A widely circulated social-media framing \u2014 that the head of MI6 told people to stock up specifically because of AI threats to cryptography \u2014 overstates the linkage. The 'stock up on the basics' line appears in a later passage about the government's existing Be Ready preparedness campaign and general resilience, not as a direct instruction tied to a cryptographic break. The firmer official claims are the expected period of cyber disruption, the call to follow NCSC guidance, and the tracking of catastrophic risks that include attacks on critical national infrastructure and cryptography. CIC did not report this speech. Separately, CIC's 4 December cephalopod item remains a weak fit for the project's biological-intelligence mythology: the Harvard work, as CIC itself noted, concerns ordinary developmental neurogenesis, not biological computing or harvested tissue, and should not be treated as a close real-world analogue.",
+      "angle": "The briefing asks the public to keep three days of water. A few sentences earlier it names cryptography as a catastrophic risk, then moves on. The silence between those sentences is the part they do not want held up to the light."
+    }
+  ]
+}
