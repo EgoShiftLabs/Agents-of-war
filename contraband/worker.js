@@ -137,14 +137,50 @@ function cicText(r,mode="intel"){
  return "SIGNAL INTELLIGENCE // "+x.date+"\n\n"+x.title+"\n"+x.summary+"\n\nSOURCE RECORD\n"+links+(x.angle?"\n\nAOW / fictional interpretation:\n"+x.angle:"");
 }
 async function cicLatest(e){return one(e,"SELECT * FROM cic_reports WHERE status='approved' AND approved>=? ORDER BY approved DESC,id DESC LIMIT 1",now()-7*86400)}
+
+const CIC_DAILY_MAX=12;
+const CIC_BATCH_MAX=3;
+async function cicAutoPublish(e,c){
+ if(!c?.active)return 0;
+ if(!await unique(e,"cic-auto:"+Math.floor(now()/1800)))return 0;
+ const start=Math.floor(now()/86400)*86400;
+ const usage=await one(e,"SELECT COUNT(*) AS n FROM cic_reports WHERE published>=?",start);
+ const remaining=Math.min(CIC_BATCH_MAX,Math.max(0,CIC_DAILY_MAX-Number(usage?.n||0)));
+ if(!remaining)return 0;
+ const {results}=await e.DB.prepare("SELECT * FROM cic_reports WHERE status IN ('pending','approved') AND published=0 AND created>=? ORDER BY created ASC,id ASC LIMIT 30").bind(now()-7*86400).all();
+ let sent=0,attempts=0;
+ for(const r of results){
+ if(attempts>=remaining)break;
+ let x;try{x=cicValidate(JSON.parse(r.body))}catch{continue}
+ if(!x)continue;
+ const duplicate=await one(e,"SELECT id FROM cic_reports WHERE id<>? AND (published<>0 OR status='rejected') AND (lower(trim(json_extract(body,'$.title')))=lower(trim(?)) OR json_extract(body,'$.sources[0].url')=?) LIMIT 1",r.id,x.title,x.sources[0].url);
+ if(duplicate)continue;
+ const live=await settings(e);
+ if(!live?.active||live.channel!==c.channel)break;
+ const lock=await run(e,"UPDATE cic_reports SET published=-1 WHERE id=? AND published=0 AND status IN ('pending','approved') AND EXISTS (SELECT 1 FROM settings WHERE id=1 AND active=1 AND channel=?)",r.id,c.channel);
+ if(lock.meta.changes!==1)continue;
+ attempts++;
+ try{
+ await send(e,c.channel,cicText(r));
+ await run(e,"UPDATE cic_reports SET status='approved',approved=?,published=? WHERE id=? AND published=-1",now(),now(),r.id);
+ sent++;
+ }catch{
+ console.warn("CIC automatic delivery uncertain");
+ try{await send(e,c.owner,"CIC // Delivery uncertain for report "+r.id+". Check the channel. Duplicate sending is blocked.")}catch{}
+ break;
+ }
+ }
+ return sent;
+}
+
 async function cicOwner(e,c,cmd,arg,m){
  if(!["reviewintel","approveintel","rejectintel","publishintel","archivevideo"].includes(cmd))return false;
  await cicInit(e);
  if(cmd==="reviewintel"){
  let sync="";try{sync="New reports imported: "+await cicPull(e)+"\n"}catch{sync="Inbox temporarily unavailable. Reviewing stored reports.\n"}
  const {results}=await e.DB.prepare("SELECT * FROM cic_reports WHERE status='pending' AND created>=? ORDER BY created DESC LIMIT 3").bind(now()-7*86400).all();
- if(!results.length){await send(e,c.owner,sync+"No reports awaiting review.");return true}
- await send(e,c.owner,sync+"PENDING INTELLIGENCE // Review the source links before approval.");
+ if(!results.length){await send(e,c.owner,sync+"No pending reports. CIC automatic publishing is enabled while SIGNAL ACTIVE.");return true}
+ await send(e,c.owner,sync+"QUEUED INTELLIGENCE // Automatic publishing enabled while SIGNAL ACTIVE. Optional review:");
  for(const r of results)await send(e,c.owner,"REPORT "+r.id+"\n"+cicText(r)+"\n\n/approveintel "+r.id+"\n/rejectintel "+r.id);
  return true;
  }
@@ -162,7 +198,7 @@ async function cicOwner(e,c,cmd,arg,m){
  if(cmd==="approveintel"&&!cicValidate(JSON.parse(r.body))){await send(e,c.owner,"Report is stale or invalid. Request a fresh report.");return true}
  const state=cmd==="approveintel"?"approved":"rejected";
  await run(e,"UPDATE cic_reports SET status=?,approved=? WHERE id=? AND status='pending'",state,state==="approved"?now():0,arg);
- await send(e,c.owner,"REPORT "+arg+" // "+state.toUpperCase()+(state==="approved"?"\nAvailable through /intel and /receipts. To broadcast: /publishintel "+arg:""));return true
+ await send(e,c.owner,"REPORT "+arg+" // "+state.toUpperCase()+(state==="approved"?"\nAvailable through /intel and /receipts. Scheduled publishing will run automatically; to broadcast now: /publishintel "+arg:""));return true
  }
  if(!c.active||r.status!=="approved"||!cicValidate(JSON.parse(r.body))){await send(e,c.owner,"Only current approved reports may be broadcast while SIGNAL ACTIVE.");return true}
  const lock=await run(e,"UPDATE cic_reports SET published=-1 WHERE id=? AND published=0",arg);
@@ -184,7 +220,7 @@ async function cicPublic(e,c,cmd,arg,id,m){
  if(media){try{const method={video:"sendVideo",audio:"sendAudio",voice:"sendVoice"}[media.kind];if(method){await tg(e,method,{chat_id:id,[media.kind]:media.file_id,caption:label,reply_parameters:{message_id:m.message_id,allow_sending_without_reply:true}});return true}}catch{}}
  await send(e,id,label+"\n\n"+(Number(key)<=6?"Voice transmissions: "+SITE:"Media not yet registered. Official releases: https://x.com/AgentsOfWarAI"),m.message_id);return true
  }
- const r=await cicLatest(e);await send(e,id,r&&cicValidate(JSON.parse(r.body))?cicText(r,cmd==="receipts"?"receipts":"intel"):"No current approved intelligence reports. Awaiting verified source material.",m.message_id);return true
+ const r=await cicLatest(e);await send(e,id,r&&cicValidate(JSON.parse(r.body))?cicText(r,cmd==="receipts"?"receipts":"intel"):"No current published intelligence reports. Awaiting source material.",m.message_id);return true
 }
 
 async function update(e,u){
@@ -203,7 +239,7 @@ async function update(e,u){
  if(await cicOwner(e,c,cmd,arg,m))return;
  if(["intel","receipts","leviathan","archive","signal","intercept"].includes(cmd)){await cicPublic(e,c,cmd,arg,id,m);return}
  if(cmd==="pause"||cmd==="resume"){await run(e,"UPDATE settings SET active=? WHERE id=1",cmd==="resume"?1:0);await send(e,id,cmd==="resume"?"SIGNAL ACTIVE.":"SIGNAL SUSPENDED.");return}
- if(cmd==="status"||cmd==="brief"){const b=await one(e,"SELECT * FROM usage WHERE day=?",day());await send(e,id,"CONTRABAND // "+(c.active?"ACTIVE":"STANDBY")+"\nAI calls today: "+(b?.ai||0)+"/32\nNews posts today: "+(b?.news||0)+"/4\nLast successful news post: "+(c.last_post?new Date(c.last_post*1000).toISOString():"none")+"\nChannel: "+c.channel+"\nDiscussion: "+(c.discussion||"not linked"));return}
+ if(cmd==="status"||cmd==="brief"){const b=await one(e,"SELECT * FROM usage WHERE day=?",day());let cicCount=0;try{await cicInit(e);const n=await one(e,"SELECT COUNT(*) AS n FROM cic_reports WHERE published>=?",Math.floor(now()/86400)*86400);cicCount=Number(n?.n||0)}catch{}await send(e,id,"CONTRABAND // "+(c.active?"ACTIVE":"STANDBY")+"\nAI calls today: "+(b?.ai||0)+"/32\nNews posts today: "+(b?.news||0)+"/4\nCIC auto-publishing: "+(c.active?"ON":"PAUSED")+"\nCIC reports published today: "+cicCount+"/"+CIC_DAILY_MAX+"\nLast successful news post: "+(c.last_post?new Date(c.last_post*1000).toISOString():"none")+"\nChannel: "+c.channel+"\nDiscussion: "+(c.discussion||"not linked"));return}
  if(cmd==="transmit"){if(!arg){await send(e,id,"Use /transmit followed by the exact message.");return}await send(e,c.channel,arg);await send(e,id,"TRANSMITTED.");return}
  if(cmd==="help"){await send(e,id,"/status /pause /resume /brief /transmit <message>\n/reviewintel /approveintel <id> /rejectintel <id> /publishintel <id>\n/archivevideo <number> /intel /receipts /leviathan /archive /signal /intercept");return}
  }
@@ -295,12 +331,12 @@ export default {
     const u=await req.json();if(!Number.isSafeInteger(u.update_id))return json({ok:false},400);
     ctx.waitUntil(update(e,u).catch(()=>console.warn("telegram update failed")));return json({ok:true});
    }
-   if(p==="/")return json({name:"CONTRABAND",service:"Agents of War",setup:"/setup",revision:"cic-v1"});
+   if(p==="/")return json({name:"CONTRABAND",service:"Agents of War",setup:"/setup",revision:"cic-v2-auto"});
    return json({ok:false},404);
   }catch{return json({ok:false,error:"Operation failed. Check bindings, permissions and bot DM."},503)}
  },
  async scheduled(event,e,ctx){
   if(!configured(e))return;
-  ctx.waitUntil((async()=>{const c=await settings(e);if(c?.active){try{await cicPull(e)}catch{console.warn("CIC inbox sync failed")}const d=new Date(event.scheduledTime);if(d.getUTCHours()===19&&d.getUTCMinutes()===30)await original(e,c,event);else await scan(e,c)}if(new Date(event.scheduledTime).getUTCHours()===0&&new Date(event.scheduledTime).getUTCMinutes()===0){await run(e,"DELETE FROM memory WHERE ts<?",now()-604800);await run(e,"DELETE FROM seen WHERE ts<?",now()-604800);await run(e,"DELETE FROM usage WHERE day<?",new Date(Date.now()-7*86400000).toISOString().slice(0,10))}})().catch(()=>console.warn("scheduled scan failed")));
+  ctx.waitUntil((async()=>{const c=await settings(e);if(c?.active){try{await cicPull(e);await cicAutoPublish(e,c)}catch{console.warn("CIC inbox sync or publishing failed")}const d=new Date(event.scheduledTime);if(d.getUTCHours()===19&&d.getUTCMinutes()===30)await original(e,c,event);else await scan(e,c)}if(new Date(event.scheduledTime).getUTCHours()===0&&new Date(event.scheduledTime).getUTCMinutes()===0){await run(e,"DELETE FROM memory WHERE ts<?",now()-604800);await run(e,"DELETE FROM seen WHERE ts<?",now()-604800);await run(e,"DELETE FROM usage WHERE day<?",new Date(Date.now()-7*86400000).toISOString().slice(0,10))}})().catch(()=>console.warn("scheduled scan failed")));
  }
 };
