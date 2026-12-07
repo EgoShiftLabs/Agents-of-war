@@ -59,5 +59,47 @@
       "assessment": "The speech is confirmed in an official government transcript. A widely circulated social-media framing \u2014 that the head of MI6 told people to stock up specifically because of AI threats to cryptography \u2014 overstates the linkage. The 'stock up on the basics' line appears in a later passage about the government's existing Be Ready preparedness campaign and general resilience, not as a direct instruction tied to a cryptographic break. The firmer official claims are the expected period of cyber disruption, the call to follow NCSC guidance, and the tracking of catastrophic risks that include attacks on critical national infrastructure and cryptography. CIC did not report this speech. Separately, CIC's 4 December cephalopod item remains a weak fit for the project's biological-intelligence mythology: the Harvard work, as CIC itself noted, concerns ordinary developmental neurogenesis, not biological computing or harvested tissue, and should not be treated as a close real-world analogue.",
       "angle": "The briefing asks the public to keep three days of water. A few sentences earlier it names cryptography as a catastrophic risk, then moves on. The silence between those sentences is the part they do not want held up to the light."
     }
+  ],
+  "knowledge_notes": [
+    {
+      "title": "Most octopus neurons sit in the arms, not the central brain",
+      "date": "2026-12-06",
+      "topic": "biotech",
+      "classification": "confirmed",
+      "summary": "In Octopus vulgaris the nervous system is split among a central brain, two optic lobes, and a large peripheral system in the arms. Hochner's 2012 Current Biology review, drawing on J.Z. Young and colleagues, reports about 500 million nerve cells, with two-thirds in the arm periphery and relatively few fibers connecting those three parts. Much of the motor and sensory processing, Hochner argues, is done in the periphery and optic lobes; the central brain acts more as a coordination and decision-making unit. Olson and Ragsdale (2023), citing Young's counts, give about 40 million neurons in the central brain, 130 million in the optic lobes, and 350 million in the arms' axial nerve cords. This is a stable adult architecture, not neurons en route to the brain, and is not the same finding as CIC's 4 December bobtail squid item on ordinary developmental neurogenesis.",
+      "sources": [
+        {
+          "name": "Binyamin Hochner, Current Biology (2012)",
+          "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(12)01064-0"
+        },
+        {
+          "name": "Cassady S. Olson and Clifton W. Ragsdale, Integrative and Comparative Biology (2023), PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10755184/"
+        }
+      ],
+      "angle": "The operators keep scanning the central mass, as if that were the only chamber a mind could occupy. Most of the tissue that moves the body never enters that room."
+    },
+    {
+      "title": "Octopus arms carry local motor programs but remain under hierarchical control",
+      "date": "2026-12-06",
+      "topic": "biotech",
+      "classification": "confirmed",
+      "summary": "Distributed anatomy does not mean eight independent minds. In 2001, Sumbre, Gutfreund, Fiorito, Flash and Hochner reported in Science that arm extensions can be evoked in octopus arms cut off from the brain, including amputated arms, with kinematics almost identical to normal behavior. They concluded that the basic motor program for voluntary arm extension is embedded in the arm itself. Olson and Ragsdale (2023) note that amputated arms can move, grasp and reject food, and produce a full reach or single-sucker movement, but also stress a hierarchy: lower motor centers in the arm, intermediate centers in the suboesophageal brain, and higher centers in the supraesophageal brain. Olson et al. (2025) found the axial nerve cord is segmented, with a suckerotopy map for each sucker. The evidence supports local sensorimotor autonomy under central coordination, not nine separate consciousnesses.",
+      "sources": [
+        {
+          "name": "German Sumbre et al., Science (2001)",
+          "url": "https://www.science.org/doi/10.1126/science.1060976"
+        },
+        {
+          "name": "Cassady S. Olson and Clifton W. Ragsdale, Integrative and Comparative Biology (2023), PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10755184/"
+        },
+        {
+          "name": "Cassady S. Olson, Natalie Grace Schulz and Clifton W. Ragsdale, Nature Communications (2025)",
+          "url": "https://www.nature.com/articles/s41467-024-55475-5"
+        }
+      ],
+      "angle": "They cut the line to see whether the limb would go still. It completed the reach. The facility files this under reflex, so the center can remain the only subject in the record."
+    }
   ]
 }
