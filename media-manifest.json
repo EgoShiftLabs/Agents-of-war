@@ -1,5 +1,54 @@
 {
   "schema": 1,
-  "tracks": {},
-  "artifacts": {}
+  "tracks": {
+    "000": {
+      "path": "audio/000.mp3",
+      "duration_seconds": 18.7
+    },
+    "001": {
+      "path": "audio/001.mp3",
+      "duration_seconds": 37.2
+    },
+    "002": {
+      "path": "audio/002.mp3",
+      "duration_seconds": 28.8
+    },
+    "003": {
+      "path": "audio/003.mp3",
+      "duration_seconds": 8.2
+    },
+    "004": {
+      "path": "audio/004.mp3",
+      "duration_seconds": 16.3
+    },
+    "005": {
+      "path": "audio/005.mp3",
+      "duration_seconds": 15.1
+    },
+    "006": {
+      "path": "audio/006.mp3",
+      "duration_seconds": 22.1
+    },
+    "007": {
+      "path": "audio/007.mp3",
+      "duration_seconds": 34.1
+    },
+    "008": {
+      "path": "audio/008.mp3",
+      "duration_seconds": 47.0
+    },
+    "009": {
+      "path": "audio/009.mp3",
+      "duration_seconds": 47.0
+    },
+    "010": {
+      "path": "audio/010.mp3",
+      "duration_seconds": 51.4
+    }
+  },
+  "artifacts": {
+    "002": "artifacts/containment-03.webp",
+    "008": "artifacts/leviathan-awakening.webp",
+    "010": "artifacts/leviathan-source.webp"
+  }
 }
