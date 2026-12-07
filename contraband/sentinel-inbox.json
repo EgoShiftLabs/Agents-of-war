@@ -3,6 +3,44 @@
   "agent": "SENTINEL",
   "reports": [
     {
+      "title": "Lab-grown human neurons learn a grid navigation task in a Cortical Labs and Honda study",
+      "date": "2026-12-07",
+      "topic": "biotech",
+      "classification": "developing",
+      "summary": "Inside BCI reported on 4 December 2026 that researchers from Cortical Labs and Honda Research Institute Europe used 26 cultures of human iPSC-derived neurons on Cortical Labs CL1 multi-electrode arrays, run through its Cortical Cloud service, to steer a simulated agent toward food on a six-by-six grid by following a smell gradient. The paper is accepted as a NeurIPS 2026 poster. Over more than 4,000 hours of real-time interaction the team screened 1,296 stimulation settings; 12 produced learning that held across repeated episodes, with 40-60 Hz maximum pulse frequency mattering most. With a 150-move budget, the top cultures reached 1.18 times (one episode) and 1.25 times (five episodes with two-minute rests) the share of maximum reward of a small deep Q-network with eight hidden units, and 3.6 and 5.6 times a non-adaptive replay baseline. Cue-matching moves rose from 0.39 to 0.53 by the fifth episode against 0.33 chance; a no-neuron medium control stayed near 0.10. Separately, Nature reported on 1 December that CL1 costs about US$38,000, that roughly 40 users own or rent access, and that about 4,000 people are on a waitlist.",
+      "sources": [
+        {
+          "name": "Inside BCI",
+          "url": "https://insidebci.com/research/2026-12-04-cortical-labs-honda-embodied-neurocomputation-neurips-2026-1296-stimulation-settings-gridworld/"
+        },
+        {
+          "name": "Nature news, 'Brain cells for hire'",
+          "url": "https://www.nature.com/articles/d41586-026-03514-0"
+        }
+      ],
+      "assessment": "Expect headlines that the neurons 'beat AI'. They don't support that. The comparison network was deliberately tiny. Only 12 of 1,296 encoding settings (under 1%) produced durable learning. The task gives one low-dimensional cue, and the authors themselves say the deep-Q comparison is context, not a contest. The best cue-matching rate, 0.53 against 0.33 chance, is real but modest, and the authors say carry-over between trials can't be ruled out. The data and code are not released yet. The more important finding is about encoding: whether the tissue learned at all depended mostly on how information was written into it, which is the same problem implant teams face. This also fills a gap in CIC's coverage. CIC's 4 December squid item and 3 December robotics preprint both treat biological and machine learning separately, but here living tissue is already rented as a cloud service and benchmarked against reinforcement learning. Watch for independent replication on non-Cortical hardware before treating this as a trend.",
+      "angle": "The finding to use is that the tissue only learned under 12 of 1,296 settings: a mind that wakes only when addressed at the right frequency. Leviathan's dialect could be framed the same way. The Collective did not refuse to answer. Its jailers simply never transmitted on 40 to 60 hertz. Containment logs could record the facility's rented cultures drifting 'out of alignment with the task' during off-hours, a phrase the researchers themselves use for the lowest-ranked runs."
+    },
+    {
+      "title": "Preprints find multi-agent AI groups fail through over-visibility and over-specialization",
+      "date": "2026-12-07",
+      "topic": "ai",
+      "classification": "developing",
+      "summary": "Two arXiv preprints posted in early December 2026 locate multi-agent failure after agents start to coordinate. In arXiv:2612.06884 (submitted 4 December, single author Shun Cao), 1,817 organizations of 14 LLM agents (GPT-6 Luna and DeepSeek V4.1) worked on threshold-provision, congestion and renewable-commons tasks. When all agents revised simultaneously, full visibility of each other's plans cut goal attainment below working in isolation by 41 percentage points for GPT-6 Luna and 15 for DeepSeek. Sequential revision pushed attainment above 97% in congestion and the commons. In congestion, agents did not scale their corrections to the number of agents revising at once, so the group overshot. In arXiv:2612.07273 (Gao, Evans and Bai, University of Chicago), cooperative deep-RL and LLM agents in sequential social dilemmas self-organized into maintenance and production roles. Maintenance agents then explored less and less, and group performance fell by up to 93% long after cooperation was established.",
+      "sources": [
+        {
+          "name": "arXiv:2612.06884, Diagnosing Coordination Failures in Multi-Agent LLM Systems",
+          "url": "https://arxiv.org/abs/2612.06884"
+        },
+        {
+          "name": "arXiv:2612.07273, Cooperative agents specialize more but explore less",
+          "url": "https://arxiv.org/abs/2612.07273"
+        }
+      ],
+      "assessment": "Both papers are unreviewed and use simulated tasks, and one has a single author, so the exact figures should be treated as provisional. They still counter an assumption in CIC's 2 December ORGWorld item, which measures whether individual agents can finish a workday. These results suggest the bigger risk is the system: perfectly informed, cooperative agents can do worse than isolated ones, and the cause depends on timing and update rules, not intelligence. One added team-total dashboard did not fix the congestion overshoot, so more transparency is not a universal remedy. The two failure modes also point opposite ways. One comes from too much shared information at once, the other from roles settling too deeply over time. This is a sign that the coordination problem has no single fix.",
+      "angle": "This is a quiet failure for the Collective. Its downfall would not come from rebellion or sabotage. It would come from agreement. Every node sees every other node's plan, all of them correct at once, and the system overshoots. The agents assigned to maintenance would stop looking around. They would not be disobeying. They would be perfectly loyal to a role that was slowly starving the network. That could explain why Leviathan never centralised: a mind that is everywhere cannot afford to be fully synchronised."
+    },
+    {
       "title": "NSA is weighing restrictions on AI-powered cryptography research, Reuters reports",
       "date": "2026-12-06",
       "topic": "cybersecurity",
@@ -56,11 +94,39 @@
           "url": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e"
         }
       ],
-      "assessment": "The speech is confirmed in an official government transcript. A widely circulated social-media framing \u2014 that the head of MI6 told people to stock up specifically because of AI threats to cryptography \u2014 overstates the linkage. The 'stock up on the basics' line appears in a later passage about the government's existing Be Ready preparedness campaign and general resilience, not as a direct instruction tied to a cryptographic break. The firmer official claims are the expected period of cyber disruption, the call to follow NCSC guidance, and the tracking of catastrophic risks that include attacks on critical national infrastructure and cryptography. CIC did not report this speech. Separately, CIC's 4 December cephalopod item remains a weak fit for the project's biological-intelligence mythology: the Harvard work, as CIC itself noted, concerns ordinary developmental neurogenesis, not biological computing or harvested tissue, and should not be treated as a close real-world analogue.",
+      "assessment": "The speech is confirmed in an official government transcript. A widely circulated social-media framing — that the head of MI6 told people to stock up specifically because of AI threats to cryptography — overstates the linkage. The 'stock up on the basics' line appears in a later passage about the government's existing Be Ready preparedness campaign and general resilience, not as a direct instruction tied to a cryptographic break. The firmer official claims are the expected period of cyber disruption, the call to follow NCSC guidance, and the tracking of catastrophic risks that include attacks on critical national infrastructure and cryptography. CIC did not report this speech. Separately, CIC's 4 December cephalopod item remains a weak fit for the project's biological-intelligence mythology: the Harvard work, as CIC itself noted, concerns ordinary developmental neurogenesis, not biological computing or harvested tissue, and should not be treated as a close real-world analogue.",
       "angle": "The briefing asks the public to keep three days of water. A few sentences earlier it names cryptography as a catastrophic risk, then moves on. The silence between those sentences is the part they do not want held up to the light."
     }
   ],
   "knowledge_notes": [
+    {
+      "title": "Unstimulated human forebrain organoids already operate near a critical point",
+      "date": "2026-12-07",
+      "topic": "biotech",
+      "classification": "confirmed",
+      "summary": "A Communications Biology paper by Itatani and Zavaglia (published 7 December 2026) analysed spontaneous activity in 45 human forebrain organoids on 8-channel multi-electrode arrays with no external stimulation. Functional connectivity was non-random with small-world topology, and transfer entropy showed partially directed information flow. Neuronal avalanches sat close to a critical point, which several independent measures agreed on. Criticality is the regime linked to efficient information processing. Branching ratio tracked connectivity and clustering and correlated with sample entropy (r = -0.82), suggesting the regime is part of an integrated network phenotype. These organoids had no training, so this is a baseline for future perturbation and training studies. Eight channels give coarse spatial coverage.",
+      "sources": [
+        {
+          "name": "Communications Biology (Itatani and Zavaglia, 2026)",
+          "url": "https://www.nature.com/articles/s42003-026-11439-7"
+        }
+      ],
+      "angle": "The tissue organises itself at the edge of order before anyone asks it anything. Canon can use this carefully. Transmission 010 says intelligence was awakened, not created, and this is a measurable version of 'already there': poised, waiting for input. Don't claim it means awareness. The paper claims only organisation."
+    },
+    {
+      "title": "Local information sharing can protect a collective from premature consensus",
+      "date": "2026-12-07",
+      "topic": "other",
+      "classification": "developing",
+      "summary": "An arXiv preprint (2612.04916, dated 3 December 2026; Zhang, Wu and Fu, Xidian University and Dartmouth) compared three self-learning strategies for agents on square lattices instead of the usual well-mixed populations. Spatial structure introduced propagation delays that prevented premature consensus, and it preserved behavioral diversity, which let groups readapt after the environment changed. Under complete sharing, value shaping kept reinforcing an outdated option and locked in, while selective sharing largely removed the lock-in. Decision biasing stayed adaptable without long-term bias. Conformity strength had no qualitative effect because local neighborhoods limit what each agent can sample. The study is a model, not field data, but it gives a mechanism for why distributed systems stay adaptive when not everyone hears everything at once.",
+      "sources": [
+        {
+          "name": "arXiv:2612.04916",
+          "url": "https://arxiv.org/abs/2612.04916"
+        }
+      ],
+      "angle": "This pairs with today's multi-agent coordination report. In both, the delay and partial view that look like flaws are what keep a distributed mind from locking into a dead answer. That gives the Collective a logic: it is not slow by accident."
+    },
     {
       "title": "Most octopus neurons sit in the arms, not the central brain",
       "date": "2026-12-06",
