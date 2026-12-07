@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "NASA features audio made from Parker Solar Probe measurements",
+      "date": "2026-12-06",
+      "topic": "ocean-space",
+      "summary": "NASA's Astronomy Picture of the Day featured a video that turns Parker Solar Probe particle-impact and field measurements into audible sound. The soundtrack includes representations of plasma oscillations, whistler-mode waves and chirping waves. It is a rendering of instrument data, not a microphone recording or evidence of an intentional signal.",
+      "sources": [
+        {
+          "name": "NASA Science",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/"
+        }
+      ],
+      "angle": "AOW scenario: The receiver converts the solar trace into sound. Three chirps. The engineer deletes the audio file. The fourth chirp arrives through the monitor's internal speaker."
+    },
+    {
+      "title": "NASA maps the Pacific moisture behind Southern California's December storm",
+      "date": "2026-12-04",
+      "topic": "ocean-space",
+      "summary": "NASA Earth Observatory published an animation of atmospheric water vapor around the December 1 storm. A low-pressure system moved toward Southern California and intensified as it encountered residual moisture from an atmospheric river and unusually warm Pacific waters. Long Beach and Lancaster set all-time daily rainfall records, as cited by NASA.",
+      "sources": [
+        {
+          "name": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
+        }
+      ],
+      "angle": "AOW scenario: The overnight operator switches the moisture map to grayscale. A square over the coast stays white. In the morning, the same square is white on yesterday's recording."
+    },
+    {
       "title": "Researchers trace part of squid brain growth to neurons made outside the brain",
       "date": "2026-12-04",
       "topic": "biotech",
@@ -13,6 +39,19 @@
         }
       ],
       "angle": "Fictional AOW angle: In a containment log, the staff keep scanning the specimen's brain for growth. The first sign that they are watching the wrong place comes from a second sensor outside the scan window."
+    },
+    {
+      "title": "NASA confirms Europa Clipper completed its Earth gravity assist",
+      "date": "2026-12-03",
+      "topic": "ocean-space",
+      "summary": "NASA confirmed that Europa Clipper completed its Earth flyby on December 3, a gravity assist on its way to Jupiter. Its mission will investigate whether Europa, an icy moon with evidence of a subsurface ocean, has conditions that could support life. The flyby was a navigation milestone, not a finding of life.",
+      "sources": [
+        {
+          "name": "NASA Europa Clipper Mission",
+          "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+        }
+      ],
+      "angle": "AOW scenario: The outbound trajectory plots clean. The test printer produces a second plot, labeled RETURN, with a line drawn from beneath the ice."
     },
     {
       "title": "NIST urges faster post-quantum migration for critical systems",
