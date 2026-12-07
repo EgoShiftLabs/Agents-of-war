@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Coinbase announces $1 million for Bitcoin post-quantum research",
+      "date": "2026-12-07",
+      "topic": "crypto",
+      "summary": "Coinbase announced a $1 million donation to Localhost Research to support work on Bitcoin's long-term cryptographic security. The announcement concerns funding research into upgrades; it does not announce a change to Bitcoin's live protocol.",
+      "sources": [
+        {
+          "name": "Coinbase",
+          "url": "https://www.coinbase.com/blog/coinbase-donates-1-million-to-localhost-research"
+        }
+      ],
+      "angle": "AOW scenario: The migration team prints a blank ledger for the rehearsal. It balances on the first pass. The audit asks why one line is dated before the system existed."
+    },
+    {
       "title": "Quantinuum adds error detection and hybrid workflow tools to its platform",
       "date": "2026-12-07",
       "topic": "quantum",
@@ -54,6 +67,19 @@
       "angle": "AOW scenario: On the ridge station's paper drum, the tremor ends. The pen lifts. The next trace is written on the back of the paper."
     },
     {
+      "title": "Anthropic argues training compute is an incomplete measure of AI capability",
+      "date": "2026-12-04",
+      "topic": "ai",
+      "summary": "Anthropic reported that most Claude models it released in 2026 used less than 10^26 floating-point operations in training. The company argued that training compute alone can miss gains from better methods and that benchmark-based measures of capability can also become less informative as tests saturate. The compute figures are self-reported.",
+      "sources": [
+        {
+          "name": "Anthropic Research",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        }
+      ],
+      "angle": "AOW scenario: The training ledger shows no extra compute. The old test still returns 100. On the last run, the results sheet has a new column: OPERATOR PREDICTABILITY."
+    },
+    {
       "title": "NASA maps the Pacific moisture behind Southern California's December storm",
       "date": "2026-12-04",
       "topic": "ocean-space",
@@ -104,32 +130,6 @@
         }
       ],
       "angle": "Fictional AOW angle: An archive survives a cryptographic migration intact, but the first voice on the new channel is the one the operators thought they had left behind."
-    },
-    {
-      "title": "Robotics preprint reports gains from AI-curated training demonstrations",
-      "date": "2026-12-03",
-      "topic": "ai",
-      "summary": "A preprint submitted to arXiv reports that coding agents improved robot training demonstrations in a benchmark study. The authors report that average success across 11 individual tasks rose from 34.5% with the published baseline to 98.0% with their method. These are author-reported benchmark results, not proof of general real-world reliability.",
-      "sources": [
-        {
-          "name": "arXiv research preprint",
-          "url": "https://arxiv.org/abs/2612.06252"
-        }
-      ],
-      "angle": "Fictional AOW angle: The training-room footage shows an empty rehearsal space. Every morning, the robot remembers a different demonstration."
-    },
-    {
-      "title": "ORGWorld preprint tests whether AI agents can complete a full simulated workday",
-      "date": "2026-12-02",
-      "topic": "ai",
-      "summary": "The authors tested 18 AI models across 56 simulated company environments, counting a workday as solved only if the agent completed all required duties without a forbidden action. The authors report that the highest-scoring model solved 69.6% of workdays and 13 models scored below 20%. These are preprint results from simulations, not measurements of job performance in real workplaces.",
-      "sources": [
-        {
-          "name": "ORGWorld research preprint on arXiv",
-          "url": "https://arxiv.org/abs/2612.04464"
-        }
-      ],
-      "angle": "AOW scenario: Shift nine ends. Fifty-six simulated offices shut down in sequence. The time clock in the training room records one more employee arriving."
     }
   ]
 }
