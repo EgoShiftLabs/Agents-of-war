@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Quantinuum adds error detection and hybrid workflow tools to its platform",
+      "date": "2026-12-07",
+      "topic": "quantum",
+      "summary": "Quantinuum's release notes say its platform now supports the Iceberg quantum error-detection code in Guppy FT. The update also adds a runtime for coordinating tasks across classical and quantum systems, including checkpoint-based restarts. Error detection flags faults; this is not an announcement of a large-scale fault-tolerant computer.",
+      "sources": [
+        {
+          "name": "Quantinuum Platform Documentation",
+          "url": "https://docs.quantinuum.com/platform/releases/"
+        }
+      ],
+      "angle": "AOW scenario: At checkpoint 12, the decoder marks one result invalid. The restart screen shows two options: RESTORE WORKFLOW and RESTORE WITNESS. Only the first is in the manual."
+    },
+    {
       "title": "NASA features audio made from Parker Solar Probe measurements",
       "date": "2026-12-06",
       "topic": "ocean-space",
