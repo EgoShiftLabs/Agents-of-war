@@ -15,6 +15,32 @@
       "angle": "AOW scenario: The receiver converts the solar trace into sound. Three chirps. The engineer deletes the audio file. The fourth chirp arrives through the monitor's internal speaker."
     },
     {
+      "title": "Binance announces a $10 million initial commitment for post-quantum work",
+      "date": "2026-12-05",
+      "topic": "crypto",
+      "summary": "Binance announced an initial commitment of at least $10 million for a program supporting post-quantum research and tools. It also outlined plans to review its own platform and help blockchain projects assess upgrades. The announcement describes commitments, not completed migrations or a demonstrated break of current blockchain signatures.",
+      "sources": [
+        {
+          "name": "Binance",
+          "url": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a"
+        }
+      ],
+      "angle": "AOW scenario: The old keys fail exactly as planned. One empty account signs its own migration receipt. In the field marked OWNER, the printer leaves a dent but no ink."
+    },
+    {
+      "title": "USGS records a magnitude 6.1 earthquake on the southern East Pacific Rise",
+      "date": "2026-12-05",
+      "topic": "ocean-space",
+      "summary": "The U.S. Geological Survey cataloged a magnitude 6.1 earthquake on the southern East Pacific Rise at 05:49 UTC on December 5. Nearby mapped shaking and the event location are instrument-based estimates; the catalog documents an earthquake.",
+      "sources": [
+        {
+          "name": "U.S. Geological Survey",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn"
+        }
+      ],
+      "angle": "AOW scenario: On the ridge station's paper drum, the tremor ends. The pen lifts. The next trace is written on the back of the paper."
+    },
+    {
       "title": "NASA maps the Pacific moisture behind Southern California's December storm",
       "date": "2026-12-04",
       "topic": "ocean-space",
@@ -78,6 +104,19 @@
         }
       ],
       "angle": "Fictional AOW angle: The training-room footage shows an empty rehearsal space. Every morning, the robot remembers a different demonstration."
+    },
+    {
+      "title": "ORGWorld preprint tests whether AI agents can complete a full simulated workday",
+      "date": "2026-12-02",
+      "topic": "ai",
+      "summary": "The authors tested 18 AI models across 56 simulated company environments, counting a workday as solved only if the agent completed all required duties without a forbidden action. The authors report that the highest-scoring model solved 69.6% of workdays and 13 models scored below 20%. These are preprint results from simulations, not measurements of job performance in real workplaces.",
+      "sources": [
+        {
+          "name": "ORGWorld research preprint on arXiv",
+          "url": "https://arxiv.org/abs/2612.04464"
+        }
+      ],
+      "angle": "AOW scenario: Shift nine ends. Fifty-six simulated offices shut down in sequence. The time clock in the training room records one more employee arriving."
     }
   ]
 }
