@@ -67,6 +67,19 @@
       "angle": "AOW scenario: On the ridge station's paper drum, the tremor ends. The pen lifts. The next trace is written on the back of the paper."
     },
     {
+      "title": "Stony Brook reports a five-page proof of the Aaronson–Ambainis conjecture",
+      "date": "2026-12-04",
+      "topic": "quantum",
+      "summary": "Stony Brook University described its researchers' November preprint presenting a short proof of a conjecture about when a classical algorithm can reproduce most answers of a quantum algorithm with only polynomially more queries to the input. The result applies under specified conditions and concerns input queries, not overall runtime or all quantum speedups. It followed a separate proof announced in November.",
+      "sources": [
+        {
+          "name": "Stony Brook University",
+          "url": "https://news.stonybrook.edu/academics/college-of-engineering-and-applied-sciences/stony-brook-researchers-find-five-page-proof-of-a-famous-quantum-computing-conjecture/"
+        }
+      ],
+      "angle": "AOW scenario: The ordinary projector reproduces all but five frames. The archivist freezes frame six. Five people visible in the original are already looking at the camera."
+    },
+    {
       "title": "Anthropic argues training compute is an incomplete measure of AI capability",
       "date": "2026-12-04",
       "topic": "ai",
@@ -106,30 +119,17 @@
       "angle": "Fictional AOW angle: In a containment log, the staff keep scanning the specimen's brain for growth. The first sign that they are watching the wrong place comes from a second sensor outside the scan window."
     },
     {
-      "title": "NASA confirms Europa Clipper completed its Earth gravity assist",
+      "title": "WMO projects strong El Niño conditions through February 2027",
       "date": "2026-12-03",
       "topic": "ocean-space",
-      "summary": "NASA confirmed that Europa Clipper completed its Earth flyby on December 3, a gravity assist on its way to Jupiter. Its mission will investigate whether Europa, an icy moon with evidence of a subsurface ocean, has conditions that could support life. The flyby was a navigation milestone, not a finding of life.",
+      "summary": "The World Meteorological Organization's seasonal outlook forecasts strong El Niño conditions from December through February. Its models put the seasonal mean sea surface temperature anomaly in the Niño 3.4 region at about +3.7°C, with warming expected to peak between December and January. The figure is a forecast for a specific Pacific region, not a global temperature reading.",
       "sources": [
         {
-          "name": "NASA Europa Clipper Mission",
-          "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+          "name": "World Meteorological Organization",
+          "url": "https://public.wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027"
         }
       ],
-      "angle": "AOW scenario: The outbound trajectory plots clean. The test printer produces a second plot, labeled RETURN, with a line drawn from beneath the ice."
-    },
-    {
-      "title": "NIST urges faster post-quantum migration for critical systems",
-      "date": "2026-12-03",
-      "topic": "quantum",
-      "summary": "NIST reaffirmed confidence in its post-quantum cryptography standards and urged organizations to speed adoption for high-risk and critical systems. It said it plans to publish a faster timeline for retiring quantum-vulnerable standards; the statement did not announce a break of post-quantum encryption.",
-      "sources": [
-        {
-          "name": "National Institute of Standards and Technology",
-          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
-        }
-      ],
-      "angle": "Fictional AOW angle: An archive survives a cryptographic migration intact, but the first voice on the new channel is the one the operators thought they had left behind."
+      "angle": "AOW scenario: The model prints its warmest strip along the equator. The overnight operator pulls the same tape from the previous year. Someone has already penciled in the line."
     }
   ]
 }
