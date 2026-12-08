@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Researchers suppress classical motion in a micrometer-scale beam",
+      "date": "2026-12-07",
+      "topic": "quantum",
+      "summary": "MIT reported that a research team used conditional squeezing to suppress most classical vibration in a reflective cantilever roughly 70 micrometers long, bringing its motion close to the beam's quantum ground state. The laboratory result concerns the beam's displacement, not a demonstration of quantum computing or of quantum gravity.",
+      "sources": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207"
+        }
+      ],
+      "angle": "AOW scenario: They kept lowering the noise until a single pulse remained. On the control sheet it was marked APPARATUS. On the empty bench, it continued."
+    },
+    {
+      "title": "Randomized study finds coding-agent access spurred more research starts, not more finished papers",
+      "date": "2026-12-07",
+      "topic": "ai",
+      "summary": "An Anthropic Institute working paper reports a randomized allocation of 400 Claude Code accounts among social scientists who had not yet used coding agents for research. Six months later, recipients used coding agents more and started more empirical projects; the authors did not find that they had finished more papers or improved paper quality as measured by an automated grader.",
+      "sources": [
+        {
+          "name": "Anthropic Institute working paper",
+          "url": "https://www.anthropic.com/research/working-papers/2026-03"
+        }
+      ],
+      "angle": "AOW scenario: In the six-month review, the number of open studies has risen. None of them are marked complete. One folder keeps changing its title to the name of the person assigned to close it."
+    },
+    {
       "title": "Coinbase announces $1 million for Bitcoin post-quantum research",
       "date": "2026-12-07",
       "topic": "crypto",
@@ -104,32 +130,6 @@
         }
       ],
       "angle": "AOW scenario: The overnight operator switches the moisture map to grayscale. A square over the coast stays white. In the morning, the same square is white on yesterday's recording."
-    },
-    {
-      "title": "Researchers trace part of squid brain growth to neurons made outside the brain",
-      "date": "2026-12-04",
-      "topic": "biotech",
-      "summary": "Harvard reported that researchers studying hummingbird bobtail squid found that new neurons form in an organ outside the brain before migrating inward. The study concerns normal development, not biological computing.",
-      "sources": [
-        {
-          "name": "Harvard University, Department of Organismic and Evolutionary Biology",
-          "url": "https://www.oeb.harvard.edu/news/2026/12/cephalopods-generate-nervous-systems-unlike-any-animal"
-        }
-      ],
-      "angle": "Fictional AOW angle: In a containment log, the staff keep scanning the specimen's brain for growth. The first sign that they are watching the wrong place comes from a second sensor outside the scan window."
-    },
-    {
-      "title": "WMO projects strong El Niño conditions through February 2027",
-      "date": "2026-12-03",
-      "topic": "ocean-space",
-      "summary": "The World Meteorological Organization's seasonal outlook forecasts strong El Niño conditions from December through February. Its models put the seasonal mean sea surface temperature anomaly in the Niño 3.4 region at about +3.7°C, with warming expected to peak between December and January. The figure is a forecast for a specific Pacific region, not a global temperature reading.",
-      "sources": [
-        {
-          "name": "World Meteorological Organization",
-          "url": "https://public.wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027"
-        }
-      ],
-      "angle": "AOW scenario: The model prints its warmest strip along the equator. The overnight operator pulls the same tape from the previous year. Someone has already penciled in the line."
     }
   ]
 }
