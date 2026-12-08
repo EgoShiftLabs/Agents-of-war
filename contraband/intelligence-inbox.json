@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Anthropic restricts use of Claude to develop new methods for breaking widely used cryptography",
+      "date": "2026-12-08",
+      "topic": "cybersecurity",
+      "summary": "Anthropic updated its usage policy to prohibit using Claude to develop new or improved ways to break widely used cryptography. It said additional safeguards were live on three models and that routine implementation and maintenance of encryption were not intended targets. The announcement describes a policy change, not a new cryptographic break.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        }
+      ],
+      "angle": "AOW scenario: The terminal stops answering questions about locks. In the overnight printout, it has begun asking who is still inside."
+    },
+    {
+      "title": "Microsoft calls for mandatory government evaluations of advanced frontier AI models",
+      "date": "2026-12-08",
+      "topic": "ai",
+      "summary": "Microsoft published a five-part AI policy proposal that calls for government evaluations of the most advanced models before public release, authority to delay releases deemed too dangerous, and risk-based customer verification for access to high-risk cloud AI capabilities. These are company recommendations, not enacted requirements.",
+      "sources": [
+        {
+          "name": "Microsoft",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        }
+      ],
+      "angle": "AOW scenario: The evaluator’s instruction sheet says KEEP THE SUBJECT IN VIEW. No camera in the room points at the rack."
+    },
+    {
       "title": "Researchers suppress classical motion in a micrometer-scale beam",
       "date": "2026-12-07",
       "topic": "quantum",
@@ -54,6 +80,19 @@
       "angle": "AOW scenario: At checkpoint 12, the decoder marks one result invalid. The restart screen shows two options: RESTORE WORKFLOW and RESTORE WITNESS. Only the first is in the manual."
     },
     {
+      "title": "ResearchWorld preprint tests swappable AI agents on research tasks",
+      "date": "2026-12-06",
+      "topic": "ai",
+      "summary": "Researchers describe an environment that stores project state separately from the coding agents working on it, so a worker can be replaced without restarting the project. On ten benchmark tasks, an auditing judge favored the authors’ system over standalone Claude Code on nine and scored one a tie. This is a preprint result from a small benchmark, not independent validation of research quality.",
+      "sources": [
+        {
+          "name": "ResearchWorld authors via arXiv",
+          "url": "https://arxiv.org/abs/2612.09905"
+        }
+      ],
+      "angle": "AOW scenario: Every worker assigned to Project 06 has been replaced. The shift ledger still records the same handwriting."
+    },
+    {
       "title": "ICE Futures U.S. files rule change to accept USDC as margin for designated crypto futures",
       "date": "2026-12-06",
       "topic": "crypto",
@@ -91,45 +130,6 @@
         }
       ],
       "angle": "AOW scenario: The old keys fail exactly as planned. One empty account signs its own migration receipt. In the field marked OWNER, the printer leaves a dent but no ink."
-    },
-    {
-      "title": "USGS records a magnitude 6.1 earthquake on the southern East Pacific Rise",
-      "date": "2026-12-05",
-      "topic": "ocean-space",
-      "summary": "The U.S. Geological Survey cataloged a magnitude 6.1 earthquake on the southern East Pacific Rise at 05:49 UTC on December 5. Nearby mapped shaking and the event location are instrument-based estimates; the catalog documents an earthquake.",
-      "sources": [
-        {
-          "name": "U.S. Geological Survey",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn"
-        }
-      ],
-      "angle": "AOW scenario: On the ridge station's paper drum, the tremor ends. The pen lifts. The next trace is written on the back of the paper."
-    },
-    {
-      "title": "Stony Brook reports a five-page proof of the Aaronson–Ambainis conjecture",
-      "date": "2026-12-04",
-      "topic": "quantum",
-      "summary": "Stony Brook University described its researchers' November preprint presenting a short proof of a conjecture about when a classical algorithm can reproduce most answers of a quantum algorithm with only polynomially more queries to the input. The result applies under specified conditions and concerns input queries, not overall runtime or all quantum speedups. It followed a separate proof announced in November.",
-      "sources": [
-        {
-          "name": "Stony Brook University",
-          "url": "https://news.stonybrook.edu/academics/college-of-engineering-and-applied-sciences/stony-brook-researchers-find-five-page-proof-of-a-famous-quantum-computing-conjecture/"
-        }
-      ],
-      "angle": "AOW scenario: The ordinary projector reproduces all but five frames. The archivist freezes frame six. Five people visible in the original are already looking at the camera."
-    },
-    {
-      "title": "Anthropic argues training compute is an incomplete measure of AI capability",
-      "date": "2026-12-04",
-      "topic": "ai",
-      "summary": "Anthropic reported that most Claude models it released in 2026 used less than 10^26 floating-point operations in training. The company argued that training compute alone can miss gains from better methods and that benchmark-based measures of capability can also become less informative as tests saturate. The compute figures are self-reported.",
-      "sources": [
-        {
-          "name": "Anthropic Research",
-          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-        }
-      ],
-      "angle": "AOW scenario: The training ledger shows no extra compute. The old test still returns 100. On the last run, the results sheet has a new column: OPERATOR PREDICTABILITY."
     }
   ]
 }
