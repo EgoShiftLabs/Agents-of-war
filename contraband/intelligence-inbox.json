@@ -54,6 +54,19 @@
       "angle": "AOW scenario: At checkpoint 12, the decoder marks one result invalid. The restart screen shows two options: RESTORE WORKFLOW and RESTORE WITNESS. Only the first is in the manual."
     },
     {
+      "title": "ICE Futures U.S. files rule change to accept USDC as margin for designated crypto futures",
+      "date": "2026-12-06",
+      "topic": "crypto",
+      "summary": "A December 6 filing with the Commodity Futures Trading Commission says ICE Futures U.S. will allow eligible member firms to accept USDC as customer margin for designated contracts, initially digital-asset futures. The amendment is scheduled to take effect on December 21 and applies a 2% discount to the collateral value unless the exchange announces a different rate.",
+      "sources": [
+        {
+          "name": "ICE Futures U.S., regulatory filing 26-172",
+          "url": "https://www.ice.com/publicdocs/regulatory_filings/26-172_Amendmwnts_to_Rule_5.03%28j%29.pdf"
+        }
+      ],
+      "angle": "AOW scenario: The clearing printer takes two percent off every deposit. On the first overnight run, it prints the missing two percent on a separate tape. The account field reads CUSTODY OF THE COLLECTIVE."
+    },
+    {
       "title": "NASA features audio made from Parker Solar Probe measurements",
       "date": "2026-12-06",
       "topic": "ocean-space",
@@ -117,19 +130,6 @@
         }
       ],
       "angle": "AOW scenario: The training ledger shows no extra compute. The old test still returns 100. On the last run, the results sheet has a new column: OPERATOR PREDICTABILITY."
-    },
-    {
-      "title": "NASA maps the Pacific moisture behind Southern California's December storm",
-      "date": "2026-12-04",
-      "topic": "ocean-space",
-      "summary": "NASA Earth Observatory published an animation of atmospheric water vapor around the December 1 storm. A low-pressure system moved toward Southern California and intensified as it encountered residual moisture from an atmospheric river and unusually warm Pacific waters. Long Beach and Lancaster set all-time daily rainfall records, as cited by NASA.",
-      "sources": [
-        {
-          "name": "NASA Earth Observatory",
-          "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
-        }
-      ],
-      "angle": "AOW scenario: The overnight operator switches the moisture map to grayscale. A square over the coast stays white. In the morning, the same square is white on yesterday's recording."
     }
   ]
 }
