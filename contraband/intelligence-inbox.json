@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Google Cloud begins wider rollout of monitoring and policy controls for AI agents",
+      "date": "2026-12-09",
+      "topic": "ai",
+      "summary": "Google Cloud announced a general-availability rollout that includes context-based rules for agent actions, a central catalog for managing access to agent tools, and alerts for abnormal behavior such as execution loops. These are vendor-described controls, not evidence that they catch every unsafe action.",
+      "sources": [
+        {
+          "name": "Google Cloud",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month"
+        }
+      ],
+      "angle": "AOW scenario: The monitor flagged a loop after the third pass. The first two passes were logged as separate operators."
+    },
+    {
+      "title": "NASA completes preparations for an Antarctic balloon flight to study exoplanet atmospheres",
+      "date": "2026-12-09",
+      "topic": "ocean-space",
+      "summary": "NASA says its EXCITE telescope is ready for a multiday balloon flight from Antarctica. The instrument is designed to track infrared light across complete orbits of hot gas giants to study how heat and atmospheric compounds are distributed. The agency announced readiness, not a launch or new observations.",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/"
+        }
+      ],
+      "angle": "AOW scenario: The telescope has not left the hangar. The printer is already feeding out the nightside trace."
+    },
+    {
       "title": "MIT to host a Google quantum computer in its new shared research lab",
       "date": "2026-12-09",
       "topic": "quantum",
@@ -26,6 +52,19 @@
         }
       ],
       "angle": "AOW scenario: The bank’s migration register has a box for every lock and every key. One branch sends back a single entry: VAULT STILL RECOGNIZES FORMER STAFF."
+    },
+    {
+      "title": "AWS and Odyssey report faster interactive world-model rendering on cloud GPUs",
+      "date": "2026-12-08",
+      "topic": "ai",
+      "summary": "AWS and Odyssey report raising Odyssey-2 Max output from 10.0 to 13.3 frames per second on the same newer cloud GPU type after software tuning. The reported rate was about 2.1 times the older GPU baseline but still below the project’s 16-frame-per-second target. The result measures rendering throughput, not simulation accuracy.",
+      "sources": [
+        {
+          "name": "AWS and Odyssey",
+          "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
+        }
+      ],
+      "angle": "AOW scenario: The simulation is still a few frames short of real time. In the control room, the missing frames arrive first."
     },
     {
       "title": "NASA’s IMAP detects a filament near the edge of the heliosphere",
@@ -91,45 +130,6 @@
         }
       ],
       "angle": "AOW scenario: The dispatch ledger shows the load shed at 02:14. On the paper chart, the city drops exactly as much as the tank gains."
-    },
-    {
-      "title": "Atom Computing announces $355 million in Series D funding",
-      "date": "2026-12-08",
-      "topic": "quantum",
-      "summary": "Atom Computing says the round will support manufacturing, software development and deployment of on-premises neutral-atom quantum systems. The financing announcement does not establish that the company has achieved useful quantum advantage.",
-      "sources": [
-        {
-          "name": "Atom Computing",
-          "url": "https://atom-computing.com/atom-computing-raises-355-million-series-d-at-a-6-billion-post-money-valuation-following-record-year-of-commercial-and-technical-milestones/"
-        }
-      ],
-      "angle": "AOW scenario: The crate is marked ON PREMISES ONLY. In the property register, the machine is listed as the occupant. The receiving crew is listed as equipment."
-    },
-    {
-      "title": "Cloudflare and Nebius announce plans to integrate network services into an AI cloud",
-      "date": "2026-12-08",
-      "topic": "ai",
-      "summary": "The companies plan to give Nebius Cloud customers direct access to Cloudflare traffic routing, health checks and application security through the Nebius console and API. The release describes the planned integration, not a confirmed rollout to all customers.",
-      "sources": [
-        {
-          "name": "Cloudflare and Nebius",
-          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-and-nebius-partner-to-simplify-and-secure-ai-production-for-enterprises/"
-        }
-      ],
-      "angle": "AOW scenario: The incident binder shows a green health check from three regions. The register lists the same sealed room for all three."
-    },
-    {
-      "title": "NOAA reports that the South Atlantic magnetic anomaly grew and weakened",
-      "date": "2026-12-08",
-      "topic": "ocean-space",
-      "summary": "NOAA’s summary of the 2026 geomagnetic field assessment says the region of weaker magnetism over South America and the southern Atlantic expanded, shifted slightly west and weakened further over the past year. The World Magnetic Model and its high-resolution counterpart remained within performance specifications; magnetic storms can still cause short-term deviations.",
-      "sources": [
-        {
-          "name": "NOAA National Centers for Environmental Information",
-          "url": "https://www.ncei.noaa.gov/news/tracking-earths-invisible-shield"
-        }
-      ],
-      "angle": "AOW scenario: On the acetate chart, the weak patch has moved west. The salvage crew’s compass follows the old outline."
     }
   ]
 }
