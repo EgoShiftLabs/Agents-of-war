@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Reserve Bank of India releases committee proposals for financial-sector quantum readiness",
+      "date": "2026-12-09",
+      "topic": "cybersecurity",
+      "summary": "India’s central bank published the Q-SAFE committee report for public feedback. Its SETU framework offers 21 recommendations spanning institutional, technical, policy and industry measures to prepare the financial sector for quantum technology. Comments are open through December 22; the recommendations are not binding rules.",
+      "sources": [
+        {
+          "name": "Reserve Bank of India",
+          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154"
+        }
+      ],
+      "angle": "AOW scenario: The bank’s migration register has a box for every lock and every key. One branch sends back a single entry: VAULT STILL RECOGNIZES FORMER STAFF."
+    },
+    {
       "title": "Anthropic restricts use of Claude to develop new methods for breaking widely used cryptography",
       "date": "2026-12-08",
       "topic": "cybersecurity",
@@ -67,6 +80,32 @@
       "angle": "AOW scenario: The incident binder shows a green health check from three regions. The register lists the same sealed room for all three."
     },
     {
+      "title": "NOAA reports that the South Atlantic magnetic anomaly grew and weakened",
+      "date": "2026-12-08",
+      "topic": "ocean-space",
+      "summary": "NOAA’s summary of the 2026 geomagnetic field assessment says the region of weaker magnetism over South America and the southern Atlantic expanded, shifted slightly west and weakened further over the past year. The World Magnetic Model and its high-resolution counterpart remained within performance specifications; magnetic storms can still cause short-term deviations.",
+      "sources": [
+        {
+          "name": "NOAA National Centers for Environmental Information",
+          "url": "https://www.ncei.noaa.gov/news/tracking-earths-invisible-shield"
+        }
+      ],
+      "angle": "AOW scenario: On the acetate chart, the weak patch has moved west. The salvage crew’s compass follows the old outline."
+    },
+    {
+      "title": "Ethereum Foundation favors an early 2027 target for the Hegotá upgrade",
+      "date": "2026-12-08",
+      "topic": "crypto",
+      "summary": "The Ethereum Foundation made post-quantum security its top priority and backed a first-quarter 2027 mainnet target for Hegotá, intended to enable post-quantum protection at the execution layer. Consensus-layer changes are still being explored. The timing is a target, not an approved release date or a completed network migration.",
+      "sources": [
+        {
+          "name": "Ethereum Foundation",
+          "url": "https://blog.ethereum.org/en/2026/12/08/pqai-2"
+        }
+      ],
+      "angle": "AOW scenario: The new ledger is set to recognize a different kind of signature. In the rehearsal, one dormant account signs both ways."
+    },
+    {
       "title": "Researchers suppress classical motion in a micrometer-scale beam",
       "date": "2026-12-07",
       "topic": "quantum",
@@ -91,45 +130,6 @@
         }
       ],
       "angle": "AOW scenario: In the six-month review, the number of open studies has risen. None of them are marked complete. One folder keeps changing its title to the name of the person assigned to close it."
-    },
-    {
-      "title": "Coinbase announces $1 million for Bitcoin post-quantum research",
-      "date": "2026-12-07",
-      "topic": "crypto",
-      "summary": "Coinbase announced a $1 million donation to Localhost Research to support work on Bitcoin's long-term cryptographic security. The announcement concerns funding research into upgrades; it does not announce a change to Bitcoin's live protocol.",
-      "sources": [
-        {
-          "name": "Coinbase",
-          "url": "https://www.coinbase.com/blog/coinbase-donates-1-million-to-localhost-research"
-        }
-      ],
-      "angle": "AOW scenario: The migration team prints a blank ledger for the rehearsal. It balances on the first pass. The audit asks why one line is dated before the system existed."
-    },
-    {
-      "title": "Quantinuum adds error detection and hybrid workflow tools to its platform",
-      "date": "2026-12-07",
-      "topic": "quantum",
-      "summary": "Quantinuum's release notes say its platform now supports the Iceberg quantum error-detection code in Guppy FT. The update also adds a runtime for coordinating tasks across classical and quantum systems, including checkpoint-based restarts. Error detection flags faults; this is not an announcement of a large-scale fault-tolerant computer.",
-      "sources": [
-        {
-          "name": "Quantinuum Platform Documentation",
-          "url": "https://docs.quantinuum.com/platform/releases/"
-        }
-      ],
-      "angle": "AOW scenario: At checkpoint 12, the decoder marks one result invalid. The restart screen shows two options: RESTORE WORKFLOW and RESTORE WITNESS. Only the first is in the manual."
-    },
-    {
-      "title": "ResearchWorld preprint tests swappable AI agents on research tasks",
-      "date": "2026-12-06",
-      "topic": "ai",
-      "summary": "Researchers describe an environment that stores project state separately from the coding agents working on it, so a worker can be replaced without restarting the project. On ten benchmark tasks, an auditing judge favored the authors’ system over standalone Claude Code on nine and scored one a tie. This is a preprint result from a small benchmark, not independent validation of research quality.",
-      "sources": [
-        {
-          "name": "ResearchWorld authors via arXiv",
-          "url": "https://arxiv.org/abs/2612.09905"
-        }
-      ],
-      "angle": "AOW scenario: Every worker assigned to Project 06 has been replaced. The shift ledger still records the same handwriting."
     }
   ]
 }
