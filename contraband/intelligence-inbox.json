@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "MIT to host a Google quantum computer in its new shared research lab",
+      "date": "2026-12-09",
+      "topic": "quantum",
+      "summary": "MIT and Google Quantum AI announced plans to install a Google quantum computer at MIT’s Quantum Systems Laboratory, the company’s first such installation in a university research lab. MIT expects the machine to be available to its researchers and other eligible institutions when the lab opens in 2028. The system is not yet on campus.",
+      "sources": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
+        }
+      ],
+      "angle": "AOW scenario: The Building 39 booking ledger has an entry for the quantum machine two years before delivery. It is the only booking marked PRESENT."
+    },
+    {
       "title": "Reserve Bank of India releases committee proposals for financial-sector quantum readiness",
       "date": "2026-12-09",
       "topic": "cybersecurity",
@@ -13,6 +26,32 @@
         }
       ],
       "angle": "AOW scenario: The bank’s migration register has a box for every lock and every key. One branch sends back a single entry: VAULT STILL RECOGNIZES FORMER STAFF."
+    },
+    {
+      "title": "NASA’s IMAP detects a filament near the edge of the heliosphere",
+      "date": "2026-12-08",
+      "topic": "ocean-space",
+      "summary": "Maps built from the first six months of NASA’s IMAP measurements resolved a wispy filament near the heliosphere’s outer edge. Researchers think it may trace a vortex formed where fast and slow solar winds interact. They plan to track the filament’s motion to test that explanation.",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+        }
+      ],
+      "angle": "AOW scenario: In successive frames the filament shifts as predicted. A crease in the paper map shifts with it."
+    },
+    {
+      "title": "Zoological Survey of India describes a new coral species from Lakshadweep",
+      "date": "2026-12-08",
+      "topic": "ocean-space",
+      "summary": "Researchers formally described Blastomussa angularis, a violet-to-blue stony coral with green margins documented 35 meters deep off Bangaram Island. The December announcement identifies it as the first record of the genus in Lakshadweep; the underwater surveys were conducted in 2019 and 2020.",
+      "sources": [
+        {
+          "name": "Government of India Press Information Bureau",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346914&lang=2&reg=48"
+        }
+      ],
+      "angle": "AOW scenario: The survey tape labels the green rims NATURAL COLOR. The same green rings are visible on the inside of the camera housing."
     },
     {
       "title": "Anthropic restricts use of Claude to develop new methods for breaking widely used cryptography",
@@ -91,45 +130,6 @@
         }
       ],
       "angle": "AOW scenario: On the acetate chart, the weak patch has moved west. The salvage crew’s compass follows the old outline."
-    },
-    {
-      "title": "Ethereum Foundation favors an early 2027 target for the Hegotá upgrade",
-      "date": "2026-12-08",
-      "topic": "crypto",
-      "summary": "The Ethereum Foundation made post-quantum security its top priority and backed a first-quarter 2027 mainnet target for Hegotá, intended to enable post-quantum protection at the execution layer. Consensus-layer changes are still being explored. The timing is a target, not an approved release date or a completed network migration.",
-      "sources": [
-        {
-          "name": "Ethereum Foundation",
-          "url": "https://blog.ethereum.org/en/2026/12/08/pqai-2"
-        }
-      ],
-      "angle": "AOW scenario: The new ledger is set to recognize a different kind of signature. In the rehearsal, one dormant account signs both ways."
-    },
-    {
-      "title": "Researchers suppress classical motion in a micrometer-scale beam",
-      "date": "2026-12-07",
-      "topic": "quantum",
-      "summary": "MIT reported that a research team used conditional squeezing to suppress most classical vibration in a reflective cantilever roughly 70 micrometers long, bringing its motion close to the beam's quantum ground state. The laboratory result concerns the beam's displacement, not a demonstration of quantum computing or of quantum gravity.",
-      "sources": [
-        {
-          "name": "Massachusetts Institute of Technology",
-          "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207"
-        }
-      ],
-      "angle": "AOW scenario: They kept lowering the noise until a single pulse remained. On the control sheet it was marked APPARATUS. On the empty bench, it continued."
-    },
-    {
-      "title": "Randomized study finds coding-agent access spurred more research starts, not more finished papers",
-      "date": "2026-12-07",
-      "topic": "ai",
-      "summary": "An Anthropic Institute working paper reports a randomized allocation of 400 Claude Code accounts among social scientists who had not yet used coding agents for research. Six months later, recipients used coding agents more and started more empirical projects; the authors did not find that they had finished more papers or improved paper quality as measured by an automated grader.",
-      "sources": [
-        {
-          "name": "Anthropic Institute working paper",
-          "url": "https://www.anthropic.com/research/working-papers/2026-03"
-        }
-      ],
-      "angle": "AOW scenario: In the six-month review, the number of open studies has risen. None of them are marked complete. One folder keeps changing its title to the name of the person assigned to close it."
     }
   ]
 }
