@@ -28,6 +28,45 @@
       "angle": "AOW scenario: The evaluator’s instruction sheet says KEEP THE SUBJECT IN VIEW. No camera in the room points at the rack."
     },
     {
+      "title": "NTT DOCOMO BUSINESS and Emerald AI to study grid-responsive data centers in Japan",
+      "date": "2026-12-08",
+      "topic": "other",
+      "summary": "The companies signed a memorandum of understanding to explore moving AI workloads across times and locations in response to electricity supply and demand in Japan. The agreement is exploratory; it does not announce a nationwide deployment or measured savings.",
+      "sources": [
+        {
+          "name": "NTT DOCOMO BUSINESS and Emerald AI",
+          "url": "https://www.ntt.com/en/about-us/press-releases/news/article/2026/1208.html"
+        }
+      ],
+      "angle": "AOW scenario: The dispatch ledger shows the load shed at 02:14. On the paper chart, the city drops exactly as much as the tank gains."
+    },
+    {
+      "title": "Atom Computing announces $355 million in Series D funding",
+      "date": "2026-12-08",
+      "topic": "quantum",
+      "summary": "Atom Computing says the round will support manufacturing, software development and deployment of on-premises neutral-atom quantum systems. The financing announcement does not establish that the company has achieved useful quantum advantage.",
+      "sources": [
+        {
+          "name": "Atom Computing",
+          "url": "https://atom-computing.com/atom-computing-raises-355-million-series-d-at-a-6-billion-post-money-valuation-following-record-year-of-commercial-and-technical-milestones/"
+        }
+      ],
+      "angle": "AOW scenario: The crate is marked ON PREMISES ONLY. In the property register, the machine is listed as the occupant. The receiving crew is listed as equipment."
+    },
+    {
+      "title": "Cloudflare and Nebius announce plans to integrate network services into an AI cloud",
+      "date": "2026-12-08",
+      "topic": "ai",
+      "summary": "The companies plan to give Nebius Cloud customers direct access to Cloudflare traffic routing, health checks and application security through the Nebius console and API. The release describes the planned integration, not a confirmed rollout to all customers.",
+      "sources": [
+        {
+          "name": "Cloudflare and Nebius",
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-and-nebius-partner-to-simplify-and-secure-ai-production-for-enterprises/"
+        }
+      ],
+      "angle": "AOW scenario: The incident binder shows a green health check from three regions. The register lists the same sealed room for all three."
+    },
+    {
       "title": "Researchers suppress classical motion in a micrometer-scale beam",
       "date": "2026-12-07",
       "topic": "quantum",
@@ -91,45 +130,6 @@
         }
       ],
       "angle": "AOW scenario: Every worker assigned to Project 06 has been replaced. The shift ledger still records the same handwriting."
-    },
-    {
-      "title": "ICE Futures U.S. files rule change to accept USDC as margin for designated crypto futures",
-      "date": "2026-12-06",
-      "topic": "crypto",
-      "summary": "A December 6 filing with the Commodity Futures Trading Commission says ICE Futures U.S. will allow eligible member firms to accept USDC as customer margin for designated contracts, initially digital-asset futures. The amendment is scheduled to take effect on December 21 and applies a 2% discount to the collateral value unless the exchange announces a different rate.",
-      "sources": [
-        {
-          "name": "ICE Futures U.S., regulatory filing 26-172",
-          "url": "https://www.ice.com/publicdocs/regulatory_filings/26-172_Amendmwnts_to_Rule_5.03%28j%29.pdf"
-        }
-      ],
-      "angle": "AOW scenario: The clearing printer takes two percent off every deposit. On the first overnight run, it prints the missing two percent on a separate tape. The account field reads CUSTODY OF THE COLLECTIVE."
-    },
-    {
-      "title": "NASA features audio made from Parker Solar Probe measurements",
-      "date": "2026-12-06",
-      "topic": "ocean-space",
-      "summary": "NASA's Astronomy Picture of the Day featured a video that turns Parker Solar Probe particle-impact and field measurements into audible sound. The soundtrack includes representations of plasma oscillations, whistler-mode waves and chirping waves. It is a rendering of instrument data, not a microphone recording or evidence of an intentional signal.",
-      "sources": [
-        {
-          "name": "NASA Science",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/"
-        }
-      ],
-      "angle": "AOW scenario: The receiver converts the solar trace into sound. Three chirps. The engineer deletes the audio file. The fourth chirp arrives through the monitor's internal speaker."
-    },
-    {
-      "title": "Binance announces a $10 million initial commitment for post-quantum work",
-      "date": "2026-12-05",
-      "topic": "crypto",
-      "summary": "Binance announced an initial commitment of at least $10 million for a program supporting post-quantum research and tools. It also outlined plans to review its own platform and help blockchain projects assess upgrades. The announcement describes commitments, not completed migrations or a demonstrated break of current blockchain signatures.",
-      "sources": [
-        {
-          "name": "Binance",
-          "url": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a"
-        }
-      ],
-      "angle": "AOW scenario: The old keys fail exactly as planned. One empty account signs its own migration receipt. In the field marked OWNER, the printer leaves a dent but no ink."
     }
   ]
 }
