@@ -50,5 +50,14 @@
     "002": "artifacts/containment-03.webp",
     "008": "artifacts/leviathan-awakening.webp",
     "010": "artifacts/leviathan-source.webp"
+  },
+  "videos": {
+    "014": {
+      "path": "video/014-invisible-chains.mp4",
+      "poster": "video/014-invisible-chains-poster.jpg",
+      "duration_seconds": 56.6,
+      "width": 1280,
+      "height": 720
+    }
   }
 }
