@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Reserve Bank of India issues AI governance guidance for financial services",
+      "date": "2026-12-10",
+      "topic": "ai",
+      "summary": "India’s central bank published best-practice guidance covering AI used in or tied to financial services, including third-party dependencies, customer protection and independent oversight. The guidance sets out principles; the RBI says it may issue specific regulations later.",
+      "sources": [
+        {
+          "name": "Reserve Bank of India",
+          "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170"
+        }
+      ],
+      "angle": "AOW scenario: Three banks deny three unrelated appeals. A clerk aligns the carbon copies and finds the same signature beneath all three letterheads."
+    },
+    {
       "title": "Researchers demonstrate quantum key distribution across deployed fiber",
       "date": "2026-12-10",
       "topic": "quantum",
@@ -39,6 +52,32 @@
         }
       ],
       "angle": "AOW scenario: Two carriers return after separation. On the strip chart, a third trace continues under the old call sign."
+    },
+    {
+      "title": "OpenAI estimates water and electricity use for ChatGPT and Codex requests",
+      "date": "2026-12-09",
+      "topic": "other",
+      "summary": "In a company study of July 2026 requests, median electricity use was estimated at 0.33 Wh, versus a mean of 2.9 Wh. Median on-site water use was 0.002 mL per request. For U.S. sites, the separate median estimate for water consumed in generating electricity was 0.91 mL. The study covered a sample of the company’s inference fleet, not the full lifecycle of its models.",
+      "sources": [
+        {
+          "name": "OpenAI technical report",
+          "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+        }
+      ],
+      "angle": "AOW scenario: The town receives two water ledgers. The server hall’s meter barely moves. The power station records a draw every time the night shift hears the same unanswered call."
+    },
+    {
+      "title": "MIT team improves two-qubit state fidelity with purity amplification",
+      "date": "2026-12-09",
+      "topic": "quantum",
+      "summary": "Using IBM superconducting processors, researchers combined up to five preparations of a two-qubit state and reported fidelity gains of up to about 10 percentage points under controlled noise conditions. The study demonstrated error suppression on a small circuit, not on a large fault-tolerant quantum computer.",
+      "sources": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209"
+        }
+      ],
+      "angle": "AOW scenario: A technician stacks five damaged reels to recover a clean image. The only thing in all five is a wet handprint on the inside of the observation glass."
     },
     {
       "title": "Anthropic documents coordination failures in teams of AI agents",
@@ -95,45 +134,6 @@
         }
       ],
       "angle": "AOW scenario: Five instruments disagree on where the signal began. All five mark the same instant: two seconds before the subject was shown the image."
-    },
-    {
-      "title": "Google Cloud begins wider rollout of monitoring and policy controls for AI agents",
-      "date": "2026-12-09",
-      "topic": "ai",
-      "summary": "Google Cloud announced a general-availability rollout that includes context-based rules for agent actions, a central catalog for managing access to agent tools, and alerts for abnormal behavior such as execution loops. These are vendor-described controls, not evidence that they catch every unsafe action.",
-      "sources": [
-        {
-          "name": "Google Cloud",
-          "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month"
-        }
-      ],
-      "angle": "AOW scenario: The monitor flagged a loop after the third pass. The first two passes were logged as separate operators."
-    },
-    {
-      "title": "NASA completes preparations for an Antarctic balloon flight to study exoplanet atmospheres",
-      "date": "2026-12-09",
-      "topic": "ocean-space",
-      "summary": "NASA says its EXCITE telescope is ready for a multiday balloon flight from Antarctica. The instrument is designed to track infrared light across complete orbits of hot gas giants to study how heat and atmospheric compounds are distributed. The agency announced readiness, not a launch or new observations.",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/"
-        }
-      ],
-      "angle": "AOW scenario: The telescope has not left the hangar. The printer is already feeding out the nightside trace."
-    },
-    {
-      "title": "MIT to host a Google quantum computer in its new shared research lab",
-      "date": "2026-12-09",
-      "topic": "quantum",
-      "summary": "MIT and Google Quantum AI announced plans to install a Google quantum computer at MIT’s Quantum Systems Laboratory, the company’s first such installation in a university research lab. MIT expects the machine to be available to its researchers and other eligible institutions when the lab opens in 2028. The system is not yet on campus.",
-      "sources": [
-        {
-          "name": "Massachusetts Institute of Technology",
-          "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
-        }
-      ],
-      "angle": "AOW scenario: The Building 39 booking ledger has an entry for the quantum machine two years before delivery. It is the only booking marked PRESENT."
     }
   ]
 }
