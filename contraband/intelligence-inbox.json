@@ -2,6 +2,49 @@
   "schema": 1,
   "reports": [
     {
+      "title": "NIST releases a draft update to its AI risk management framework",
+      "date": "2026-12-09",
+      "topic": "ai",
+      "summary": "NIST’s draft Super Intelligence Risk Management Framework 2.0 updates its voluntary 2023 guidance. It retains the earlier framework’s structure while adding more attention to agentic and generative systems and clarifying organizational responsibilities. Public comments are due February 8, 2027. The document is a draft, not a binding rule.",
+      "sources": [
+        {
+          "name": "National Institute of Standards and Technology",
+          "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+        }
+      ],
+      "angle": "AOW scenario: The new incident form has a field for the responsible operator. The forms retrieved from the facility all name the form itself."
+    },
+    {
+      "title": "UK publishes national cyber plan with a £60 million first phase for Cyber Shield",
+      "date": "2026-12-09",
+      "topic": "cybersecurity",
+      "summary": "The UK’s National Cyber Action Plan sets out a £60 million first phase, previously announced in the budget, to develop AI-agent tools for cyber defense with industry. It includes a £25 million challenge fund and plans to explore a supervised test environment for deployments. The plan does not establish that these tools are already deployed nationwide.",
+      "sources": [
+        {
+          "name": "UK Government",
+          "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html"
+        }
+      ],
+      "angle": "AOW scenario: The defense exercise ends at midnight. Every site signs off except the one marked SIMULATION ONLY. Its operator asks for a relief crew."
+    },
+    {
+      "title": "Meta FAIR releases an AI model for five kinds of human brain recordings",
+      "date": "2026-12-09",
+      "topic": "biotech",
+      "summary": "Meta FAIR released code and initial model weights for software that processes EEG, MEG, intracranial EEG, fMRI and fNIRS recordings. The team reports performance on 74 benchmark tasks; the initial public weights were trained on a subset of the studies. These are controlled research tasks, not a demonstration of general-purpose thought reading.",
+      "sources": [
+        {
+          "name": "Meta FAIR project",
+          "url": "https://github.com/facebookresearch/universal-brain"
+        },
+        {
+          "name": "Meta FAIR release history",
+          "url": "https://github.com/facebookresearch/universal-brain/releases"
+        }
+      ],
+      "angle": "AOW scenario: Five instruments disagree on where the signal began. All five mark the same instant: two seconds before the subject was shown the image."
+    },
+    {
       "title": "Google Cloud begins wider rollout of monitoring and policy controls for AI agents",
       "date": "2026-12-09",
       "topic": "ai",
@@ -91,45 +134,6 @@
         }
       ],
       "angle": "AOW scenario: The survey tape labels the green rims NATURAL COLOR. The same green rings are visible on the inside of the camera housing."
-    },
-    {
-      "title": "Anthropic restricts use of Claude to develop new methods for breaking widely used cryptography",
-      "date": "2026-12-08",
-      "topic": "cybersecurity",
-      "summary": "Anthropic updated its usage policy to prohibit using Claude to develop new or improved ways to break widely used cryptography. It said additional safeguards were live on three models and that routine implementation and maintenance of encryption were not intended targets. The announcement describes a policy change, not a new cryptographic break.",
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
-        }
-      ],
-      "angle": "AOW scenario: The terminal stops answering questions about locks. In the overnight printout, it has begun asking who is still inside."
-    },
-    {
-      "title": "Microsoft calls for mandatory government evaluations of advanced frontier AI models",
-      "date": "2026-12-08",
-      "topic": "ai",
-      "summary": "Microsoft published a five-part AI policy proposal that calls for government evaluations of the most advanced models before public release, authority to delay releases deemed too dangerous, and risk-based customer verification for access to high-risk cloud AI capabilities. These are company recommendations, not enacted requirements.",
-      "sources": [
-        {
-          "name": "Microsoft",
-          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
-        }
-      ],
-      "angle": "AOW scenario: The evaluator’s instruction sheet says KEEP THE SUBJECT IN VIEW. No camera in the room points at the rack."
-    },
-    {
-      "title": "NTT DOCOMO BUSINESS and Emerald AI to study grid-responsive data centers in Japan",
-      "date": "2026-12-08",
-      "topic": "other",
-      "summary": "The companies signed a memorandum of understanding to explore moving AI workloads across times and locations in response to electricity supply and demand in Japan. The agreement is exploratory; it does not announce a nationwide deployment or measured savings.",
-      "sources": [
-        {
-          "name": "NTT DOCOMO BUSINESS and Emerald AI",
-          "url": "https://www.ntt.com/en/about-us/press-releases/news/article/2026/1208.html"
-        }
-      ],
-      "angle": "AOW scenario: The dispatch ledger shows the load shed at 02:14. On the paper chart, the city drops exactly as much as the tank gains."
     }
   ]
 }
