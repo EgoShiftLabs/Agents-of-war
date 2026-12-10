@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "ESA confirms both BepiColombo orbiters are transmitting separately at Mercury",
+      "date": "2026-12-10",
+      "topic": "ocean-space",
+      "summary": "ESA’s December 10 mission update reports that ground stations received signals from both ESA’s Mercury Planetary Orbiter and JAXA’s Mio after separation. Initial telemetry showed ESA’s orbiter had switched to its expected standalone state. The teams were still reviewing detailed telemetry and checking both spacecraft.",
+      "sources": [
+        {
+          "name": "European Space Agency",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+        }
+      ],
+      "angle": "AOW scenario: Two carriers return after separation. On the strip chart, a third trace continues under the old call sign."
+    },
+    {
       "title": "NIST releases a draft update to its AI risk management framework",
       "date": "2026-12-09",
       "topic": "ai",
@@ -97,43 +110,30 @@
       "angle": "AOW scenario: The bank’s migration register has a box for every lock and every key. One branch sends back a single entry: VAULT STILL RECOGNIZES FORMER STAFF."
     },
     {
-      "title": "AWS and Odyssey report faster interactive world-model rendering on cloud GPUs",
+      "title": "Quantum Machines launches an AI agent to calibrate quantum processors",
       "date": "2026-12-08",
-      "topic": "ai",
-      "summary": "AWS and Odyssey report raising Odyssey-2 Max output from 10.0 to 13.3 frames per second on the same newer cloud GPU type after software tuning. The reported rate was about 2.1 times the older GPU baseline but still below the project’s 16-frame-per-second target. The result measures rendering throughput, not simulation accuracy.",
+      "topic": "quantum",
+      "summary": "Quantum Machines says its Quanta system calibrated previously unseen processors with tens of qubits without human intervention during calibration. In early demonstrations, the company reported 99.9% median single-qubit gate fidelity and up to 98.7% two-qubit gate fidelity. Those are vendor-reported calibration results, not proof of reliable operation across all processor designs.",
       "sources": [
         {
-          "name": "AWS and Odyssey",
-          "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
+          "name": "Quantum Machines",
+          "url": "https://www.quantum-machines.co/press-release/quanta-agentic-ai-quantum-control/"
         }
       ],
-      "angle": "AOW scenario: The simulation is still a few frames short of real time. In the control room, the missing frames arrive first."
+      "angle": "AOW scenario: The agent completes calibration before the shift change. In the maintenance log, every operator is marked OUT OF TOLERANCE."
     },
     {
-      "title": "NASA’s IMAP detects a filament near the edge of the heliosphere",
+      "title": "QuEra releases software for simulating future quantum processors",
       "date": "2026-12-08",
-      "topic": "ocean-space",
-      "summary": "Maps built from the first six months of NASA’s IMAP measurements resolved a wispy filament near the heliosphere’s outer edge. Researchers think it may trace a vortex formed where fast and slow solar winds interact. They plan to track the filament’s motion to test that explanation.",
+      "topic": "quantum",
+      "summary": "QuEra announced an open-source framework that uses conventional GPUs to model quantum circuits and hardware-specific sources of error such as atom loss. In an earlier preprint, QuEra and NVIDIA reported simulating an error-correction routine involving more than 1,400 physical qubits. The benchmark was a simulation, not a run on a processor of that size.",
       "sources": [
         {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+          "name": "QuEra Computing",
+          "url": "https://www.quera.com/press-releases/quera-computing-publishes-open-source-quantum-digital-twin-framework-an-early-result-of-multi-year-research-collaboration-with-nvidia"
         }
       ],
-      "angle": "AOW scenario: In successive frames the filament shifts as predicted. A crease in the paper map shifts with it."
-    },
-    {
-      "title": "Zoological Survey of India describes a new coral species from Lakshadweep",
-      "date": "2026-12-08",
-      "topic": "ocean-space",
-      "summary": "Researchers formally described Blastomussa angularis, a violet-to-blue stony coral with green margins documented 35 meters deep off Bangaram Island. The December announcement identifies it as the first record of the genus in Lakshadweep; the underwater surveys were conducted in 2019 and 2020.",
-      "sources": [
-        {
-          "name": "Government of India Press Information Bureau",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346914&lang=2&reg=48"
-        }
-      ],
-      "angle": "AOW scenario: The survey tape labels the green rims NATURAL COLOR. The same green rings are visible on the inside of the camera housing."
+      "angle": "AOW scenario: The digital twin models the loss of a single atom. The next morning, the empty equipment rack carries a matching service tag."
     }
   ]
 }
