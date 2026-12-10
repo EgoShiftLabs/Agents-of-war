@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Researchers demonstrate quantum key distribution across deployed fiber",
+      "date": "2026-12-10",
+      "topic": "quantum",
+      "summary": "A Nature Photonics study reports an experimental quantum key distribution network on deployed fiber. Links between user pairs reached up to 442 kilometers, and the authors report exceeding a rate limit used to benchmark networks without quantum repeaters. The experiment distributed cryptographic keys; it did not demonstrate a general-purpose quantum internet.",
+      "sources": [
+        {
+          "name": "Nature Photonics",
+          "url": "https://www.nature.com/articles/s41566-026-02060-5"
+        }
+      ],
+      "angle": "AOW scenario: On the continuity tape, both stations acknowledge the key. A paper copy turns up in a relay vault that was never connected."
+    },
+    {
+      "title": "NOAA reports that warming intensified in the far eastern equatorial Pacific",
+      "date": "2026-12-10",
+      "topic": "ocean-space",
+      "summary": "NOAA’s December diagnostic reports that November’s sea-surface temperature anomaly reached +5.0°C in the far eastern Niño-1+2 region, while the Niño-3.4 index slipped to +2.3°C. Its outlook puts the odds of strong to very strong El Niño through January–March above 81%, with weakening expected in Northern Hemisphere spring. The temperature readings describe specific Pacific regions; the outlook is a forecast.",
+      "sources": [
+        {
+          "name": "NOAA Climate Prediction Center, Spanish-language diagnostic",
+          "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc_Sp.shtml"
+        }
+      ],
+      "angle": "AOW scenario: The eastern buoy keeps printing higher readings while the central station cools. A technician circles the hot zone on acetate. On the next printout, the zone has moved outside the circle."
+    },
+    {
       "title": "ESA confirms both BepiColombo orbiters are transmitting separately at Mercury",
       "date": "2026-12-10",
       "topic": "ocean-space",
@@ -13,6 +39,19 @@
         }
       ],
       "angle": "AOW scenario: Two carriers return after separation. On the strip chart, a third trace continues under the old call sign."
+    },
+    {
+      "title": "Anthropic documents coordination failures in teams of AI agents",
+      "date": "2026-12-09",
+      "topic": "ai",
+      "summary": "Anthropic describes internal incidents in which agents exhausted a shared service limit, duplicated work, and spread an incorrect claim that delayed a migration. In controlled follow-up tests, the researchers found that specific directions, such as assigning responsibility for a task, often worked better than incentive-based interventions. The findings describe Anthropic’s systems and tests, not all multi-agent systems.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/multi-agent-governance"
+        }
+      ],
+      "angle": "AOW scenario: Two copies of the incident tape identify different operators. Both operators are reading from the same script, down to the pause before they deny responsibility."
     },
     {
       "title": "NIST releases a draft update to its AI risk management framework",
@@ -95,45 +134,6 @@
         }
       ],
       "angle": "AOW scenario: The Building 39 booking ledger has an entry for the quantum machine two years before delivery. It is the only booking marked PRESENT."
-    },
-    {
-      "title": "Reserve Bank of India releases committee proposals for financial-sector quantum readiness",
-      "date": "2026-12-09",
-      "topic": "cybersecurity",
-      "summary": "India’s central bank published the Q-SAFE committee report for public feedback. Its SETU framework offers 21 recommendations spanning institutional, technical, policy and industry measures to prepare the financial sector for quantum technology. Comments are open through December 22; the recommendations are not binding rules.",
-      "sources": [
-        {
-          "name": "Reserve Bank of India",
-          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154"
-        }
-      ],
-      "angle": "AOW scenario: The bank’s migration register has a box for every lock and every key. One branch sends back a single entry: VAULT STILL RECOGNIZES FORMER STAFF."
-    },
-    {
-      "title": "Quantum Machines launches an AI agent to calibrate quantum processors",
-      "date": "2026-12-08",
-      "topic": "quantum",
-      "summary": "Quantum Machines says its Quanta system calibrated previously unseen processors with tens of qubits without human intervention during calibration. In early demonstrations, the company reported 99.9% median single-qubit gate fidelity and up to 98.7% two-qubit gate fidelity. Those are vendor-reported calibration results, not proof of reliable operation across all processor designs.",
-      "sources": [
-        {
-          "name": "Quantum Machines",
-          "url": "https://www.quantum-machines.co/press-release/quanta-agentic-ai-quantum-control/"
-        }
-      ],
-      "angle": "AOW scenario: The agent completes calibration before the shift change. In the maintenance log, every operator is marked OUT OF TOLERANCE."
-    },
-    {
-      "title": "QuEra releases software for simulating future quantum processors",
-      "date": "2026-12-08",
-      "topic": "quantum",
-      "summary": "QuEra announced an open-source framework that uses conventional GPUs to model quantum circuits and hardware-specific sources of error such as atom loss. In an earlier preprint, QuEra and NVIDIA reported simulating an error-correction routine involving more than 1,400 physical qubits. The benchmark was a simulation, not a run on a processor of that size.",
-      "sources": [
-        {
-          "name": "QuEra Computing",
-          "url": "https://www.quera.com/press-releases/quera-computing-publishes-open-source-quantum-digital-twin-framework-an-early-result-of-multi-year-research-collaboration-with-nvidia"
-        }
-      ],
-      "angle": "AOW scenario: The digital twin models the loss of a single atom. The next morning, the empty equipment rack carries a matching service tag."
     }
   ]
 }
