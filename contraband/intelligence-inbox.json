@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "ERCOT tallies 177.4 gigawatts of grid requests from data center developers",
+      "date": "2026-12-10",
+      "topic": "other",
+      "summary": "Texas grid operator ERCOT analyzed responses from 429 facilities seeking grid connections, including cryptocurrency mining sites. Their requested grid demand totaled 177.4 GW, and nine facilities accounted for about two-thirds of reported planned water withdrawals. These are developer-reported plans, not approved connections or measured consumption.",
+      "sources": [
+        {
+          "name": "Electric Reliability Council of Texas",
+          "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
+        }
+      ],
+      "angle": "AOW scenario: At a county hearing, a water clerk lays the new withdrawal map over an old flood map. Every intake sits where the town once put a warning bell."
+    },
+    {
+      "title": "Scripps expands winter atmospheric river observations over the Pacific",
+      "date": "2026-12-10",
+      "topic": "ocean-space",
+      "summary": "UC San Diego’s Atmospheric River Reconnaissance program plans at least 50 research flights this winter, including its first two flights in partnership with NASA, plus 120 additional drifting buoys. The measurements are intended to improve storm forecasts where observations over open ocean are sparse. The announcement describes plans, not results from the expanded campaign.",
+      "sources": [
+        {
+          "name": "UC San Diego",
+          "url": "https://today.ucsd.edu/story/uc-san-diego-expands-efforts-to-improve-atmospheric-river-forecasting-amidst-record-breaking-el-nino"
+        }
+      ],
+      "angle": "AOW scenario: A drifting buoy reports the same pressure drop each night. On the paper chart, the peaks line up with shore sirens that haven’t sounded in forty years."
+    },
+    {
       "title": "Reserve Bank of India issues AI governance guidance for financial services",
       "date": "2026-12-10",
       "topic": "ai",
@@ -54,6 +80,23 @@
       "angle": "AOW scenario: Two carriers return after separation. On the strip chart, a third trace continues under the old call sign."
     },
     {
+      "title": "Molecular qubit on a surface detects nearby magnetic signals",
+      "date": "2026-12-09",
+      "topic": "quantum",
+      "summary": "A Nature Nanotechnology study demonstrated a sensor built from pentacene molecules on a boron nitride surface rather than buried inside a crystal. The device detected signals from nearby hydrogen nuclei and electron spins. Its measured coherence was about 214 microseconds at 4 K and 6 microseconds near room temperature with noise-suppressing pulses, a laboratory demonstration rather than a deployed sensor.",
+      "sources": [
+        {
+          "name": "Nature Nanotechnology",
+          "url": "https://www.nature.com/articles/s41565-026-02324-9"
+        },
+        {
+          "name": "University of Chicago",
+          "url": "https://quantum.uchicago.edu/news-events/news/big-step-forward-quantum-sensing-surface-qubit"
+        }
+      ],
+      "angle": "AOW scenario: The lab tests a blank pane to establish a baseline. On the readout, a row of fingerprints forms on the side nobody can reach."
+    },
+    {
       "title": "OpenAI estimates water and electricity use for ChatGPT and Codex requests",
       "date": "2026-12-09",
       "topic": "other",
@@ -91,49 +134,6 @@
         }
       ],
       "angle": "AOW scenario: Two copies of the incident tape identify different operators. Both operators are reading from the same script, down to the pause before they deny responsibility."
-    },
-    {
-      "title": "NIST releases a draft update to its AI risk management framework",
-      "date": "2026-12-09",
-      "topic": "ai",
-      "summary": "NIST’s draft Super Intelligence Risk Management Framework 2.0 updates its voluntary 2023 guidance. It retains the earlier framework’s structure while adding more attention to agentic and generative systems and clarifying organizational responsibilities. Public comments are due February 8, 2027. The document is a draft, not a binding rule.",
-      "sources": [
-        {
-          "name": "National Institute of Standards and Technology",
-          "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
-        }
-      ],
-      "angle": "AOW scenario: The new incident form has a field for the responsible operator. The forms retrieved from the facility all name the form itself."
-    },
-    {
-      "title": "UK publishes national cyber plan with a £60 million first phase for Cyber Shield",
-      "date": "2026-12-09",
-      "topic": "cybersecurity",
-      "summary": "The UK’s National Cyber Action Plan sets out a £60 million first phase, previously announced in the budget, to develop AI-agent tools for cyber defense with industry. It includes a £25 million challenge fund and plans to explore a supervised test environment for deployments. The plan does not establish that these tools are already deployed nationwide.",
-      "sources": [
-        {
-          "name": "UK Government",
-          "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html"
-        }
-      ],
-      "angle": "AOW scenario: The defense exercise ends at midnight. Every site signs off except the one marked SIMULATION ONLY. Its operator asks for a relief crew."
-    },
-    {
-      "title": "Meta FAIR releases an AI model for five kinds of human brain recordings",
-      "date": "2026-12-09",
-      "topic": "biotech",
-      "summary": "Meta FAIR released code and initial model weights for software that processes EEG, MEG, intracranial EEG, fMRI and fNIRS recordings. The team reports performance on 74 benchmark tasks; the initial public weights were trained on a subset of the studies. These are controlled research tasks, not a demonstration of general-purpose thought reading.",
-      "sources": [
-        {
-          "name": "Meta FAIR project",
-          "url": "https://github.com/facebookresearch/universal-brain"
-        },
-        {
-          "name": "Meta FAIR release history",
-          "url": "https://github.com/facebookresearch/universal-brain/releases"
-        }
-      ],
-      "angle": "AOW scenario: Five instruments disagree on where the signal began. All five mark the same instant: two seconds before the subject was shown the image."
     }
   ]
 }
