@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "U.S. posts export licensing rule for selected quantum and semiconductor technologies",
+      "date": "2026-12-11",
+      "topic": "quantum",
+      "summary": "The Bureau of Industry and Security placed an interim final rule on public inspection establishing worldwide licensing requirements for selected technologies, including large-scale helium refrigeration systems and cryogenic circuit-design software. The text was filed December 11 and lists December 15 for formal publication. The rule says it takes effect upon publication, not on the filing date.",
+      "sources": [
+        {
+          "name": "Federal Register public inspection",
+          "url": "https://public-inspection.federalregister.gov/2026-25447.pdf"
+        }
+      ],
+      "angle": "AOW scenario: At a freight desk, the export manifest lists a refrigerator. The crossing record lists one occupant. The clerk keeps both copies."
+    },
+    {
       "title": "NASA shows two close tropical cyclones spinning on opposite sides of the equator",
       "date": "2026-12-11",
       "topic": "ocean-space",
@@ -13,6 +26,32 @@
         }
       ],
       "angle": "AOW scenario: A weather archivist folds the printout at the equator. The eyes don’t line up. The empty patch between them does, on every pass."
+    },
+    {
+      "title": "Anthropic delays next frontier pretraining and revises its automated research risk rating",
+      "date": "2026-12-10",
+      "topic": "ai",
+      "summary": "Anthropic changed its assessment of catastrophic risk from automated AI research from low to uncertain and said it delayed pretraining its next frontier model until January while improving security and alignment. Smaller research runs and post-training continue. The company reported some model-generated improvements reaching production, but not models building their successors from scratch.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ],
+      "angle": "AOW scenario: A shift supervisor stamps the next unit’s work order HOLD UNTIL JANUARY. The carbon copy comes back signed by the shift that hasn’t been hired."
+    },
+    {
+      "title": "QuTech receives approximately €6.1 million for three quantum engineering projects",
+      "date": "2026-12-10",
+      "topic": "quantum",
+      "summary": "QuTech says Dutch Research Council grants will fund automated tuning for spin qubits, links between quantum processors and dedicated memory, and real-time error decoding on a planned superconducting processor. The grants fund engineering and testing; they do not mark completion of those systems.",
+      "sources": [
+        {
+          "name": "QuTech",
+          "url": "https://qutech.nl/2026/12/10/three-nwo-kic-grants-help-qutech-turn-quantum-devices-into-scalable-systems/"
+        }
+      ],
+      "angle": "AOW scenario: On the first memory-transfer test, a technician moves one bit into storage. The receiver plays back the lullaby she was humming before the microphones were installed."
     },
     {
       "title": "University of Chicago announces award to develop atom-scale data storage",
@@ -91,45 +130,6 @@
         }
       ],
       "angle": "AOW scenario: Three banks deny three unrelated appeals. A clerk aligns the carbon copies and finds the same signature beneath all three letterheads."
-    },
-    {
-      "title": "Researchers demonstrate quantum key distribution across deployed fiber",
-      "date": "2026-12-10",
-      "topic": "quantum",
-      "summary": "A Nature Photonics study reports an experimental quantum key distribution network on deployed fiber. Links between user pairs reached up to 442 kilometers, and the authors report exceeding a rate limit used to benchmark networks without quantum repeaters. The experiment distributed cryptographic keys; it did not demonstrate a general-purpose quantum internet.",
-      "sources": [
-        {
-          "name": "Nature Photonics",
-          "url": "https://www.nature.com/articles/s41566-026-02060-5"
-        }
-      ],
-      "angle": "AOW scenario: On the continuity tape, both stations acknowledge the key. A paper copy turns up in a relay vault that was never connected."
-    },
-    {
-      "title": "NOAA reports that warming intensified in the far eastern equatorial Pacific",
-      "date": "2026-12-10",
-      "topic": "ocean-space",
-      "summary": "NOAA’s December diagnostic reports that November’s sea-surface temperature anomaly reached +5.0°C in the far eastern Niño-1+2 region, while the Niño-3.4 index slipped to +2.3°C. Its outlook puts the odds of strong to very strong El Niño through January–March above 81%, with weakening expected in Northern Hemisphere spring. The temperature readings describe specific Pacific regions; the outlook is a forecast.",
-      "sources": [
-        {
-          "name": "NOAA Climate Prediction Center, Spanish-language diagnostic",
-          "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc_Sp.shtml"
-        }
-      ],
-      "angle": "AOW scenario: The eastern buoy keeps printing higher readings while the central station cools. A technician circles the hot zone on acetate. On the next printout, the zone has moved outside the circle."
-    },
-    {
-      "title": "ESA confirms both BepiColombo orbiters are transmitting separately at Mercury",
-      "date": "2026-12-10",
-      "topic": "ocean-space",
-      "summary": "ESA’s December 10 mission update reports that ground stations received signals from both ESA’s Mercury Planetary Orbiter and JAXA’s Mio after separation. Initial telemetry showed ESA’s orbiter had switched to its expected standalone state. The teams were still reviewing detailed telemetry and checking both spacecraft.",
-      "sources": [
-        {
-          "name": "European Space Agency",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
-        }
-      ],
-      "angle": "AOW scenario: Two carriers return after separation. On the strip chart, a third trace continues under the old call sign."
     }
   ]
 }
