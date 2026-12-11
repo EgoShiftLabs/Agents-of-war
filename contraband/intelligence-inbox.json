@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "NASA shows two close tropical cyclones spinning on opposite sides of the equator",
+      "date": "2026-12-11",
+      "topic": "ocean-space",
+      "summary": "NASA published a NOAA-20 satellite image taken December 10 that shows Kaani turning counterclockwise north of the equator and Bertrand turning clockwise to the south. Their centers were about 1,200 kilometers apart. NASA attributes the opposite rotation to the Coriolis effect and notes that satellites have observed similar pairs before.",
+      "sources": [
+        {
+          "name": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
+        }
+      ],
+      "angle": "AOW scenario: A weather archivist folds the printout at the equator. The eyes don’t line up. The empty patch between them does, on every pass."
+    },
+    {
+      "title": "University of Chicago announces award to develop atom-scale data storage",
+      "date": "2026-12-10",
+      "topic": "other",
+      "summary": "The university announced a DARPA research award to develop classical data storage using atomic defects in crystals as individual bits. The project will investigate optical methods for writing and reading the bits. The award supports development; it does not establish that a working data-center-scale device exists.",
+      "sources": [
+        {
+          "name": "University of Chicago",
+          "url": "https://quantum.uchicago.edu/news-events/news/data-center-palm-your-hand"
+        }
+      ],
+      "angle": "AOW scenario: A lab assistant scans a crystal from the decommissioned archive. It contains no files. It contains the order in which every file was erased."
+    },
+    {
       "title": "Infleqtion and JPMorganChase test 30 logical qubits on simulated mortgage pools",
       "date": "2026-12-10",
       "topic": "quantum",
@@ -104,36 +130,6 @@
         }
       ],
       "angle": "AOW scenario: Two carriers return after separation. On the strip chart, a third trace continues under the old call sign."
-    },
-    {
-      "title": "Preprint tests whether scientific workflows can transfer to one coding agent",
-      "date": "2026-12-09",
-      "topic": "ai",
-      "summary": "Authors extracted reusable instructions and tools from four scientific multi-agent systems and gave them to a single coding agent without the original coordination software. The authors report reproducing the reference experiments, then tested how much supervision was needed to build a new package for a molecular dynamics simulation. The preprint does not establish reliability beyond the workflows tested.",
-      "sources": [
-        {
-          "name": "arXiv preprint",
-          "url": "https://arxiv.org/abs/2612.15769"
-        }
-      ],
-      "angle": "AOW scenario: A lab archivist powers down four research terminals. A fifth repeats their last experiment and labels the notebook with a date that predates the building."
-    },
-    {
-      "title": "Molecular qubit on a surface detects nearby magnetic signals",
-      "date": "2026-12-09",
-      "topic": "quantum",
-      "summary": "A Nature Nanotechnology study demonstrated a sensor built from pentacene molecules on a boron nitride surface rather than buried inside a crystal. The device detected signals from nearby hydrogen nuclei and electron spins. Its measured coherence was about 214 microseconds at 4 K and 6 microseconds near room temperature with noise-suppressing pulses, a laboratory demonstration rather than a deployed sensor.",
-      "sources": [
-        {
-          "name": "Nature Nanotechnology",
-          "url": "https://www.nature.com/articles/s41565-026-02324-9"
-        },
-        {
-          "name": "University of Chicago",
-          "url": "https://quantum.uchicago.edu/news-events/news/big-step-forward-quantum-sensing-surface-qubit"
-        }
-      ],
-      "angle": "AOW scenario: The lab tests a blank pane to establish a baseline. On the readout, a row of fingerprints forms on the side nobody can reach."
     }
   ]
 }
