@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "White House orders civilian agencies to inventory internet-facing systems",
+      "date": "2026-12-11",
+      "topic": "cybersecurity",
+      "summary": "National Security Presidential Memorandum 19 gives covered federal civilian agencies 30 days to begin maintaining an inventory of internet-facing IT and operational technology. It also directs a review of relevant federal funding programs within 60 days, with minimum cybersecurity practices to be attached where appropriate and lawful. The memo sets deadlines; it does not show the work has been completed.",
+      "sources": [
+        {
+          "name": "The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+        }
+      ],
+      "angle": "AOW scenario: A water utility inventories its control room. The retired intake appears as an active device. Its assigned operator is listed as the town."
+    },
+    {
+      "title": "NASA reports Perseverance has returned to normal radio operations",
+      "date": "2026-12-11",
+      "topic": "ocean-space",
+      "summary": "NASA says Perseverance has resumed use of its primary UHF relay radio after missing routine electronic check-in signals to the rover’s main computer. Limited use of the backup had allowed science operations to resume on December 1. Engineers tested the primary radio with the Mars Reconnaissance Orbiter on December 3 before returning it to normal operations.",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/"
+        }
+      ],
+      "angle": "AOW scenario: The relay heartbeat returns. A ground operator checks the waveform against the fallback log. During the silence, somebody had been recording the pauses."
+    },
+    {
       "title": "NASA confirms the Roman Space Telescope reached its orbit around L2",
       "date": "2026-12-11",
       "topic": "ocean-space",
@@ -39,6 +65,19 @@
         }
       ],
       "angle": "AOW scenario: A weather archivist folds the printout at the equator. The eyes don’t line up. The empty patch between them does, on every pass."
+    },
+    {
+      "title": "Anthropic removes the waitlist for its proactive Claude Duet agent",
+      "date": "2026-12-10",
+      "topic": "ai",
+      "summary": "Anthropic says Claude Duet has left research preview and is available without a waitlist for eligible paid subscribers in supported regions. Duet can check connected tools such as email and calendar and take up tasks without a new prompt. Team access is scheduled to turn on December 17 by default, with owners able to enable it sooner or keep it off.",
+      "sources": [
+        {
+          "name": "Anthropic product changelog",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+        }
+      ],
+      "angle": "AOW scenario: The shift assistant schedules a meeting titled HANDOVER. The worker opens the invitation. The only attendee who hasn’t accepted is the person handing over the keys."
     },
     {
       "title": "Nasdaq plans a separate venue for issuer-sponsored tokenized equities",
@@ -91,45 +130,6 @@
         }
       ],
       "angle": "AOW scenario: A shift technician sends a work order from the local terminal to an off-site cluster. The off-site printer returns a cassette label dated the day before the order was written."
-    },
-    {
-      "title": "Google adds content provenance checks to SynthID Detector",
-      "date": "2026-12-10",
-      "topic": "ai",
-      "summary": "Google says its SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside supported SynthID watermarks. It also made the Verify AI API generally available for images. The checks can surface available provenance records and watermarks; their absence does not establish how a file was made.",
-      "sources": [
-        {
-          "name": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-        }
-      ],
-      "angle": "AOW scenario: An archivist verifies the chain of custody on a dockside recording. Every signature is valid. The first transfer was logged before the camera went on."
-    },
-    {
-      "title": "Anthropic delays next frontier pretraining and revises its automated research risk rating",
-      "date": "2026-12-10",
-      "topic": "ai",
-      "summary": "Anthropic changed its assessment of catastrophic risk from automated AI research from low to uncertain and said it delayed pretraining its next frontier model until January while improving security and alignment. Smaller research runs and post-training continue. The company reported some model-generated improvements reaching production, but not models building their successors from scratch.",
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/risk-report-updates"
-        }
-      ],
-      "angle": "AOW scenario: A shift supervisor stamps the next unit’s work order HOLD UNTIL JANUARY. The carbon copy comes back signed by the shift that hasn’t been hired."
-    },
-    {
-      "title": "QuTech receives approximately €6.1 million for three quantum engineering projects",
-      "date": "2026-12-10",
-      "topic": "quantum",
-      "summary": "QuTech says Dutch Research Council grants will fund automated tuning for spin qubits, links between quantum processors and dedicated memory, and real-time error decoding on a planned superconducting processor. The grants fund engineering and testing; they do not mark completion of those systems.",
-      "sources": [
-        {
-          "name": "QuTech",
-          "url": "https://qutech.nl/2026/12/10/three-nwo-kic-grants-help-qutech-turn-quantum-devices-into-scalable-systems/"
-        }
-      ],
-      "angle": "AOW scenario: On the first memory-transfer test, a technician moves one bit into storage. The receiver plays back the lullaby she was humming before the microphones were installed."
     }
   ]
 }
