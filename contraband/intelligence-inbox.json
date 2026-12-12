@@ -28,6 +28,45 @@
       "angle": "AOW scenario: A weather archivist folds the printout at the equator. The eyes don’t line up. The empty patch between them does, on every pass."
     },
     {
+      "title": "Clear Street selected to clear trades for proposed NYSE digital venue",
+      "date": "2026-12-10",
+      "topic": "crypto",
+      "summary": "Clear Street announced that it had been selected as clearing broker for an NYSE-affiliated alternative trading system for tokenized U.S. equities. The planned Avalanche-based ledger would exchange tokenized shares and stablecoins in the same settlement transaction. The venue is pending regulatory approval; the announcement does not mark the start of trading.",
+      "sources": [
+        {
+          "name": "Clear Street",
+          "url": "https://www.clearstreet.io/news/press-releases/clear-street-selected-as-the-clearing-broker-for-nyse-digital-ats"
+        }
+      ],
+      "angle": "AOW scenario: A night clerk finds a completed trade with no buyer or seller. Both sides of the receipt say RETURN TO ORIGINAL OWNER."
+    },
+    {
+      "title": "Google demonstrates portable AI agent workloads in an open-source developer preview",
+      "date": "2026-12-10",
+      "topic": "ai",
+      "summary": "Google demonstrated running the same agent task definition on a local Kubernetes cluster and on Google Kubernetes Engine using the open-source AX developer preview. The remote run starts the task anew rather than moving a running process. This was a developer example, not a production reliability benchmark.",
+      "sources": [
+        {
+          "name": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/"
+        }
+      ],
+      "angle": "AOW scenario: A shift technician sends a work order from the local terminal to an off-site cluster. The off-site printer returns a cassette label dated the day before the order was written."
+    },
+    {
+      "title": "Google adds content provenance checks to SynthID Detector",
+      "date": "2026-12-10",
+      "topic": "ai",
+      "summary": "Google says its SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside supported SynthID watermarks. It also made the Verify AI API generally available for images. The checks can surface available provenance records and watermarks; their absence does not establish how a file was made.",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        }
+      ],
+      "angle": "AOW scenario: An archivist verifies the chain of custody on a dockside recording. Every signature is valid. The first transfer was logged before the camera went on."
+    },
+    {
       "title": "Anthropic delays next frontier pretraining and revises its automated research risk rating",
       "date": "2026-12-10",
       "topic": "ai",
@@ -91,45 +130,6 @@
         }
       ],
       "angle": "AOW scenario: The emergency drill asks every utility to name a backup contact. A municipal dispatcher finds that all the sealed envelopes point to the same empty desk."
-    },
-    {
-      "title": "ERCOT tallies 177.4 gigawatts of grid requests from data center developers",
-      "date": "2026-12-10",
-      "topic": "other",
-      "summary": "Texas grid operator ERCOT analyzed responses from 429 facilities seeking grid connections, including cryptocurrency mining sites. Their requested grid demand totaled 177.4 GW, and nine facilities accounted for about two-thirds of reported planned water withdrawals. These are developer-reported plans, not approved connections or measured consumption.",
-      "sources": [
-        {
-          "name": "Electric Reliability Council of Texas",
-          "url": "https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf"
-        }
-      ],
-      "angle": "AOW scenario: At a county hearing, a water clerk lays the new withdrawal map over an old flood map. Every intake sits where the town once put a warning bell."
-    },
-    {
-      "title": "Scripps expands winter atmospheric river observations over the Pacific",
-      "date": "2026-12-10",
-      "topic": "ocean-space",
-      "summary": "UC San Diego’s Atmospheric River Reconnaissance program plans at least 50 research flights this winter, including its first two flights in partnership with NASA, plus 120 additional drifting buoys. The measurements are intended to improve storm forecasts where observations over open ocean are sparse. The announcement describes plans, not results from the expanded campaign.",
-      "sources": [
-        {
-          "name": "UC San Diego",
-          "url": "https://today.ucsd.edu/story/uc-san-diego-expands-efforts-to-improve-atmospheric-river-forecasting-amidst-record-breaking-el-nino"
-        }
-      ],
-      "angle": "AOW scenario: A drifting buoy reports the same pressure drop each night. On the paper chart, the peaks line up with shore sirens that haven’t sounded in forty years."
-    },
-    {
-      "title": "Reserve Bank of India issues AI governance guidance for financial services",
-      "date": "2026-12-10",
-      "topic": "ai",
-      "summary": "India’s central bank published best-practice guidance covering AI used in or tied to financial services, including third-party dependencies, customer protection and independent oversight. The guidance sets out principles; the RBI says it may issue specific regulations later.",
-      "sources": [
-        {
-          "name": "Reserve Bank of India",
-          "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170"
-        }
-      ],
-      "angle": "AOW scenario: Three banks deny three unrelated appeals. A clerk aligns the carbon copies and finds the same signature beneath all three letterheads."
     }
   ]
 }
