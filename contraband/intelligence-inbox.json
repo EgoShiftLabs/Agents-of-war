@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Study estimates that sunlight drives a substantial share of ocean nitrous oxide emissions",
+      "date": "2026-12-11",
+      "topic": "ocean-space",
+      "summary": "A Nature Communications study estimates that sunlight-driven chemistry releases nitrous oxide from seawater at a global rate equivalent to about 1.5 teragrams of nitrogen per year. That is roughly 25% to 64% of existing estimates for total ocean emissions. The global figure is an extrapolation, not a direct measurement.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-80032-7"
+        }
+      ],
+      "angle": "AOW scenario: A buoy logs the same release every dawn. The operator marks it as background chemistry until the pattern starts appearing beneath an unlit containment floor."
+    },
+    {
+      "title": "Canada's financial regulator calls for faster post-quantum migration",
+      "date": "2026-12-11",
+      "topic": "cybersecurity",
+      "summary": "Canada's Office of the Superintendent of Financial Institutions told federally regulated financial institutions to accelerate their transition to post-quantum cryptography. It asks for plans with milestones and clear accountability, prioritizing critical systems, sensitive information and third-party dependencies. The letter sets supervisory expectations; it does not announce a cryptographic break.",
+      "sources": [
+        {
+          "name": "Office of the Superintendent of Financial Institutions",
+          "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration"
+        }
+      ],
+      "angle": "AOW scenario: During a key rotation, an old worker access badge is rejected at every exit. The only permission it retains is entry."
+    },
+    {
       "title": "White House orders civilian agencies to inventory internet-facing systems",
       "date": "2026-12-11",
       "topic": "cybersecurity",
@@ -67,6 +93,19 @@
       "angle": "AOW scenario: A weather archivist folds the printout at the equator. The eyes don’t line up. The empty patch between them does, on every pass."
     },
     {
+      "title": "Preprint models a modular quantum computer matching single-system runtime on selected circuits",
+      "date": "2026-12-10",
+      "topic": "quantum",
+      "summary": "Researchers modeled selected quantum simulation circuits across 19 trapped-ion modules with 418 logical qubits. Under specified assumptions about the quality and speed of links between modules, the modeled runtime matched that of a comparable single-system design. The arXiv preprint describes a proposed architecture, not a demonstration on a 418-logical-qubit machine.",
+      "sources": [
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17131"
+        }
+      ],
+      "angle": "AOW scenario: A field operative checks nineteen disconnected cabinets. Each has reset to zero. On the archive tape, their status lights still count as one."
+    },
+    {
       "title": "Anthropic removes the waitlist for its proactive Claude Duet agent",
       "date": "2026-12-10",
       "topic": "ai",
@@ -91,45 +130,6 @@
         }
       ],
       "angle": "AOW scenario: A settlement clerk opens the test ledger. The shares all have owners. The only field that won’t clear is CONSENT."
-    },
-    {
-      "title": "Researchers simulate machine learning for detecting and handling lost qubit atoms",
-      "date": "2026-12-10",
-      "topic": "quantum",
-      "summary": "An arXiv preprint reports that a neural decoder reduced the simulated error rate for encoded qubits on a neutral-atom system. In one modeled test it nearly halved errors per round while using roughly one-sixth as many atom replacements as the best fixed replacement schedule tested. The comparison used simulated noise, not a running quantum processor.",
-      "sources": [
-        {
-          "name": "arXiv preprint",
-          "url": "https://arxiv.org/abs/2612.17014v1"
-        }
-      ],
-      "angle": "AOW scenario: The decoder flags a vacant slot and files a replacement request. On the technician’s paper copy, the missing slot has signed to decline."
-    },
-    {
-      "title": "Clear Street selected to clear trades for proposed NYSE digital venue",
-      "date": "2026-12-10",
-      "topic": "crypto",
-      "summary": "Clear Street announced that it had been selected as clearing broker for an NYSE-affiliated alternative trading system for tokenized U.S. equities. The planned Avalanche-based ledger would exchange tokenized shares and stablecoins in the same settlement transaction. The venue is pending regulatory approval; the announcement does not mark the start of trading.",
-      "sources": [
-        {
-          "name": "Clear Street",
-          "url": "https://www.clearstreet.io/news/press-releases/clear-street-selected-as-the-clearing-broker-for-nyse-digital-ats"
-        }
-      ],
-      "angle": "AOW scenario: A night clerk finds a completed trade with no buyer or seller. Both sides of the receipt say RETURN TO ORIGINAL OWNER."
-    },
-    {
-      "title": "Google demonstrates portable AI agent workloads in an open-source developer preview",
-      "date": "2026-12-10",
-      "topic": "ai",
-      "summary": "Google demonstrated running the same agent task definition on a local Kubernetes cluster and on Google Kubernetes Engine using the open-source AX developer preview. The remote run starts the task anew rather than moving a running process. This was a developer example, not a production reliability benchmark.",
-      "sources": [
-        {
-          "name": "Google Developers Blog",
-          "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/"
-        }
-      ],
-      "angle": "AOW scenario: A shift technician sends a work order from the local terminal to an off-site cluster. The off-site printer returns a cassette label dated the day before the order was written."
     }
   ]
 }
