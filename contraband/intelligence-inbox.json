@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "NASA confirms the Roman Space Telescope reached its orbit around L2",
+      "date": "2026-12-11",
+      "topic": "ocean-space",
+      "summary": "NASA announced that Roman reached its operational orbit around the Sun–Earth system’s second Lagrange point on December 8 after a six-second engine burn. Its first public images came from instrument commissioning; NASA expects full science operations to begin by January 1, 2027.",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
+        }
+      ],
+      "angle": "AOW scenario: A ground operator files the final orbit correction. In the archived rehearsal, the receiver gives the same confirmation while the spacecraft is still on the ground."
+    },
+    {
       "title": "U.S. posts export licensing rule for selected quantum and semiconductor technologies",
       "date": "2026-12-11",
       "topic": "quantum",
@@ -26,6 +39,32 @@
         }
       ],
       "angle": "AOW scenario: A weather archivist folds the printout at the equator. The eyes don’t line up. The empty patch between them does, on every pass."
+    },
+    {
+      "title": "Nasdaq plans a separate venue for issuer-sponsored tokenized equities",
+      "date": "2026-12-10",
+      "topic": "crypto",
+      "summary": "Nasdaq announced Latitude ATS, a proposed venue for issuer-sponsored tokenized shares. It says it completed a settlement proof of concept with BNY and Payward in a test environment. Nasdaq targets the second quarter of 2027 for launch, subject to regulatory approval; the test was not live settlement.",
+      "sources": [
+        {
+          "name": "Nasdaq Investor Relations",
+          "url": "https://ir.nasdaq.com/node/111421/pdf"
+        }
+      ],
+      "angle": "AOW scenario: A settlement clerk opens the test ledger. The shares all have owners. The only field that won’t clear is CONSENT."
+    },
+    {
+      "title": "Researchers simulate machine learning for detecting and handling lost qubit atoms",
+      "date": "2026-12-10",
+      "topic": "quantum",
+      "summary": "An arXiv preprint reports that a neural decoder reduced the simulated error rate for encoded qubits on a neutral-atom system. In one modeled test it nearly halved errors per round while using roughly one-sixth as many atom replacements as the best fixed replacement schedule tested. The comparison used simulated noise, not a running quantum processor.",
+      "sources": [
+        {
+          "name": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.17014v1"
+        }
+      ],
+      "angle": "AOW scenario: The decoder flags a vacant slot and files a replacement request. On the technician’s paper copy, the missing slot has signed to decline."
     },
     {
       "title": "Clear Street selected to clear trades for proposed NYSE digital venue",
@@ -91,45 +130,6 @@
         }
       ],
       "angle": "AOW scenario: On the first memory-transfer test, a technician moves one bit into storage. The receiver plays back the lullaby she was humming before the microphones were installed."
-    },
-    {
-      "title": "University of Chicago announces award to develop atom-scale data storage",
-      "date": "2026-12-10",
-      "topic": "other",
-      "summary": "The university announced a DARPA research award to develop classical data storage using atomic defects in crystals as individual bits. The project will investigate optical methods for writing and reading the bits. The award supports development; it does not establish that a working data-center-scale device exists.",
-      "sources": [
-        {
-          "name": "University of Chicago",
-          "url": "https://quantum.uchicago.edu/news-events/news/data-center-palm-your-hand"
-        }
-      ],
-      "angle": "AOW scenario: A lab assistant scans a crystal from the decommissioned archive. It contains no files. It contains the order in which every file was erased."
-    },
-    {
-      "title": "Infleqtion and JPMorganChase test 30 logical qubits on simulated mortgage pools",
-      "date": "2026-12-10",
-      "topic": "quantum",
-      "summary": "The research partners report using Infleqtion’s neutral-atom quantum computer to group nine simulated home loans into three pools. The best sample that met every pooling constraint reached 89.7% of the optimum computed for the test. This was a small experiment on simulated loans, not a demonstration of quantum advantage or a live lending system.",
-      "sources": [
-        {
-          "name": "Infleqtion",
-          "url": "https://infleqtion.com/newsroom/announcements/jpmorganchase-and-infleqtion-test-logical-qubits-on-a-mortgage-pooling-problem/"
-        }
-      ],
-      "angle": "AOW scenario: In a demonstration with nine fictitious mortgages, a bank clerk recognizes her own address. The printout lists the house under collateral that was never returned."
-    },
-    {
-      "title": "House subcommittee examines readiness for major technology failures and AI-related incidents",
-      "date": "2026-12-10",
-      "topic": "cybersecurity",
-      "summary": "The House cybersecurity subcommittee held a hearing on preparedness for major cyber incidents, encryption risks and widespread technology failures. Its chair called for Congress to address gaps in reporting significant misuse of AI models. The hearing did not create a new reporting obligation.",
-      "sources": [
-        {
-          "name": "U.S. House Committee on Homeland Security",
-          "url": "https://homeland.house.gov/hearing/not-if-but-when-frontier-ai-encryption-risks-and-americas-readiness-for-a-major-incident/"
-        }
-      ],
-      "angle": "AOW scenario: The emergency drill asks every utility to name a backup contact. A municipal dispatcher finds that all the sealed envelopes point to the same empty desk."
     }
   ]
 }
