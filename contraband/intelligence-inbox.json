@@ -106,6 +106,19 @@
       "angle": "AOW scenario: A weather archivist folds the printout at the equator. The eyes don’t line up. The empty patch between them does, on every pass."
     },
     {
+      "title": "AI agents rarely meet expert targets in model-training benchmark",
+      "date": "2026-12-10",
+      "topic": "ai",
+      "summary": "The Mini-Frontier-Lab preprint evaluates eight frontier models as agents on 29 open-ended AI research tasks. A subset links five stages of language-model development, with each stage using the output of the previous one. The best model met expert-set task thresholds on 3.4% of first attempts. That figure measures performance in the authors' benchmark, not the odds of training a frontier model without human help.",
+      "sources": [
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17333"
+        }
+      ],
+      "angle": "AOW scenario: The final stage fails on every copy. On the last printout, the auditor finds the same handwritten correction on all of them. Nobody on the current shift recognizes the handwriting."
+    },
+    {
       "title": "AI research agents give inconsistent estimates under identical conditions in an economics test",
       "date": "2026-12-10",
       "topic": "ai",
@@ -117,19 +130,6 @@
         }
       ],
       "angle": "AOW scenario: Two archive terminals receive the same shift records. One returns a full headcount. The other has already filed a missing-person report."
-    },
-    {
-      "title": "Preprint models a modular quantum computer matching single-system runtime on selected circuits",
-      "date": "2026-12-10",
-      "topic": "quantum",
-      "summary": "Researchers modeled selected quantum simulation circuits across 19 trapped-ion modules with 418 logical qubits. Under specified assumptions about the quality and speed of links between modules, the modeled runtime matched that of a comparable single-system design. The arXiv preprint describes a proposed architecture, not a demonstration on a 418-logical-qubit machine.",
-      "sources": [
-        {
-          "name": "arXiv",
-          "url": "https://arxiv.org/abs/2612.17131"
-        }
-      ],
-      "angle": "AOW scenario: A field operative checks nineteen disconnected cabinets. Each has reset to zero. On the archive tape, their status lights still count as one."
     }
   ]
 }
