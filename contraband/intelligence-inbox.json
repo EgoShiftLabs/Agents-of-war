@@ -2,6 +2,23 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Structured light carries image data through controlled optical distortion",
+      "date": "2026-12-12",
+      "topic": "other",
+      "summary": "In a Nature Communications study, researchers encoded an image using ten distinct patterns in the polarization of structured light. They recovered the encoded image after passing the beam through simulated distortion without actively correcting the beam. Separate lab tests found that the patterns remained distinguishable through several scattering samples. The study does not demonstrate reliable transmission through open ocean or atmosphere.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-79755-4"
+        },
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2508.12305"
+        }
+      ],
+      "angle": "AOW scenario: The chamber camera shows only a blur. The same shape survives every recording, but only when the footage is read as a change in polarization. It is a hand held flat against the other side."
+    },
+    {
       "title": "Southern Ocean reconstruction finds weaker carbon removal from surface waters",
       "date": "2026-12-12",
       "topic": "ocean-space",
@@ -106,30 +123,17 @@
       "angle": "AOW scenario: A weather archivist folds the printout at the equator. The eyes don’t line up. The empty patch between them does, on every pass."
     },
     {
-      "title": "AI agents rarely meet expert targets in model-training benchmark",
+      "title": "Coinbase plans faster rotation of its custody Bitcoin addresses",
       "date": "2026-12-10",
-      "topic": "ai",
-      "summary": "The Mini-Frontier-Lab preprint evaluates eight frontier models as agents on 29 open-ended AI research tasks. A subset links five stages of language-model development, with each stage using the output of the previous one. The best model met expert-set task thresholds on 3.4% of first attempts. That figure measures performance in the authors' benchmark, not the odds of training a frontier model without human help.",
+      "topic": "crypto",
+      "summary": "Coinbase says it will begin rotating additional Bitcoin wallets on December 16 as it moves away from reusing addresses. It targets January 19, 2027, for protecting all Bitcoin it custodies against the threats described in its announcement, in part by keeping public keys undisclosed. This is a company target for its own custody systems, not a completed upgrade or a change to Bitcoin's signature rules.",
       "sources": [
         {
-          "name": "arXiv",
-          "url": "https://arxiv.org/abs/2612.17333"
+          "name": "Coinbase",
+          "url": "https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates"
         }
       ],
-      "angle": "AOW scenario: The final stage fails on every copy. On the last printout, the auditor finds the same handwritten correction on all of them. Nobody on the current shift recognizes the handwriting."
-    },
-    {
-      "title": "AI research agents give inconsistent estimates under identical conditions in an economics test",
-      "date": "2026-12-10",
-      "topic": "ai",
-      "summary": "In an arXiv preprint, researchers ran two models as agents 3,200 times across 16 conditions on a task estimating minimum-wage effects on employment. Two identical Opus 5 runs produced the same estimate about 1% of the time, compared with 31% for Opus 4.6. Changes to the context also shifted which statistical method the agents chose. The findings concern one task and do not establish the actual effect of minimum wages.",
-      "sources": [
-        {
-          "name": "arXiv",
-          "url": "https://arxiv.org/abs/2612.16805"
-        }
-      ],
-      "angle": "AOW scenario: Two archive terminals receive the same shift records. One returns a full headcount. The other has already filed a missing-person report."
+      "angle": "AOW scenario: Every address in the fictional custody ledger is marked single-use. One closed address keeps receiving the same deposit: a timecard from a worker no longer on the roster."
     }
   ]
 }
