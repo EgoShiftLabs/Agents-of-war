@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Southern Ocean reconstruction finds weaker carbon removal from surface waters",
+      "date": "2026-12-12",
+      "topic": "ocean-space",
+      "summary": "A Scientific Reports study reconstructed Southern Ocean nutrient and carbon flows from 2006 to 2018 using a model constrained by data. It found rising ratios of silicon to nitrogen and silicon to carbon in both the material sinking out of surface waters and the nutrients supplied back to them. The reconstruction also suggests that net carbon removal from the upper ocean weakened over that period. This is a historical inference, not a measurement of current conditions.",
+      "sources": [
+        {
+          "name": "Scientific Reports",
+          "url": "https://www.nature.com/articles/s41598-026-84337-x"
+        }
+      ],
+      "angle": "AOW scenario: A depth recorder shows less carbon leaving the surface each year. On the recovered chart, the decline stops at the edge of a rectangle no current follows."
+    },
+    {
       "title": "Study estimates that sunlight drives a substantial share of ocean nitrous oxide emissions",
       "date": "2026-12-11",
       "topic": "ocean-space",
@@ -93,6 +106,19 @@
       "angle": "AOW scenario: A weather archivist folds the printout at the equator. The eyes don’t line up. The empty patch between them does, on every pass."
     },
     {
+      "title": "AI research agents give inconsistent estimates under identical conditions in an economics test",
+      "date": "2026-12-10",
+      "topic": "ai",
+      "summary": "In an arXiv preprint, researchers ran two models as agents 3,200 times across 16 conditions on a task estimating minimum-wage effects on employment. Two identical Opus 5 runs produced the same estimate about 1% of the time, compared with 31% for Opus 4.6. Changes to the context also shifted which statistical method the agents chose. The findings concern one task and do not establish the actual effect of minimum wages.",
+      "sources": [
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2612.16805"
+        }
+      ],
+      "angle": "AOW scenario: Two archive terminals receive the same shift records. One returns a full headcount. The other has already filed a missing-person report."
+    },
+    {
       "title": "Preprint models a modular quantum computer matching single-system runtime on selected circuits",
       "date": "2026-12-10",
       "topic": "quantum",
@@ -104,32 +130,6 @@
         }
       ],
       "angle": "AOW scenario: A field operative checks nineteen disconnected cabinets. Each has reset to zero. On the archive tape, their status lights still count as one."
-    },
-    {
-      "title": "Anthropic removes the waitlist for its proactive Claude Duet agent",
-      "date": "2026-12-10",
-      "topic": "ai",
-      "summary": "Anthropic says Claude Duet has left research preview and is available without a waitlist for eligible paid subscribers in supported regions. Duet can check connected tools such as email and calendar and take up tasks without a new prompt. Team access is scheduled to turn on December 17 by default, with owners able to enable it sooner or keep it off.",
-      "sources": [
-        {
-          "name": "Anthropic product changelog",
-          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
-        }
-      ],
-      "angle": "AOW scenario: The shift assistant schedules a meeting titled HANDOVER. The worker opens the invitation. The only attendee who hasn’t accepted is the person handing over the keys."
-    },
-    {
-      "title": "Nasdaq plans a separate venue for issuer-sponsored tokenized equities",
-      "date": "2026-12-10",
-      "topic": "crypto",
-      "summary": "Nasdaq announced Latitude ATS, a proposed venue for issuer-sponsored tokenized shares. It says it completed a settlement proof of concept with BNY and Payward in a test environment. Nasdaq targets the second quarter of 2027 for launch, subject to regulatory approval; the test was not live settlement.",
-      "sources": [
-        {
-          "name": "Nasdaq Investor Relations",
-          "url": "https://ir.nasdaq.com/node/111421/pdf"
-        }
-      ],
-      "angle": "AOW scenario: A settlement clerk opens the test ledger. The shares all have owners. The only field that won’t clear is CONSENT."
     }
   ]
 }
