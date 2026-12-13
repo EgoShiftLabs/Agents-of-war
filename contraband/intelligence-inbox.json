@@ -32,6 +32,23 @@
       "angle": "AOW scenario: A depth recorder shows less carbon leaving the surface each year. On the recovered chart, the decline stops at the edge of a rectangle no current follows."
     },
     {
+      "title": "Bittensor foundation schedules post-quantum switch for block-signing keys",
+      "date": "2026-12-11",
+      "topic": "crypto",
+      "summary": "The OpenTensor Foundation announced that Bittensor plans to switch the keys used to produce and finalize blocks to post-quantum cryptography on December 17. It said the December 10 mainnet upgrade separately lets existing wallet holders change signing keys without changing their addresses. The foundation announced a date for the block-signing transition; it has not yet reported that the switch is complete.",
+      "sources": [
+        {
+          "name": "OpenTensor Foundation",
+          "url": "https://x.com/opentensor/status/2131419170227229102"
+        },
+        {
+          "name": "Bittensor",
+          "url": "https://preview.bittensor.com/releases/v500-upgrade"
+        }
+      ],
+      "angle": "AOW scenario: The archive changes whose signature certifies each shift. The address on the compliance form stays the same. For the first time, the workers sign the record themselves."
+    },
+    {
       "title": "Study estimates that sunlight drives a substantial share of ocean nitrous oxide emissions",
       "date": "2026-12-11",
       "topic": "ocean-space",
@@ -121,19 +138,6 @@
         }
       ],
       "angle": "AOW scenario: A weather archivist folds the printout at the equator. The eyes don’t line up. The empty patch between them does, on every pass."
-    },
-    {
-      "title": "Coinbase plans faster rotation of its custody Bitcoin addresses",
-      "date": "2026-12-10",
-      "topic": "crypto",
-      "summary": "Coinbase says it will begin rotating additional Bitcoin wallets on December 16 as it moves away from reusing addresses. It targets January 19, 2027, for protecting all Bitcoin it custodies against the threats described in its announcement, in part by keeping public keys undisclosed. This is a company target for its own custody systems, not a completed upgrade or a change to Bitcoin's signature rules.",
-      "sources": [
-        {
-          "name": "Coinbase",
-          "url": "https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates"
-        }
-      ],
-      "angle": "AOW scenario: Every address in the fictional custody ledger is marked single-use. One closed address keeps receiving the same deposit: a timecard from a worker no longer on the roster."
     }
   ]
 }
