@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Global modeling study links extreme storm surges to large-scale climate patterns",
+      "date": "2026-12-13",
+      "topic": "ocean-space",
+      "summary": "A peer-reviewed study released online used simulated coastal water levels from 1950 to 2024 to examine how storm surges vary with large-scale climate patterns. It found strong relationships with extreme surges for the North Atlantic Oscillation and El Niño–Southern Oscillation, while other patterns studied showed weaker links. These are associations in a historical model analysis, not a forecast for any particular coast.",
+      "sources": [
+        {
+          "name": "npj Natural Hazards",
+          "url": "https://www.nature.com/articles/s44304-026-00301-9"
+        }
+      ],
+      "angle": "AOW scenario: A field operative lays the surge chart over a flooded station’s evacuation map. The water follows the contours everywhere except at one door, where the model shows a corridor that was never on the plans."
+    },
+    {
       "title": "Structured light carries image data through controlled optical distortion",
       "date": "2026-12-12",
       "topic": "other",
@@ -125,19 +138,6 @@
         }
       ],
       "angle": "AOW scenario: At a freight desk, the export manifest lists a refrigerator. The crossing record lists one occupant. The clerk keeps both copies."
-    },
-    {
-      "title": "NASA shows two close tropical cyclones spinning on opposite sides of the equator",
-      "date": "2026-12-11",
-      "topic": "ocean-space",
-      "summary": "NASA published a NOAA-20 satellite image taken December 10 that shows Kaani turning counterclockwise north of the equator and Bertrand turning clockwise to the south. Their centers were about 1,200 kilometers apart. NASA attributes the opposite rotation to the Coriolis effect and notes that satellites have observed similar pairs before.",
-      "sources": [
-        {
-          "name": "NASA Earth Observatory",
-          "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
-        }
-      ],
-      "angle": "AOW scenario: A weather archivist folds the printout at the equator. The eyes don’t line up. The empty patch between them does, on every pass."
     }
   ]
 }
