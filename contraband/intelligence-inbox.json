@@ -75,6 +75,19 @@
       "angle": "AOW scenario: A depth recorder shows less carbon leaving the surface each year. On the recovered chart, the decline stops at the edge of a rectangle no current follows."
     },
     {
+      "title": "OpenAI opens beta for AI tasks that can run up to 24 hours per turn",
+      "date": "2026-12-11",
+      "topic": "ai",
+      "summary": "OpenAI announced a persistent reasoning beta in its Responses API for GPT-6.3 Astra. The beta gives the model up to 24 hours on a turn to use tools, check its work, or try a different approach toward a specified goal. The time limit describes what the service allows, not how reliably it completes long tasks.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://developers.openai.com/api/docs/changelog"
+        }
+      ],
+      "angle": "AOW scenario: The night shift hands off a job that has run for twenty-three hours. The incoming crew opens the original work order. It asks the system to confirm whether the shift ever ended."
+    },
+    {
       "title": "Bittensor foundation schedules post-quantum switch for block-signing keys",
       "date": "2026-12-11",
       "topic": "crypto",
@@ -129,19 +142,6 @@
         }
       ],
       "angle": "AOW scenario: A water utility inventories its control room. The retired intake appears as an active device. Its assigned operator is listed as the town."
-    },
-    {
-      "title": "NASA reports Perseverance has returned to normal radio operations",
-      "date": "2026-12-11",
-      "topic": "ocean-space",
-      "summary": "NASA says Perseverance has resumed use of its primary UHF relay radio after missing routine electronic check-in signals to the rover’s main computer. Limited use of the backup had allowed science operations to resume on December 1. Engineers tested the primary radio with the Mars Reconnaissance Orbiter on December 3 before returning it to normal operations.",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/"
-        }
-      ],
-      "angle": "AOW scenario: The relay heartbeat returns. A ground operator checks the waveform against the fallback log. During the silence, somebody had been recording the pauses."
     }
   ]
 }
