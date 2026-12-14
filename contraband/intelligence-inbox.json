@@ -2,6 +2,45 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Google launches proactive Gemini agent in four countries",
+      "date": "2026-12-14",
+      "topic": "ai",
+      "summary": "Google began offering a new Agent tab in the Gemini app in the United States, Canada, Australia and South Korea. The company says the agent can flag inbox updates, coordinate schedules and handle errands in the background. Google says important actions such as sending messages and completing purchases require confirmation. This is the consumer launch; the Agent tab did not launch worldwide.",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        }
+      ],
+      "angle": "AOW scenario: An assistant flags two overlapping calendar entries. One is a worker’s requested leave. The other is a containment shift they never accepted. The interface marks the leave as the conflict."
+    },
+    {
+      "title": "Pacific seafloor communities shifted substantially before mining",
+      "date": "2026-12-14",
+      "topic": "ocean-space",
+      "summary": "A Nature Communications study compared seafloor samples from 2020 through 2022 at a prospective mining site in the Pacific’s Clarion–Clipperton Zone. Seafloor communities shifted substantially, with changes associated with the quality of organic matter reaching the bottom. The study provides a baseline for assessing future mining impacts; it does not measure those impacts. A company with a mining interest in the area partly funded the study.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-79807-9"
+        }
+      ],
+      "angle": "AOW scenario: The field team pulls the oldest survey tape to establish a baseline. The seabed is different on each pass, except for one row of identical gaps. They are spaced like empty seats."
+    },
+    {
+      "title": "Exascale announces two U.S. AI compute agreements worth about $59 million",
+      "date": "2026-12-14",
+      "topic": "other",
+      "summary": "In a release filed with the SEC, Exascale said it signed two three-year agreements to provide Fluxion AI with compute capacity using 416 GPUs in U.S. data centers. Exascale expects the first tranche to start around year-end 2026 and the second by mid-March 2027. The reported value is the combined contractual amount, not revenue already received or evidence that the capacity is online.",
+      "sources": [
+        {
+          "name": "Exascale Labs Holdings, via SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/2109869/000118518526005997/exascaleex99-1.htm"
+        }
+      ],
+      "angle": "AOW scenario: A site auditor checks the power draw against a delivery schedule. One empty rack starts drawing its full allocation on the day the contract is signed."
+    },
+    {
       "title": "NASA maps record coastal ocean heat off California",
       "date": "2026-12-14",
       "topic": "ocean-space",
@@ -103,45 +142,6 @@
         }
       ],
       "angle": "AOW scenario: The archive changes whose signature certifies each shift. The address on the compliance form stays the same. For the first time, the workers sign the record themselves."
-    },
-    {
-      "title": "Study estimates that sunlight drives a substantial share of ocean nitrous oxide emissions",
-      "date": "2026-12-11",
-      "topic": "ocean-space",
-      "summary": "A Nature Communications study estimates that sunlight-driven chemistry releases nitrous oxide from seawater at a global rate equivalent to about 1.5 teragrams of nitrogen per year. That is roughly 25% to 64% of existing estimates for total ocean emissions. The global figure is an extrapolation, not a direct measurement.",
-      "sources": [
-        {
-          "name": "Nature Communications",
-          "url": "https://www.nature.com/articles/s41467-026-80032-7"
-        }
-      ],
-      "angle": "AOW scenario: A buoy logs the same release every dawn. The operator marks it as background chemistry until the pattern starts appearing beneath an unlit containment floor."
-    },
-    {
-      "title": "Canada's financial regulator calls for faster post-quantum migration",
-      "date": "2026-12-11",
-      "topic": "cybersecurity",
-      "summary": "Canada's Office of the Superintendent of Financial Institutions told federally regulated financial institutions to accelerate their transition to post-quantum cryptography. It asks for plans with milestones and clear accountability, prioritizing critical systems, sensitive information and third-party dependencies. The letter sets supervisory expectations; it does not announce a cryptographic break.",
-      "sources": [
-        {
-          "name": "Office of the Superintendent of Financial Institutions",
-          "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration"
-        }
-      ],
-      "angle": "AOW scenario: During a key rotation, an old worker access badge is rejected at every exit. The only permission it retains is entry."
-    },
-    {
-      "title": "White House orders civilian agencies to inventory internet-facing systems",
-      "date": "2026-12-11",
-      "topic": "cybersecurity",
-      "summary": "National Security Presidential Memorandum 19 gives covered federal civilian agencies 30 days to begin maintaining an inventory of internet-facing IT and operational technology. It also directs a review of relevant federal funding programs within 60 days, with minimum cybersecurity practices to be attached where appropriate and lawful. The memo sets deadlines; it does not show the work has been completed.",
-      "sources": [
-        {
-          "name": "The White House",
-          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
-        }
-      ],
-      "angle": "AOW scenario: A water utility inventories its control room. The retired intake appears as an active device. Its assigned operator is listed as the town."
     }
   ]
 }
