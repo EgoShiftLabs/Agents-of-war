@@ -2,6 +2,36 @@
   "schema": 1,
   "reports": [
     {
+      "title": "NASA maps record coastal ocean heat off California",
+      "date": "2026-12-14",
+      "topic": "ocean-space",
+      "summary": "NASA Earth Observatory published a December 9 map of sea surface temperature anomalies off the U.S. West Coast and Baja California. Satellite and coastal station data showed record-high sea surface temperatures on more than 100 days at some Southern California sites by early December. The marine heat wave began before El Niño; NASA reports that it intensified and spread north as El Niño strengthened.",
+      "sources": [
+        {
+          "name": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
+        }
+      ],
+      "angle": "AOW scenario: The field team sends the new heat map to the station. The reply is a temperature log from a decommissioned intake. Its readings match the map, but every entry is dated a day ahead."
+    },
+    {
+      "title": "Study models error correction for quantum key distribution",
+      "date": "2026-12-14",
+      "topic": "quantum",
+      "summary": "An npj Quantum Information paper proposes using error correction to extend a quantum key distribution scheme that does not require trusting its measurement station. The authors numerically evaluated security under specified noise and attack assumptions for fiber and free-space links. The work is theoretical and does not demonstrate a deployed network or establish security outside the modeled conditions.",
+      "sources": [
+        {
+          "name": "npj Quantum Information",
+          "url": "https://www.nature.com/articles/s41534-026-01442-5"
+        },
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2605.03292"
+        }
+      ],
+      "angle": "AOW scenario: Two field stations verify the same key. Their logs agree on every step except the relay: both list the other station as the one that never answered."
+    },
+    {
       "title": "Global modeling study links extreme storm surges to large-scale climate patterns",
       "date": "2026-12-13",
       "topic": "ocean-space",
@@ -112,32 +142,6 @@
         }
       ],
       "angle": "AOW scenario: The relay heartbeat returns. A ground operator checks the waveform against the fallback log. During the silence, somebody had been recording the pauses."
-    },
-    {
-      "title": "NASA confirms the Roman Space Telescope reached its orbit around L2",
-      "date": "2026-12-11",
-      "topic": "ocean-space",
-      "summary": "NASA announced that Roman reached its operational orbit around the Sun–Earth system’s second Lagrange point on December 8 after a six-second engine burn. Its first public images came from instrument commissioning; NASA expects full science operations to begin by January 1, 2027.",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
-        }
-      ],
-      "angle": "AOW scenario: A ground operator files the final orbit correction. In the archived rehearsal, the receiver gives the same confirmation while the spacecraft is still on the ground."
-    },
-    {
-      "title": "U.S. posts export licensing rule for selected quantum and semiconductor technologies",
-      "date": "2026-12-11",
-      "topic": "quantum",
-      "summary": "The Bureau of Industry and Security placed an interim final rule on public inspection establishing worldwide licensing requirements for selected technologies, including large-scale helium refrigeration systems and cryogenic circuit-design software. The text was filed December 11 and lists December 15 for formal publication. The rule says it takes effect upon publication, not on the filing date.",
-      "sources": [
-        {
-          "name": "Federal Register public inspection",
-          "url": "https://public-inspection.federalregister.gov/2026-25447.pdf"
-        }
-      ],
-      "angle": "AOW scenario: At a freight desk, the export manifest lists a refrigerator. The crossing record lists one occupant. The clerk keeps both copies."
     }
   ]
 }
