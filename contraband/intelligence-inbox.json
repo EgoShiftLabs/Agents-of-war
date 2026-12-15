@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Sheffield wins funding to test quantum fingerprints for chip authentication",
+      "date": "2026-12-14",
+      "topic": "quantum",
+      "summary": "The University of Sheffield announced £500,000 in funding from the UK’s Advanced Research and Invention Agency to develop a chip authentication device based on quantum dots. The researchers aim to use properties unique to each chip as a hardware fingerprint and plan to fabricate prototypes at Sheffield’s National Epitaxy Facility. The award supports research and fabrication; it does not demonstrate that a device is ready for use or cannot be cloned.",
+      "sources": [
+        {
+          "name": "University of Sheffield",
+          "url": "https://sheffield.ac.uk/mps/news/quantum-mechanics-could-be-answer-unhackable-technology"
+        }
+      ],
+      "angle": "AOW scenario: During a routine parts audit, the terminal rejects a factory-sealed replacement. It accepts the damaged module from the evidence locker. The part number is identical; the fingerprint belongs to the original."
+    },
+    {
       "title": "Google launches proactive Gemini agent in four countries",
       "date": "2026-12-14",
       "topic": "ai",
@@ -125,23 +138,6 @@
         }
       ],
       "angle": "AOW scenario: The night shift hands off a job that has run for twenty-three hours. The incoming crew opens the original work order. It asks the system to confirm whether the shift ever ended."
-    },
-    {
-      "title": "Bittensor foundation schedules post-quantum switch for block-signing keys",
-      "date": "2026-12-11",
-      "topic": "crypto",
-      "summary": "The OpenTensor Foundation announced that Bittensor plans to switch the keys used to produce and finalize blocks to post-quantum cryptography on December 17. It said the December 10 mainnet upgrade separately lets existing wallet holders change signing keys without changing their addresses. The foundation announced a date for the block-signing transition; it has not yet reported that the switch is complete.",
-      "sources": [
-        {
-          "name": "OpenTensor Foundation",
-          "url": "https://x.com/opentensor/status/2131419170227229102"
-        },
-        {
-          "name": "Bittensor",
-          "url": "https://preview.bittensor.com/releases/v500-upgrade"
-        }
-      ],
-      "angle": "AOW scenario: The archive changes whose signature certifies each shift. The address on the compliance form stays the same. For the first time, the workers sign the record themselves."
     }
   ]
 }
