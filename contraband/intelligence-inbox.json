@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Quantinuum invests $40 million in quantum photonics supplier Monarch",
+      "date": "2026-12-15",
+      "topic": "quantum",
+      "summary": "Quantinuum announced a $40 million investment in Monarch Quantum through a convertible note, with an option to invest another $20 million. The collaboration is intended to help manufacture laser subsystems for Quantinuum’s trapped-ion computers, including Apollo, planned for 2029, and Lumos, planned for the early 2030s. The investment does not establish that either system has reached its performance targets.",
+      "sources": [
+        {
+          "name": "Quantinuum",
+          "url": "https://www.quantinuum.com/press-releases/quantinuum-announces-strategic-investment-in-monarch-quantum-to-strengthen-u-s-supply-chain-for-utility-scale-quantum-computing"
+        }
+      ],
+      "angle": "AOW scenario: The receiving crew signs for a laser assembly. Its inspection card lists one operating hour before dispatch. The sensor log shows it spent that hour reading the room where it is now being unpacked."
+    },
+    {
+      "title": "Researchers test satellite detection of floating marine debris off Tamil Nadu",
+      "date": "2026-12-15",
+      "topic": "ocean-space",
+      "summary": "A Scientific Reports study used satellite imagery from 2022–2024 to examine floating debris off Tamil Nadu, India. The researchers combined spectral and spatial features with object detection to locate candidate debris and estimate the plastic share of detected litter. The analysis concerns surface debris visible in the imagery; it is not a count of all plastic in the water.",
+      "sources": [
+        {
+          "name": "Scientific Reports",
+          "url": "https://www.nature.com/articles/s41598-026-83475-6"
+        }
+      ],
+      "angle": "AOW scenario: A field analyst follows the same debris classification through successive passes. The current carries the other patches downshore. This one holds station."
+    },
+    {
       "title": "Climate model finds uneven drought effects from simulated stratospheric cooling in Indonesia",
       "date": "2026-12-15",
       "topic": "ocean-space",
@@ -108,36 +134,6 @@
         }
       ],
       "angle": "AOW scenario: A field operative lays the surge chart over a flooded station’s evacuation map. The water follows the contours everywhere except at one door, where the model shows a corridor that was never on the plans."
-    },
-    {
-      "title": "Structured light carries image data through controlled optical distortion",
-      "date": "2026-12-12",
-      "topic": "other",
-      "summary": "In a Nature Communications study, researchers encoded an image using ten distinct patterns in the polarization of structured light. They recovered the encoded image after passing the beam through simulated distortion without actively correcting the beam. Separate lab tests found that the patterns remained distinguishable through several scattering samples. The study does not demonstrate reliable transmission through open ocean or atmosphere.",
-      "sources": [
-        {
-          "name": "Nature Communications",
-          "url": "https://www.nature.com/articles/s41467-026-79755-4"
-        },
-        {
-          "name": "arXiv",
-          "url": "https://arxiv.org/abs/2508.12305"
-        }
-      ],
-      "angle": "AOW scenario: The chamber camera shows only a blur. The same shape survives every recording, but only when the footage is read as a change in polarization. It is a hand held flat against the other side."
-    },
-    {
-      "title": "Southern Ocean reconstruction finds weaker carbon removal from surface waters",
-      "date": "2026-12-12",
-      "topic": "ocean-space",
-      "summary": "A Scientific Reports study reconstructed Southern Ocean nutrient and carbon flows from 2006 to 2018 using a model constrained by data. It found rising ratios of silicon to nitrogen and silicon to carbon in both the material sinking out of surface waters and the nutrients supplied back to them. The reconstruction also suggests that net carbon removal from the upper ocean weakened over that period. This is a historical inference, not a measurement of current conditions.",
-      "sources": [
-        {
-          "name": "Scientific Reports",
-          "url": "https://www.nature.com/articles/s41598-026-84337-x"
-        }
-      ],
-      "angle": "AOW scenario: A depth recorder shows less carbon leaving the surface each year. On the recovered chart, the decline stops at the edge of a rectangle no current follows."
     }
   ]
 }
