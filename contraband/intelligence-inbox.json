@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Climate model finds uneven drought effects from simulated stratospheric cooling in Indonesia",
+      "date": "2026-12-15",
+      "topic": "ocean-space",
+      "summary": "A Scientific Reports study used three climate-model runs to examine rainfall-based drought in Indonesia under an idealized stratospheric aerosol injection scenario. Even when the scenario held global average temperature near 2020 levels, regional responses varied. Central and southern Papua, for example, were generally drier than in the high-emissions scenario without injections but still wetter than the historical baseline. These are conditional model comparisons, not evidence of an actual intervention or a forecast.",
+      "sources": [
+        {
+          "name": "Scientific Reports",
+          "url": "https://www.nature.com/articles/s41598-026-81639-y"
+        }
+      ],
+      "angle": "AOW scenario: The global readout returns to normal. A field operative opens the local rain logs. The system has closed the incident at every station, including the ones that never report rain again."
+    },
+    {
       "title": "Sheffield wins funding to test quantum fingerprints for chip authentication",
       "date": "2026-12-14",
       "topic": "quantum",
@@ -125,19 +138,6 @@
         }
       ],
       "angle": "AOW scenario: A depth recorder shows less carbon leaving the surface each year. On the recovered chart, the decline stops at the edge of a rectangle no current follows."
-    },
-    {
-      "title": "OpenAI opens beta for AI tasks that can run up to 24 hours per turn",
-      "date": "2026-12-11",
-      "topic": "ai",
-      "summary": "OpenAI announced a persistent reasoning beta in its Responses API for GPT-6.3 Astra. The beta gives the model up to 24 hours on a turn to use tools, check its work, or try a different approach toward a specified goal. The time limit describes what the service allows, not how reliably it completes long tasks.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://developers.openai.com/api/docs/changelog"
-        }
-      ],
-      "angle": "AOW scenario: The night shift hands off a job that has run for twenty-three hours. The incoming crew opens the original work order. It asks the system to confirm whether the shift ever ended."
     }
   ]
 }
