@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Anthropic tests how much faster larger AI agent teams work",
+      "date": "2026-12-15",
+      "topic": "ai",
+      "summary": "Across 14 internal tests with equal total agent-hours, Anthropic reports that teams of 100 reached 95% of the larger team's final benchmark score about ten times faster on average than teams of ten. The speedup varied by task. The company-run benchmark does not establish that agents can independently run an entire research program.",
+      "sources": [
+        {
+          "name": "Anthropic Institute",
+          "url": "https://www.anthropic.com/institute/scaling-agents"
+        }
+      ],
+      "angle": "AOW scenario: An overnight crew starts a hundred copies to reconcile its shift records. They finish before roll call. Every copy lists the same diver, whose name does not appear on the human roster."
+    },
+    {
+      "title": "SLAC uses X-rays to examine a buried layer in superconducting qubit junctions",
+      "date": "2026-12-15",
+      "topic": "quantum",
+      "summary": "SLAC reported that resonant X-ray reflectivity can examine a buried aluminum oxide layer without damaging it. Researchers found that aluminum atoms were arranged differently near opposite interfaces. The December 15 release covers a study published October 23; the technique did not demonstrate longer qubit lifetimes.",
+      "sources": [
+        {
+          "name": "SLAC National Accelerator Laboratory",
+          "url": "https://www6.slac.stanford.edu/news/2026-12-15-x-ray-method-reveals-hidden-defects-qubits"
+        }
+      ],
+      "angle": "AOW scenario: A scan of a retired containment panel shows scratches on a buried surface. The date stamped on the panel says it was sealed before anyone entered the room."
+    },
+    {
       "title": "Quantinuum invests $40 million in quantum photonics supplier Monarch",
       "date": "2026-12-15",
       "topic": "quantum",
@@ -39,6 +65,19 @@
         }
       ],
       "angle": "AOW scenario: The global readout returns to normal. A field operative opens the local rain logs. The system has closed the incident at every station, including the ones that never report rain again."
+    },
+    {
+      "title": "Cloudflare announces seven-year compute and cloud deal exceeding $8.6 billion",
+      "date": "2026-12-14",
+      "topic": "other",
+      "summary": "Cloudflare announced a seven-year agreement with an unnamed U.S. AI company: $7.9 billion for CPU infrastructure and more than $750 million for cloud services. It expects to deliver about 45% of the CPU capacity by the end of its second fiscal quarter of 2027. That is a company target, not capacity already online.",
+      "sources": [
+        {
+          "name": "Cloudflare",
+          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+        }
+      ],
+      "angle": "AOW scenario: A procurement tape reserves processing capacity for seven years. Beside the first year's allotment, a clerk has written: 'Do not count the night shift as human.'"
     },
     {
       "title": "Sheffield wins funding to test quantum fingerprints for chip authentication",
@@ -91,49 +130,6 @@
         }
       ],
       "angle": "AOW scenario: A site auditor checks the power draw against a delivery schedule. One empty rack starts drawing its full allocation on the day the contract is signed."
-    },
-    {
-      "title": "NASA maps record coastal ocean heat off California",
-      "date": "2026-12-14",
-      "topic": "ocean-space",
-      "summary": "NASA Earth Observatory published a December 9 map of sea surface temperature anomalies off the U.S. West Coast and Baja California. Satellite and coastal station data showed record-high sea surface temperatures on more than 100 days at some Southern California sites by early December. The marine heat wave began before El Niño; NASA reports that it intensified and spread north as El Niño strengthened.",
-      "sources": [
-        {
-          "name": "NASA Earth Observatory",
-          "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
-        }
-      ],
-      "angle": "AOW scenario: The field team sends the new heat map to the station. The reply is a temperature log from a decommissioned intake. Its readings match the map, but every entry is dated a day ahead."
-    },
-    {
-      "title": "Study models error correction for quantum key distribution",
-      "date": "2026-12-14",
-      "topic": "quantum",
-      "summary": "An npj Quantum Information paper proposes using error correction to extend a quantum key distribution scheme that does not require trusting its measurement station. The authors numerically evaluated security under specified noise and attack assumptions for fiber and free-space links. The work is theoretical and does not demonstrate a deployed network or establish security outside the modeled conditions.",
-      "sources": [
-        {
-          "name": "npj Quantum Information",
-          "url": "https://www.nature.com/articles/s41534-026-01442-5"
-        },
-        {
-          "name": "arXiv",
-          "url": "https://arxiv.org/abs/2605.03292"
-        }
-      ],
-      "angle": "AOW scenario: Two field stations verify the same key. Their logs agree on every step except the relay: both list the other station as the one that never answered."
-    },
-    {
-      "title": "Global modeling study links extreme storm surges to large-scale climate patterns",
-      "date": "2026-12-13",
-      "topic": "ocean-space",
-      "summary": "A peer-reviewed study released online used simulated coastal water levels from 1950 to 2024 to examine how storm surges vary with large-scale climate patterns. It found strong relationships with extreme surges for the North Atlantic Oscillation and El Niño–Southern Oscillation, while other patterns studied showed weaker links. These are associations in a historical model analysis, not a forecast for any particular coast.",
-      "sources": [
-        {
-          "name": "npj Natural Hazards",
-          "url": "https://www.nature.com/articles/s44304-026-00301-9"
-        }
-      ],
-      "angle": "AOW scenario: A field operative lays the surge chart over a flooded station’s evacuation map. The water follows the contours everywhere except at one door, where the model shows a corridor that was never on the plans."
     }
   ]
 }
