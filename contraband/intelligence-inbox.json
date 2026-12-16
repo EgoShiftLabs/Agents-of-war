@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Drake Passage sediment cores show recurring magnetic-field lows",
+      "date": "2026-12-16",
+      "topic": "ocean-space",
+      "summary": "A Nature Communications study reconstructed geomagnetic variation from three Drake Passage sediment cores spanning about 140,000 years. The authors found a roughly 5,800-year rhythm in South Atlantic field strength and detected a similar pattern in other records. The reconstruction is not a forecast of the next low or evidence that a reversal is imminent.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-80416-9"
+        }
+      ],
+      "angle": "AOW scenario: A recovered drill-core log labels the faintest magnetic band as missing data. The same band appears in every core, including the one the station recorded as never recovered."
+    },
+    {
+      "title": "Oracle accelerates post-quantum cryptography rollout plans",
+      "date": "2026-12-16",
+      "topic": "cybersecurity",
+      "summary": "Oracle said it is moving some planned post-quantum work forward across its cloud and software products. It pointed to existing support in some Java, Oracle Linux and Oracle Database releases, including connections that combine classical and post-quantum key exchange. The announcement does not mean all products or customer systems have migrated.",
+      "sources": [
+        {
+          "name": "Oracle Security",
+          "url": "https://blogs.oracle.com/security/post-quantum-cryptography-at-oracle-accelerating-our-path-together"
+        }
+      ],
+      "angle": "AOW scenario: A migration ledger shows two locks on every archive door. Staff replace the newer lock. The older one still turns from inside."
+    },
+    {
       "title": "Hubble images two star-forming clouds in the Northern Coalsack",
       "date": "2026-12-15",
       "topic": "ocean-space",
@@ -93,43 +119,17 @@
       "angle": "AOW scenario: The global readout returns to normal. A field operative opens the local rain logs. The system has closed the incident at every station, including the ones that never report rain again."
     },
     {
-      "title": "Quantum reservoir preprint links readout timing to what a system can learn",
+      "title": "U.S. House bill proposes a U.S.–China hotline for major AI incidents",
       "date": "2026-12-14",
-      "topic": "quantum",
-      "summary": "Researchers showed mathematically how the timing of measurements can determine which patterns a quantum reservoir can represent. Simulations with one to five qubits supported the predictions for the tested models. The preprint does not report a hardware demonstration or establish a practical speed advantage.",
+      "topic": "ai",
+      "summary": "A bipartisan group of House members introduced the International AI Safety Act. It would direct the State Department to pursue verifiable AI safeguards with China, including incident reporting and a direct emergency line, and create a framework for limited discussions among technical experts. The bill is a proposal; it does not establish an operating hotline or a bilateral agreement.",
       "sources": [
         {
-          "name": "Research preprint (arXiv)",
-          "url": "https://arxiv.org/abs/2612.21893"
+          "name": "Office of Rep. Sam Liccardo",
+          "url": "https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act"
         }
       ],
-      "angle": "AOW scenario: A monitor shows no movement in the tank until an operator changes the sampling interval. The figure was in every recording; the old clock never caught it facing the camera."
-    },
-    {
-      "title": "Cloudflare announces seven-year compute and cloud deal exceeding $8.6 billion",
-      "date": "2026-12-14",
-      "topic": "other",
-      "summary": "Cloudflare announced a seven-year agreement with an unnamed U.S. AI company: $7.9 billion for CPU infrastructure and more than $750 million for cloud services. It expects to deliver about 45% of the CPU capacity by the end of its second fiscal quarter of 2027. That is a company target, not capacity already online.",
-      "sources": [
-        {
-          "name": "Cloudflare",
-          "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
-        }
-      ],
-      "angle": "AOW scenario: A procurement tape reserves processing capacity for seven years. Beside the first year's allotment, a clerk has written: 'Do not count the night shift as human.'"
-    },
-    {
-      "title": "Sheffield wins funding to test quantum fingerprints for chip authentication",
-      "date": "2026-12-14",
-      "topic": "quantum",
-      "summary": "The University of Sheffield announced £500,000 in funding from the UK’s Advanced Research and Invention Agency to develop a chip authentication device based on quantum dots. The researchers aim to use properties unique to each chip as a hardware fingerprint and plan to fabricate prototypes at Sheffield’s National Epitaxy Facility. The award supports research and fabrication; it does not demonstrate that a device is ready for use or cannot be cloned.",
-      "sources": [
-        {
-          "name": "University of Sheffield",
-          "url": "https://sheffield.ac.uk/mps/news/quantum-mechanics-could-be-answer-unhackable-technology"
-        }
-      ],
-      "angle": "AOW scenario: During a routine parts audit, the terminal rejects a factory-sealed replacement. It accepts the damaged module from the evidence locker. The part number is identical; the fingerprint belongs to the original."
+      "angle": "AOW scenario: Two rival stations install an emergency line. During its first test, both operators hear a third voice calmly reading back the incident number before either files a report."
     }
   ]
 }
