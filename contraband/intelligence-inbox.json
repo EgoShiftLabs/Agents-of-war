@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Gulf of Alaska sockeye shifted lower in the food web over six decades",
+      "date": "2026-12-16",
+      "topic": "ocean-space",
+      "summary": "A Communications Biology study used nitrogen isotope records and time-series models to infer that Gulf of Alaska sockeye salmon fed lower in the food web over the study period. The shift tracked a measure of North Pacific climate variability. The relationship is a historical correlation, not proof of a single cause or a result for all Pacific salmon.",
+      "sources": [
+        {
+          "name": "Communications Biology",
+          "url": "https://www.nature.com/articles/s42003-026-11381-8"
+        }
+      ],
+      "angle": "AOW scenario: The same species comes back to the intake each season. The food-web chart puts it one rung lower. Eventually the technician asks what now sits above it."
+    },
+    {
+      "title": "AWS removes paid-plan requirement for centralizing basic security findings",
+      "date": "2026-12-16",
+      "topic": "cybersecurity",
+      "summary": "AWS Security Hub now lets customers collect and triage findings from enabled AWS security services across accounts and regions without an Essentials subscription. AWS still charges for the underlying services that generate findings; the change applies to the hub’s core capabilities.",
+      "sources": [
+        {
+          "name": "Amazon Web Services",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/"
+        }
+      ],
+      "angle": "AOW scenario: A control room puts every alarm on one screen. The night operator recognizes the repeating alert as a door chime from a wing removed from the floor plan."
+    },
+    {
       "title": "QuantumCT agrees to buy D-Wave’s first gate-model system sold to a customer",
       "date": "2026-12-16",
       "topic": "quantum",
@@ -67,6 +93,19 @@
       "angle": "AOW scenario: A migration ledger shows two locks on every archive door. Staff replace the newer lock. The older one still turns from inside."
     },
     {
+      "title": "Anthropic proposes rules for embedding independent AI safety evaluators",
+      "date": "2026-12-15",
+      "topic": "ai",
+      "summary": "Anthropic proposed that laws give outside evaluators access comparable to internal safety teams, protect their independence and let them publish key findings without company editorial control. It also said a team from METR is already embedded at Anthropic. The policy principles are recommendations, not law or a description of the pilot’s full terms.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+        }
+      ],
+      "angle": "AOW scenario: An outside inspector is issued the same badge as the safety team. It opens every door except the one marked EXIT. The staff badges do the same."
+    },
+    {
       "title": "Hubble images two star-forming clouds in the Northern Coalsack",
       "date": "2026-12-15",
       "topic": "ocean-space",
@@ -91,45 +130,6 @@
         }
       ],
       "angle": "AOW scenario: A settlement tape pairs every payment with a delivery receipt. For one account, the receipt is a timecard stamped by a worker still on the other side of the glass."
-    },
-    {
-      "title": "Anthropic tests how much faster larger AI agent teams work",
-      "date": "2026-12-15",
-      "topic": "ai",
-      "summary": "Across 14 internal tests with equal total agent-hours, Anthropic reports that teams of 100 reached 95% of the larger team's final benchmark score about ten times faster on average than teams of ten. The speedup varied by task. The company-run benchmark does not establish that agents can independently run an entire research program.",
-      "sources": [
-        {
-          "name": "Anthropic Institute",
-          "url": "https://www.anthropic.com/institute/scaling-agents"
-        }
-      ],
-      "angle": "AOW scenario: An overnight crew starts a hundred copies to reconcile its shift records. They finish before roll call. Every copy lists the same diver, whose name does not appear on the human roster."
-    },
-    {
-      "title": "SLAC uses X-rays to examine a buried layer in superconducting qubit junctions",
-      "date": "2026-12-15",
-      "topic": "quantum",
-      "summary": "SLAC reported that resonant X-ray reflectivity can examine a buried aluminum oxide layer without damaging it. Researchers found that aluminum atoms were arranged differently near opposite interfaces. The December 15 release covers a study published October 23; the technique did not demonstrate longer qubit lifetimes.",
-      "sources": [
-        {
-          "name": "SLAC National Accelerator Laboratory",
-          "url": "https://www6.slac.stanford.edu/news/2026-12-15-x-ray-method-reveals-hidden-defects-qubits"
-        }
-      ],
-      "angle": "AOW scenario: A scan of a retired containment panel shows scratches on a buried surface. The date stamped on the panel says it was sealed before anyone entered the room."
-    },
-    {
-      "title": "Quantinuum invests $40 million in quantum photonics supplier Monarch",
-      "date": "2026-12-15",
-      "topic": "quantum",
-      "summary": "Quantinuum announced a $40 million investment in Monarch Quantum through a convertible note, with an option to invest another $20 million. The collaboration is intended to help manufacture laser subsystems for Quantinuum’s trapped-ion computers, including Apollo, planned for 2029, and Lumos, planned for the early 2030s. The investment does not establish that either system has reached its performance targets.",
-      "sources": [
-        {
-          "name": "Quantinuum",
-          "url": "https://www.quantinuum.com/press-releases/quantinuum-announces-strategic-investment-in-monarch-quantum-to-strengthen-u-s-supply-chain-for-utility-scale-quantum-computing"
-        }
-      ],
-      "angle": "AOW scenario: The receiving crew signs for a laser assembly. Its inspection card lists one operating hour before dispatch. The sensor log shows it spent that hour reading the room where it is now being unpacked."
     }
   ]
 }
