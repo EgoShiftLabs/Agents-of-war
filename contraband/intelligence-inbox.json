@@ -2,6 +2,45 @@
   "schema": 1,
   "reports": [
     {
+      "title": "QuantumCT agrees to buy D-Wave’s first gate-model system sold to a customer",
+      "date": "2026-12-16",
+      "topic": "quantum",
+      "summary": "D-Wave disclosed a $15 million agreement for QuantumCT to buy a 17-qubit gate-model system. The company separately reported that its first system of that type is operational and has moved to benchmarking error detection and correction. The agreement is not proof of customer delivery or scalable fault tolerance.",
+      "sources": [
+        {
+          "name": "D-Wave SEC filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000196/qbts-20261216.htm"
+        }
+      ],
+      "angle": "AOW scenario: A buyer signs for a machine still at the factory. The delivery receipt comes back from its new room, already signed by the machine's operator."
+    },
+    {
+      "title": "STMicroelectronics expands AWS agreement to supply lasers for data-center links",
+      "date": "2026-12-16",
+      "topic": "other",
+      "summary": "STMicroelectronics announced a second multiyear, multibillion-dollar agreement with AWS to develop and supply lasers that carry data over optical links in AI data centers. The release describes a supply commitment, not evidence that the new components are already installed at scale.",
+      "sources": [
+        {
+          "name": "STMicroelectronics",
+          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html"
+        }
+      ],
+      "angle": "AOW scenario: Maintenance unplugs a fiber to replace its transmitter. The uncapped fiber still blinks in time with the pressure gauge in the tank room."
+    },
+    {
+      "title": "Lunar radar reanalysis finds that rough terrain can mimic a proposed ice signal",
+      "date": "2026-12-16",
+      "topic": "ocean-space",
+      "summary": "In an npj Space Exploration comment, researchers recalculated radar readings from shadowed craters near the Moon’s south pole and argued that surface roughness can explain signals previously attributed to subsurface ice. Their result challenges that radar test; it does not show that the craters contain no ice.",
+      "sources": [
+        {
+          "name": "npj Space Exploration",
+          "url": "https://www.nature.com/articles/s44453-026-00066-5"
+        }
+      ],
+      "angle": "AOW scenario: An operator relabels a sonar return as rough concrete. On the next sweep, the same patch is on the opposite wall."
+    },
+    {
       "title": "Drake Passage sediment cores show recurring magnetic-field lows",
       "date": "2026-12-16",
       "topic": "ocean-space",
@@ -91,45 +130,6 @@
         }
       ],
       "angle": "AOW scenario: The receiving crew signs for a laser assembly. Its inspection card lists one operating hour before dispatch. The sensor log shows it spent that hour reading the room where it is now being unpacked."
-    },
-    {
-      "title": "Researchers test satellite detection of floating marine debris off Tamil Nadu",
-      "date": "2026-12-15",
-      "topic": "ocean-space",
-      "summary": "A Scientific Reports study used satellite imagery from 2022–2024 to examine floating debris off Tamil Nadu, India. The researchers combined spectral and spatial features with object detection to locate candidate debris and estimate the plastic share of detected litter. The analysis concerns surface debris visible in the imagery; it is not a count of all plastic in the water.",
-      "sources": [
-        {
-          "name": "Scientific Reports",
-          "url": "https://www.nature.com/articles/s41598-026-83475-6"
-        }
-      ],
-      "angle": "AOW scenario: A field analyst follows the same debris classification through successive passes. The current carries the other patches downshore. This one holds station."
-    },
-    {
-      "title": "Climate model finds uneven drought effects from simulated stratospheric cooling in Indonesia",
-      "date": "2026-12-15",
-      "topic": "ocean-space",
-      "summary": "A Scientific Reports study used three climate-model runs to examine rainfall-based drought in Indonesia under an idealized stratospheric aerosol injection scenario. Even when the scenario held global average temperature near 2020 levels, regional responses varied. Central and southern Papua, for example, were generally drier than in the high-emissions scenario without injections but still wetter than the historical baseline. These are conditional model comparisons, not evidence of an actual intervention or a forecast.",
-      "sources": [
-        {
-          "name": "Scientific Reports",
-          "url": "https://www.nature.com/articles/s41598-026-81639-y"
-        }
-      ],
-      "angle": "AOW scenario: The global readout returns to normal. A field operative opens the local rain logs. The system has closed the incident at every station, including the ones that never report rain again."
-    },
-    {
-      "title": "U.S. House bill proposes a U.S.–China hotline for major AI incidents",
-      "date": "2026-12-14",
-      "topic": "ai",
-      "summary": "A bipartisan group of House members introduced the International AI Safety Act. It would direct the State Department to pursue verifiable AI safeguards with China, including incident reporting and a direct emergency line, and create a framework for limited discussions among technical experts. The bill is a proposal; it does not establish an operating hotline or a bilateral agreement.",
-      "sources": [
-        {
-          "name": "Office of Rep. Sam Liccardo",
-          "url": "https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act"
-        }
-      ],
-      "angle": "AOW scenario: Two rival stations install an emergency line. During its first test, both operators hear a third voice calmly reading back the incident number before either files a report."
     }
   ]
 }
