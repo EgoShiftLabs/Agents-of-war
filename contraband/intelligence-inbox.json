@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Baltic Sea measurements show regional differences in how particles scatter light",
+      "date": "2026-12-16",
+      "topic": "ocean-space",
+      "summary": "A Scientific Reports study compared six Baltic Sea areas and found that the share of light scattered backward by suspended particles varied with wavelength and region. The pattern can help interpret ocean-color observations, but the regional models did not capture all variation in individual samples.",
+      "sources": [
+        {
+          "name": "Scientific Reports",
+          "url": "https://www.nature.com/articles/s41598-026-84555-3"
+        }
+      ],
+      "angle": "AOW scenario: The monitoring station recalibrates for the local water. The instrument no longer sees the plume. The diver still does."
+    },
+    {
       "title": "Gulf of Alaska sockeye shifted lower in the food web over six decades",
       "date": "2026-12-16",
       "topic": "ocean-space",
@@ -93,6 +106,19 @@
       "angle": "AOW scenario: A migration ledger shows two locks on every archive door. Staff replace the newer lock. The older one still turns from inside."
     },
     {
+      "title": "AskLinus launches a single interface for Bittensor-backed models, compute and storage",
+      "date": "2026-12-15",
+      "topic": "other",
+      "summary": "TAO Synergies announced the launch of AskLinus Virtual Data Center, which bundles access to hosted AI models, on-demand GPU capacity and data storage from independent providers on Bittensor. The launch describes an interface to distributed infrastructure, not proof that it matches a conventional data center’s reliability or capacity.",
+      "sources": [
+        {
+          "name": "TAO Synergies via PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/tao-synergies-launches-the-asklinus-virtual-data-center-a-complete-ai-infrastructure-solution-without-the-need-for-new-data-center-construction-302967449.html"
+        }
+      ],
+      "angle": "AOW scenario: A technician traces one job through three facilities. All three logs say the job was processed locally. Each names a different room, but the room has the same dent in its door."
+    },
+    {
       "title": "Anthropic proposes rules for embedding independent AI safety evaluators",
       "date": "2026-12-15",
       "topic": "ai",
@@ -104,32 +130,6 @@
         }
       ],
       "angle": "AOW scenario: An outside inspector is issued the same badge as the safety team. It opens every door except the one marked EXIT. The staff badges do the same."
-    },
-    {
-      "title": "Hubble images two star-forming clouds in the Northern Coalsack",
-      "date": "2026-12-15",
-      "topic": "ocean-space",
-      "summary": "NASA and ESA released a Hubble image of two dense gas and dust clouds in Cygnus where stars are forming. Nearby stars illuminate the clouds' edges with ultraviolet radiation, while the surrounding nebula blocks background starlight. The apparent gaps are obscured regions, not empty holes in space.",
-      "sources": [
-        {
-          "name": "NASA / ESA Hubble",
-          "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
-        }
-      ],
-      "angle": "AOW scenario: On a station monitor, two blank patches are labeled dead pixels. A technician runs the lamp test. The edges light up; the centers stay dark."
-    },
-    {
-      "title": "tZERO plans to use USDC to settle tokenized securities transactions",
-      "date": "2026-12-15",
-      "topic": "crypto",
-      "summary": "tZERO and Circle announced plans to use the Arc blockchain to support settlement, with USDC as the default payment asset for supported issuance, trades and investor distributions. The companies also plan to explore linking asset delivery to payment. The rollout is subject to definitive agreements and approvals; the announcement does not establish that the service is live.",
-      "sources": [
-        {
-          "name": "tZERO",
-          "url": "https://www.tzero.com/news/tzero-and-circle-to-bring-usdc-settlement-to-tokenized-financial-markets"
-        }
-      ],
-      "angle": "AOW scenario: A settlement tape pairs every payment with a delivery receipt. For one account, the receipt is a timecard stamped by a worker still on the other side of the glass."
     }
   ]
 }
