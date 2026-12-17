@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "NASA publishes Terra’s final view of the Mississippi River Delta",
+      "date": "2026-12-17",
+      "topic": "ocean-space",
+      "summary": "NASA Earth Observatory published Terra’s November 30 view of the Gulf Coast and Mississippi River Delta alongside one of the satellite’s first views of the same area from February 2000. Terra stopped collecting science data on December 1 after nearly 27 years of observations. The December 17 release shows archived imagery, not a new overpass.",
+      "sources": [
+        {
+          "name": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
+        }
+      ],
+      "angle": "AOW scenario: A retired satellite's first and last frames are laid side by side. A small inlet is missing in both, though every frame in between shows it clearly."
+    },
+    {
       "title": "Math benchmark finds that larger language models still inherit some reasoning errors",
       "date": "2026-12-17",
       "topic": "ai",
@@ -13,6 +26,19 @@
         }
       ],
       "angle": "AOW scenario: A station report prints the correct depth on its cover. Inside, every step leads to a different number. The diver is already following the instructions on page two."
+    },
+    {
+      "title": "Adaptive circuits cut benchmark runtime and error on a trapped-ion processor",
+      "date": "2026-12-16",
+      "topic": "quantum",
+      "summary": "In an arXiv preprint, researchers reported roughly halving both runtime and error per step on a 64-qubit time-evolution benchmark run on a 98-qubit trapped-ion processor. The adaptive version used eight auxiliary qubits. The result is specific to the tested circuits, not a general quantum speed advantage.",
+      "sources": [
+        {
+          "name": "Research preprint (arXiv)",
+          "url": "https://arxiv.org/abs/2612.27216"
+        }
+      ],
+      "angle": "AOW scenario: The night crew is told eight spare channels are only there to check the work. In the playback, the main rack waits for those channels before it takes another step."
     },
     {
       "title": "Vercel adds crash recovery to its AI agent framework",
@@ -104,32 +130,6 @@
         }
       ],
       "angle": "AOW scenario: Maintenance unplugs a fiber to replace its transmitter. The uncapped fiber still blinks in time with the pressure gauge in the tank room."
-    },
-    {
-      "title": "Lunar radar reanalysis finds that rough terrain can mimic a proposed ice signal",
-      "date": "2026-12-16",
-      "topic": "ocean-space",
-      "summary": "In an npj Space Exploration comment, researchers recalculated radar readings from shadowed craters near the Moon’s south pole and argued that surface roughness can explain signals previously attributed to subsurface ice. Their result challenges that radar test; it does not show that the craters contain no ice.",
-      "sources": [
-        {
-          "name": "npj Space Exploration",
-          "url": "https://www.nature.com/articles/s44453-026-00066-5"
-        }
-      ],
-      "angle": "AOW scenario: An operator relabels a sonar return as rough concrete. On the next sweep, the same patch is on the opposite wall."
-    },
-    {
-      "title": "Drake Passage sediment cores show recurring magnetic-field lows",
-      "date": "2026-12-16",
-      "topic": "ocean-space",
-      "summary": "A Nature Communications study reconstructed geomagnetic variation from three Drake Passage sediment cores spanning about 140,000 years. The authors found a roughly 5,800-year rhythm in South Atlantic field strength and detected a similar pattern in other records. The reconstruction is not a forecast of the next low or evidence that a reversal is imminent.",
-      "sources": [
-        {
-          "name": "Nature Communications",
-          "url": "https://www.nature.com/articles/s41467-026-80416-9"
-        }
-      ],
-      "angle": "AOW scenario: A recovered drill-core log labels the faintest magnetic band as missing data. The same band appears in every core, including the one the station recorded as never recovered."
     }
   ]
 }
