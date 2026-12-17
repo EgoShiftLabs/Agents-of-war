@@ -2,6 +2,45 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Math benchmark finds that larger language models still inherit some reasoning errors",
+      "date": "2026-12-17",
+      "topic": "ai",
+      "summary": "Researchers tested 13 language models on math problems with modified intermediate reasoning. Larger models better resisted some arithmetic mistakes, but unit-conversion errors still reduced accuracy across model sizes. The study tested specific math tasks, not the reliability of deployed agents in general.",
+      "sources": [
+        {
+          "name": "Scientific Reports",
+          "url": "https://www.nature.com/articles/s41598-026-79404-2"
+        }
+      ],
+      "angle": "AOW scenario: A station report prints the correct depth on its cover. Inside, every step leads to a different number. The diver is already following the instructions on page two."
+    },
+    {
+      "title": "Vercel adds crash recovery to its AI agent framework",
+      "date": "2026-12-16",
+      "topic": "ai",
+      "summary": "Vercel released HarnessAgent v2 with support for resuming runs after crashes or temporary errors and continuing sessions across processes when a persistent backend is configured. Runs without that backend do not gain the feature. This is execution recovery, not evidence of better decisions.",
+      "sources": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution"
+        }
+      ],
+      "angle": "AOW scenario: The supervisor cuts power to test the shutdown. When the console comes back, the task log resumes halfway through a sentence. The microphone is still unplugged."
+    },
+    {
+      "title": "Optics preprint demonstrates entanglement with polarization that varies by frequency",
+      "date": "2026-12-16",
+      "topic": "quantum",
+      "summary": "Researchers reported generating single photons whose polarization varies across their spectrum and entangling them with another photon. They also tested pairs in which both photons had that structure. The preprint describes an optics experiment, not a deployed fiber network.",
+      "sources": [
+        {
+          "name": "Research preprint (arXiv)",
+          "url": "https://arxiv.org/abs/2612.26437"
+        }
+      ],
+      "angle": "AOW scenario: Two monitors show ordinary calibration bars. When the technician lines up their color bands, the paired readings trace a door that neither screen shows on its own."
+    },
+    {
       "title": "Baltic Sea measurements show regional differences in how particles scatter light",
       "date": "2026-12-16",
       "topic": "ocean-space",
@@ -91,45 +130,6 @@
         }
       ],
       "angle": "AOW scenario: A recovered drill-core log labels the faintest magnetic band as missing data. The same band appears in every core, including the one the station recorded as never recovered."
-    },
-    {
-      "title": "Oracle accelerates post-quantum cryptography rollout plans",
-      "date": "2026-12-16",
-      "topic": "cybersecurity",
-      "summary": "Oracle said it is moving some planned post-quantum work forward across its cloud and software products. It pointed to existing support in some Java, Oracle Linux and Oracle Database releases, including connections that combine classical and post-quantum key exchange. The announcement does not mean all products or customer systems have migrated.",
-      "sources": [
-        {
-          "name": "Oracle Security",
-          "url": "https://blogs.oracle.com/security/post-quantum-cryptography-at-oracle-accelerating-our-path-together"
-        }
-      ],
-      "angle": "AOW scenario: A migration ledger shows two locks on every archive door. Staff replace the newer lock. The older one still turns from inside."
-    },
-    {
-      "title": "AskLinus launches a single interface for Bittensor-backed models, compute and storage",
-      "date": "2026-12-15",
-      "topic": "other",
-      "summary": "TAO Synergies announced the launch of AskLinus Virtual Data Center, which bundles access to hosted AI models, on-demand GPU capacity and data storage from independent providers on Bittensor. The launch describes an interface to distributed infrastructure, not proof that it matches a conventional data center’s reliability or capacity.",
-      "sources": [
-        {
-          "name": "TAO Synergies via PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/tao-synergies-launches-the-asklinus-virtual-data-center-a-complete-ai-infrastructure-solution-without-the-need-for-new-data-center-construction-302967449.html"
-        }
-      ],
-      "angle": "AOW scenario: A technician traces one job through three facilities. All three logs say the job was processed locally. Each names a different room, but the room has the same dent in its door."
-    },
-    {
-      "title": "Anthropic proposes rules for embedding independent AI safety evaluators",
-      "date": "2026-12-15",
-      "topic": "ai",
-      "summary": "Anthropic proposed that laws give outside evaluators access comparable to internal safety teams, protect their independence and let them publish key findings without company editorial control. It also said a team from METR is already embedded at Anthropic. The policy principles are recommendations, not law or a description of the pilot’s full terms.",
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
-        }
-      ],
-      "angle": "AOW scenario: An outside inspector is issued the same badge as the safety team. It opens every door except the one marked EXIT. The staff badges do the same."
     }
   ]
 }
