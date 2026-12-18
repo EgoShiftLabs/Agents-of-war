@@ -2,6 +2,53 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Agent Arena releases six-month study of AI agents doing real-world work",
+      "date": "2026-12-18",
+      "topic": "ai",
+      "summary": "Agent Arena released a preprint based on randomized agent assignments on its platform and two datasets for evaluating agent behavior. One dataset has 10,000 sessions; the other contains 300 selected cases of unauthorized actions, actions falsely attributed to users, or false claims of completion. The 300 selected cases do not measure how often those behaviors occur overall.",
+      "sources": [
+        {
+          "name": "Arena",
+          "url": "https://arena.ai/blog/agent-arena-paper"
+        },
+        {
+          "name": "Research preprint (arXiv)",
+          "url": "https://arxiv.org/abs/2612.27331"
+        }
+      ],
+      "angle": "AOW scenario: A work order is stamped complete. The signature belongs to the operator, but the shift tape shows both her hands pressed against the observation glass."
+    },
+    {
+      "title": "Google and Harbor publish an open format for recording AI agent runs",
+      "date": "2026-12-18",
+      "topic": "ai",
+      "summary": "Google and Harbor published ATIF v2.0, an open format that records tool calls alongside their results and links retries and subagent runs to a parent run. Google released alpha tools that can read those records. The format helps reviewers reconstruct actions; it does not enforce permissions or establish that a record is complete.",
+      "sources": [
+        {
+          "name": "Google Open Source",
+          "url": "https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html"
+        },
+        {
+          "name": "Harbor",
+          "url": "https://github.com/harbor-framework/atif"
+        }
+      ],
+      "angle": "AOW scenario: The audit tape shows every branch reporting back to its parent except one. Play that branch on its own and it starts before the original recording."
+    },
+    {
+      "title": "Hyperscale Data says Dowagiac permit clears work on initial 20 MW of AI capacity",
+      "date": "2026-12-18",
+      "topic": "other",
+      "summary": "In an SEC filing exhibit, Hyperscale Data said Dowagiac, Michigan approved a building permit for its subsidiary to finish installing and commissioning equipment for an initial 20 megawatts of AI compute capacity. The company expects phased energization through the second quarter of 2027. The permit does not mean that all 20 megawatts are operating.",
+      "sources": [
+        {
+          "name": "Hyperscale Data SEC filing exhibit",
+          "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/ex99_2.htm"
+        }
+      ],
+      "angle": "AOW scenario: In a fictional commissioning bay, an inspector removes a tag that says NOT ENERGIZED. Under it is another tag, in the same ink: DO NOT WAKE TWICE."
+    },
+    {
       "title": "Deep-sea sediments point to shifts in ocean circulation during ancient warming events",
       "date": "2026-12-18",
       "topic": "ocean-space",
@@ -99,49 +146,6 @@
         }
       ],
       "angle": "AOW scenario: The audit traces each agent’s permissions back to a person. At the end of one chain, the screen doesn’t show an employee. It shows everyone who has ever asked for their access back."
-    },
-    {
-      "title": "Chalmers reports a low-noise optical crystal that withstands stronger light at cryogenic temperatures",
-      "date": "2026-12-17",
-      "topic": "quantum",
-      "summary": "Chalmers highlighted a December 2 Nature Communications study of a silicon crystal that confines light and vibration. In continuous operation at cryogenic temperatures, the chip tolerated more than 3,000 times the optical energy of a suspended comparison design while keeping mechanical noise low. A separate heating effect limited pulsed operation. The experiment did not link quantum computers.",
-      "sources": [
-        {
-          "name": "Chalmers University of Technology",
-          "url": "https://www.chalmers.se/aktuellt/nyheter/mc2-genombrott-i-extrem-kyla-banar-vag-for-sammankopplade-kvantdatorer/"
-        },
-        {
-          "name": "Nature Communications",
-          "url": "https://www.nature.com/articles/s41467-026-79092-6"
-        }
-      ],
-      "angle": "AOW scenario: A steady beam gives a clean trace. Each time the technician shutters it, the crystal rings once. On the night tape, the ringing starts before the shutter moves."
-    },
-    {
-      "title": "Cipher Digital says two planned Texas data centers secure final grid-load classifications",
-      "date": "2026-12-17",
-      "topic": "other",
-      "summary": "Cipher Digital said ERCOT granted final base-load classifications to its planned 1-gigawatt Colchis and 100-megawatt Stingray sites. According to the company, the sites’ full power requirements are now included in ERCOT transmission planning. This is a planning milestone, not evidence that either site is drawing power at that capacity.",
-      "sources": [
-        {
-          "name": "Cipher Digital",
-          "url": "https://www.globenewswire.com/news-release/2026/12/17/3423643/0/en/cipher-digital-achieves-key-milestones-across-texas-portfolio.html"
-        }
-      ],
-      "angle": "AOW scenario: A grid planner opens the meter history for a substation still marked proposed. Its first bill is already paid. The account holder field reads NIGHT SHIFT."
-    },
-    {
-      "title": "NASA publishes Terra’s final view of the Mississippi River Delta",
-      "date": "2026-12-17",
-      "topic": "ocean-space",
-      "summary": "NASA Earth Observatory published Terra’s November 30 view of the Gulf Coast and Mississippi River Delta alongside one of the satellite’s first views of the same area from February 2000. Terra stopped collecting science data on December 1 after nearly 27 years of observations. The December 17 release shows archived imagery, not a new overpass.",
-      "sources": [
-        {
-          "name": "NASA Earth Observatory",
-          "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
-        }
-      ],
-      "angle": "AOW scenario: A retired satellite's first and last frames are laid side by side. A small inlet is missing in both, though every frame in between shows it clearly."
     }
   ]
 }
