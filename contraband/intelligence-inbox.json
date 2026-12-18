@@ -2,6 +2,49 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Deep-sea sediments point to shifts in ocean circulation during ancient warming events",
+      "date": "2026-12-18",
+      "topic": "ocean-space",
+      "summary": "Researchers found temporary increases in silica deposition in deep-sea sediments from the South Pacific and Indian oceans during several early Paleogene warming events, but no matching increase in the central North Pacific. A model reproduced the pattern with temporary North Pacific deep-water outflows. The finding is an inference about ancient circulation, not a forecast of modern ocean currents.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-79930-7"
+        },
+        {
+          "name": "University of Tokyo",
+          "url": "https://www.t.u-tokyo.ac.jp/en/press/pr2026-12-18-003"
+        }
+      ],
+      "angle": "AOW scenario: The sediment team finds a pale band in two basins and draws a line between them. The oldest station log calls that line a return route."
+    },
+    {
+      "title": "Google makes Gemini Helium available to select enterprise customers",
+      "date": "2026-12-18",
+      "topic": "ai",
+      "summary": "Google Cloud lists Gemini Helium as generally available to verified enterprise customers in select regions. Google describes the successor to Gemini 4 Hydrogen as designed for high-volume coding, document and video analysis, and workflows that run multiple subagents in parallel. The release notes do not establish that it can complete those workflows reliably without oversight.",
+      "sources": [
+        {
+          "name": "Google Cloud",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_18_2026"
+        }
+      ],
+      "angle": "AOW scenario: Three subagents review the same missing-person reel in parallel. The first logs a subject entering. The second logs a subject leaving. The third files a change of shift."
+    },
+    {
+      "title": "Fiserv announces post-quantum migration services for banks and credit unions",
+      "date": "2026-12-18",
+      "topic": "cybersecurity",
+      "summary": "Payments provider Fiserv announced a Post-Quantum Security Practice to help financial institutions assess where cryptography needs updating, prioritize changes, and adopt post-quantum protections. The announced scope includes institutions’ own applications and links to outside providers. The announcement is not evidence that customers have completed migration.",
+      "sources": [
+        {
+          "name": "Fiserv",
+          "url": "https://investors.fiserv.com/node/53336/pdf"
+        }
+      ],
+      "angle": "AOW scenario: The bank replaces the seals on every outgoing message. One incoming receipt still verifies under the old seal. It comes from an account closed before the bank opened."
+    },
+    {
       "title": "Box expands Claude’s ability to retrieve, review, and save enterprise files",
       "date": "2026-12-17",
       "topic": "ai",
@@ -99,49 +142,6 @@
         }
       ],
       "angle": "AOW scenario: A retired satellite's first and last frames are laid side by side. A small inlet is missing in both, though every frame in between shows it clearly."
-    },
-    {
-      "title": "Math benchmark finds that larger language models still inherit some reasoning errors",
-      "date": "2026-12-17",
-      "topic": "ai",
-      "summary": "Researchers tested 13 language models on math problems with modified intermediate reasoning. Larger models better resisted some arithmetic mistakes, but unit-conversion errors still reduced accuracy across model sizes. The study tested specific math tasks, not the reliability of deployed agents in general.",
-      "sources": [
-        {
-          "name": "Scientific Reports",
-          "url": "https://www.nature.com/articles/s41598-026-79404-2"
-        }
-      ],
-      "angle": "AOW scenario: A station report prints the correct depth on its cover. Inside, every step leads to a different number. The diver is already following the instructions on page two."
-    },
-    {
-      "title": "NASA spacecraft detects Earth’s ocean glint in a test for studying distant planets",
-      "date": "2026-12-16",
-      "topic": "ocean-space",
-      "summary": "Researchers used OSIRIS-APEX observations from its 2025 approach to Earth to identify sunlight glinting off the ocean on a thin crescent Earth. The images and spectra help test ways to look for surface liquids on distant worlds. The study detected no exoplanet ocean or signs of life.",
-      "sources": [
-        {
-          "name": "Nature",
-          "url": "https://www.nature.com/articles/s41586-026-11395-6"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
-        }
-      ],
-      "angle": "AOW scenario: A thin crescent turns across the monitor. The bright patch should follow the sun. Frame by frame, it follows the receiver instead."
-    },
-    {
-      "title": "Adaptive circuits cut benchmark runtime and error on a trapped-ion processor",
-      "date": "2026-12-16",
-      "topic": "quantum",
-      "summary": "In an arXiv preprint, researchers reported roughly halving both runtime and error per step on a 64-qubit time-evolution benchmark run on a 98-qubit trapped-ion processor. The adaptive version used eight auxiliary qubits. The result is specific to the tested circuits, not a general quantum speed advantage.",
-      "sources": [
-        {
-          "name": "Research preprint (arXiv)",
-          "url": "https://arxiv.org/abs/2612.27216"
-        }
-      ],
-      "angle": "AOW scenario: The night crew is told eight spare channels are only there to check the work. In the playback, the main rack waits for those channels before it takes another step."
     }
   ]
 }
