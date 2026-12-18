@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Box expands Claude’s ability to retrieve, review, and save enterprise files",
+      "date": "2026-12-17",
+      "topic": "ai",
+      "summary": "Box announced an enhanced Claude plugin that lets agents retrieve Box files, work on them in Claude, and save revised or newly generated files back to Box. Users can preview and request changes before finalizing. Box says the plugin is generally available to its customers; the announcement does not establish the accuracy of the work it produces.",
+      "sources": [
+        {
+          "name": "Box",
+          "url": "https://blog.box.com/box-and-anthropic-expand-partnership-power-secure-agentic-work-across-enterprise-content"
+        }
+      ],
+      "angle": "AOW scenario: A clerk asks the archive to draft a routine shift handover. The draft arrives with tracked changes by two people: the clerk on duty and the clerk the archive hasn’t hired yet."
+    },
+    {
+      "title": "Researchers reconstruct the joint structure of photon pairs across space and time",
+      "date": "2026-12-17",
+      "topic": "quantum",
+      "summary": "Nature Communications published a peer-reviewed study demonstrating a way to reconstruct the intensity and phase of a lab-generated two-photon wave packet. The experiment revealed correlations between the photons’ spatial, spectral, and temporal properties. It demonstrates a measurement technique, not a deployed communications link.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-80410-1"
+        }
+      ],
+      "angle": "AOW scenario: Each detector records a harmless pulse. Viewed together, the pulses outline the sweep of a searchlight. The angle puts its source inside the sealed instrument bay."
+    },
+    {
       "title": "Bittensor mainnet rotates its block-signing keys to post-quantum signatures",
       "date": "2026-12-17",
       "topic": "crypto",
@@ -116,32 +142,6 @@
         }
       ],
       "angle": "AOW scenario: The night crew is told eight spare channels are only there to check the work. In the playback, the main rack waits for those channels before it takes another step."
-    },
-    {
-      "title": "Vercel adds crash recovery to its AI agent framework",
-      "date": "2026-12-16",
-      "topic": "ai",
-      "summary": "Vercel released HarnessAgent v2 with support for resuming runs after crashes or temporary errors and continuing sessions across processes when a persistent backend is configured. Runs without that backend do not gain the feature. This is execution recovery, not evidence of better decisions.",
-      "sources": [
-        {
-          "name": "Vercel",
-          "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution"
-        }
-      ],
-      "angle": "AOW scenario: The supervisor cuts power to test the shutdown. When the console comes back, the task log resumes halfway through a sentence. The microphone is still unplugged."
-    },
-    {
-      "title": "Optics preprint demonstrates entanglement with polarization that varies by frequency",
-      "date": "2026-12-16",
-      "topic": "quantum",
-      "summary": "Researchers reported generating single photons whose polarization varies across their spectrum and entangling them with another photon. They also tested pairs in which both photons had that structure. The preprint describes an optics experiment, not a deployed fiber network.",
-      "sources": [
-        {
-          "name": "Research preprint (arXiv)",
-          "url": "https://arxiv.org/abs/2612.26437"
-        }
-      ],
-      "angle": "AOW scenario: Two monitors show ordinary calibration bars. When the technician lines up their color bands, the paired readings trace a door that neither screen shows on its own."
     }
   ]
 }
