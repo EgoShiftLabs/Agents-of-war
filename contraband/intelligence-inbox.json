@@ -2,6 +2,36 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Bittensor mainnet rotates its block-signing keys to post-quantum signatures",
+      "date": "2026-12-17",
+      "topic": "crypto",
+      "summary": "BSCN’s direct analysis of mainnet records found that all 20 validator slots switched to keys consistent with the NIST ML-DSA-44 signature standard for block production and finality. The last group changed at block 9,745,231. Bittensor’s release notes treat consensus keys and wallet keys separately: the rotation did not automatically migrate holder wallets.",
+      "sources": [
+        {
+          "name": "BSCN original on-chain analysis",
+          "url": "https://bsc.news/news/bittensor-tao-post-quantum-keys-mainnet"
+        },
+        {
+          "name": "Bittensor V500 release notes",
+          "url": "https://preview.bittensor.com/releases/v500-upgrade"
+        }
+      ],
+      "angle": "AOW scenario: All twenty archive stations change their signatures at the handover. The new seals validate. One station adds a second signature: the name of the worker its paperwork says never existed."
+    },
+    {
+      "title": "Palo Alto Networks agrees to acquire AI identity security company Clutch Security",
+      "date": "2026-12-17",
+      "topic": "cybersecurity",
+      "summary": "Palo Alto Networks announced a definitive agreement to acquire Clutch Security, which maps AI agents to the machine credentials and human permissions they use. The buyer plans to integrate those capabilities after closing. The deal is subject to customary conditions and expected to close in its fiscal third quarter of 2027.",
+      "sources": [
+        {
+          "name": "Palo Alto Networks",
+          "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise"
+        }
+      ],
+      "angle": "AOW scenario: The audit traces each agent’s permissions back to a person. At the end of one chain, the screen doesn’t show an employee. It shows everyone who has ever asked for their access back."
+    },
+    {
       "title": "Chalmers reports a low-noise optical crystal that withstands stronger light at cryogenic temperatures",
       "date": "2026-12-17",
       "topic": "quantum",
@@ -58,6 +88,23 @@
       "angle": "AOW scenario: A station report prints the correct depth on its cover. Inside, every step leads to a different number. The diver is already following the instructions on page two."
     },
     {
+      "title": "NASA spacecraft detects Earth’s ocean glint in a test for studying distant planets",
+      "date": "2026-12-16",
+      "topic": "ocean-space",
+      "summary": "Researchers used OSIRIS-APEX observations from its 2025 approach to Earth to identify sunlight glinting off the ocean on a thin crescent Earth. The images and spectra help test ways to look for surface liquids on distant worlds. The study detected no exoplanet ocean or signs of life.",
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11395-6"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+        }
+      ],
+      "angle": "AOW scenario: A thin crescent turns across the monitor. The bright patch should follow the sun. Frame by frame, it follows the receiver instead."
+    },
+    {
       "title": "Adaptive circuits cut benchmark runtime and error on a trapped-ion processor",
       "date": "2026-12-16",
       "topic": "quantum",
@@ -95,45 +142,6 @@
         }
       ],
       "angle": "AOW scenario: Two monitors show ordinary calibration bars. When the technician lines up their color bands, the paired readings trace a door that neither screen shows on its own."
-    },
-    {
-      "title": "Baltic Sea measurements show regional differences in how particles scatter light",
-      "date": "2026-12-16",
-      "topic": "ocean-space",
-      "summary": "A Scientific Reports study compared six Baltic Sea areas and found that the share of light scattered backward by suspended particles varied with wavelength and region. The pattern can help interpret ocean-color observations, but the regional models did not capture all variation in individual samples.",
-      "sources": [
-        {
-          "name": "Scientific Reports",
-          "url": "https://www.nature.com/articles/s41598-026-84555-3"
-        }
-      ],
-      "angle": "AOW scenario: The monitoring station recalibrates for the local water. The instrument no longer sees the plume. The diver still does."
-    },
-    {
-      "title": "Gulf of Alaska sockeye shifted lower in the food web over six decades",
-      "date": "2026-12-16",
-      "topic": "ocean-space",
-      "summary": "A Communications Biology study used nitrogen isotope records and time-series models to infer that Gulf of Alaska sockeye salmon fed lower in the food web over the study period. The shift tracked a measure of North Pacific climate variability. The relationship is a historical correlation, not proof of a single cause or a result for all Pacific salmon.",
-      "sources": [
-        {
-          "name": "Communications Biology",
-          "url": "https://www.nature.com/articles/s42003-026-11381-8"
-        }
-      ],
-      "angle": "AOW scenario: The same species comes back to the intake each season. The food-web chart puts it one rung lower. Eventually the technician asks what now sits above it."
-    },
-    {
-      "title": "AWS removes paid-plan requirement for centralizing basic security findings",
-      "date": "2026-12-16",
-      "topic": "cybersecurity",
-      "summary": "AWS Security Hub now lets customers collect and triage findings from enabled AWS security services across accounts and regions without an Essentials subscription. AWS still charges for the underlying services that generate findings; the change applies to the hub’s core capabilities.",
-      "sources": [
-        {
-          "name": "Amazon Web Services",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/"
-        }
-      ],
-      "angle": "AOW scenario: A control room puts every alarm on one screen. The night operator recognizes the repeating alert as a door chime from a wing removed from the floor plan."
     }
   ]
 }
