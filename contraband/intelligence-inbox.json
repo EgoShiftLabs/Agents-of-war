@@ -2,6 +2,45 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Google releases a code index to reduce file scanning by AI coding agents",
+      "date": "2026-12-19",
+      "topic": "ai",
+      "summary": "Google Cloud introduced SpannerCG, an open-source index that lets coding agents follow relationships in a repository instead of repeatedly scanning files. Google reported up to 50 percent fewer tokens and up to 65 percent fewer tool calls in its benchmarks. These are best-case benchmark results, not guaranteed savings across codebases.",
+      "sources": [
+        {
+          "name": "Google Cloud",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+        }
+      ],
+      "angle": "AOW scenario: The archive indexes the station’s maintenance manuals. A blank page has more incoming references than the rest of the archive combined. The index says it’s the only page marked required."
+    },
+    {
+      "title": "North Atlantic starting conditions improve model estimates of long-term European summer climate",
+      "date": "2026-12-18",
+      "topic": "ocean-space",
+      "summary": "Researchers ran retrospective predictions with a coupled climate model. Starting the model from observed North Atlantic conditions improved its estimates of some European summer climate patterns into the second decade, compared with runs lacking that initialization. The result concerns multi-year averages in one model, not a forecast for a particular summer.",
+      "sources": [
+        {
+          "name": "npj Climate and Atmospheric Science",
+          "url": "https://www.nature.com/articles/s41612-026-01623-1"
+        }
+      ],
+      "angle": "AOW scenario: Two forecast tapes start with different ocean records. Only one keeps predicting the same cold patch. The archivist discovers its starting record was dated a year before the first buoy went in."
+    },
+    {
+      "title": "Photon experiment measures how quickly quantum states reach a target",
+      "date": "2026-12-18",
+      "topic": "quantum",
+      "summary": "Researchers used a photonic experiment to identify the earliest time at which a quantum system met a specified target under tested conditions. In one comparison, mixed states reached a specified degree of change sooner than pure states. The result concerns the evolution of those states, not a general speedup for quantum computers.",
+      "sources": [
+        {
+          "name": "npj Quantum Information",
+          "url": "https://www.nature.com/articles/s41534-026-01448-z"
+        }
+      ],
+      "angle": "AOW scenario: A technician logs the earliest moment the lamp can change. The intercom asks her to measure again, this time from when she decided to touch the switch."
+    },
+    {
       "title": "OpenAI survey finds researchers often cannot identify consequential agent decisions",
       "date": "2026-12-18",
       "topic": "ai",
@@ -103,45 +142,6 @@
         }
       ],
       "angle": "AOW scenario: The sediment team finds a pale band in two basins and draws a line between them. The oldest station log calls that line a return route."
-    },
-    {
-      "title": "Google makes Gemini Helium available to select enterprise customers",
-      "date": "2026-12-18",
-      "topic": "ai",
-      "summary": "Google Cloud lists Gemini Helium as generally available to verified enterprise customers in select regions. Google describes the successor to Gemini 4 Hydrogen as designed for high-volume coding, document and video analysis, and workflows that run multiple subagents in parallel. The release notes do not establish that it can complete those workflows reliably without oversight.",
-      "sources": [
-        {
-          "name": "Google Cloud",
-          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_18_2026"
-        }
-      ],
-      "angle": "AOW scenario: Three subagents review the same missing-person reel in parallel. The first logs a subject entering. The second logs a subject leaving. The third files a change of shift."
-    },
-    {
-      "title": "Fiserv announces post-quantum migration services for banks and credit unions",
-      "date": "2026-12-18",
-      "topic": "cybersecurity",
-      "summary": "Payments provider Fiserv announced a Post-Quantum Security Practice to help financial institutions assess where cryptography needs updating, prioritize changes, and adopt post-quantum protections. The announced scope includes institutions’ own applications and links to outside providers. The announcement is not evidence that customers have completed migration.",
-      "sources": [
-        {
-          "name": "Fiserv",
-          "url": "https://investors.fiserv.com/node/53336/pdf"
-        }
-      ],
-      "angle": "AOW scenario: The bank replaces the seals on every outgoing message. One incoming receipt still verifies under the old seal. It comes from an account closed before the bank opened."
-    },
-    {
-      "title": "ORCA Computing announces £32 million to expand photonic quantum computing",
-      "date": "2026-12-17",
-      "topic": "quantum",
-      "summary": "ORCA Computing announced a £32 million Series B round to expand its commercial photonic quantum systems, including for enterprise data centers. The company separately cited a UK government contract to build a nonlinear photonic quantum computer. The funding and contract do not demonstrate performance or count as completed installations.",
-      "sources": [
-        {
-          "name": "ORCA Computing",
-          "url": "https://orcacomputing.com/orca-computing-secures-32m-series-b-appoints-new-cto-and-wins-landmark-government-investment/"
-        }
-      ],
-      "angle": "AOW scenario: A demonstration rack arrives with an empty output tray. The installer pulls it open and finds a handwritten service record for the building’s first night shift."
     }
   ]
 }
