@@ -15,6 +15,32 @@
       "angle": "AOW scenario: The archive indexes the station’s maintenance manuals. A blank page has more incoming references than the rest of the archive combined. The index says it’s the only page marked required."
     },
     {
+      "title": "Pony.ai and Verne expand invite-only driverless rides in Zagreb",
+      "date": "2026-12-18",
+      "topic": "ai",
+      "summary": "Pony.ai and Verne said their driverless trial expanded from the airport route to more than 100 kilometers of roads in central Zagreb. The free rides are for invited passengers; the separate paid service still has a trained operator on board. Paid driverless access remains a plan subject to testing and regulatory approval.",
+      "sources": [
+        {
+          "name": "Pony.ai and Verne",
+          "url": "https://ir.pony.ai/node/8861/pdf"
+        }
+      ],
+      "angle": "AOW scenario: A passenger taps the address where she grew up. The route screen says that street is outside the trial. The receipt still lists a pickup there, with her as the driver."
+    },
+    {
+      "title": "WISeSat.Space plans 2027 orbital tests of post-quantum communications security",
+      "date": "2026-12-18",
+      "topic": "ocean-space",
+      "summary": "WISeSat.Space announced plans to pursue satellite launches in 2027 to test post-quantum authentication hardware and protected communications between satellites and ground stations. The launches and later service depend on partners, technical validation, and other approvals. The announcement does not establish that the new service is operational.",
+      "sources": [
+        {
+          "name": "WISeSat.Space",
+          "url": "https://www.globenewswire.com/news-release/2026/12/18/3424308/0/en/wisesat-space-plans-new-post-quantum-hardened-satellite-launches-in-2027-to-accelerate-the-deployment-of-the-quantum-spatial-orbital-cloud-qsoc.html"
+        }
+      ],
+      "angle": "AOW scenario: A station runs a dress rehearsal with all antennas disconnected. The test console clears its queue, then prints a receipt signed by the ground station’s replacement crew."
+    },
+    {
       "title": "North Atlantic starting conditions improve model estimates of long-term European summer climate",
       "date": "2026-12-18",
       "topic": "ocean-space",
@@ -112,36 +138,6 @@
         }
       ],
       "angle": "AOW scenario: The audit tape shows every branch reporting back to its parent except one. Play that branch on its own and it starts before the original recording."
-    },
-    {
-      "title": "Hyperscale Data says Dowagiac permit clears work on initial 20 MW of AI capacity",
-      "date": "2026-12-18",
-      "topic": "other",
-      "summary": "In an SEC filing exhibit, Hyperscale Data said Dowagiac, Michigan approved a building permit for its subsidiary to finish installing and commissioning equipment for an initial 20 megawatts of AI compute capacity. The company expects phased energization through the second quarter of 2027. The permit does not mean that all 20 megawatts are operating.",
-      "sources": [
-        {
-          "name": "Hyperscale Data SEC filing exhibit",
-          "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/ex99_2.htm"
-        }
-      ],
-      "angle": "AOW scenario: In a fictional commissioning bay, an inspector removes a tag that says NOT ENERGIZED. Under it is another tag, in the same ink: DO NOT WAKE TWICE."
-    },
-    {
-      "title": "Deep-sea sediments point to shifts in ocean circulation during ancient warming events",
-      "date": "2026-12-18",
-      "topic": "ocean-space",
-      "summary": "Researchers found temporary increases in silica deposition in deep-sea sediments from the South Pacific and Indian oceans during several early Paleogene warming events, but no matching increase in the central North Pacific. A model reproduced the pattern with temporary North Pacific deep-water outflows. The finding is an inference about ancient circulation, not a forecast of modern ocean currents.",
-      "sources": [
-        {
-          "name": "Nature Communications",
-          "url": "https://www.nature.com/articles/s41467-026-79930-7"
-        },
-        {
-          "name": "University of Tokyo",
-          "url": "https://www.t.u-tokyo.ac.jp/en/press/pr2026-12-18-003"
-        }
-      ],
-      "angle": "AOW scenario: The sediment team finds a pale band in two basins and draws a line between them. The oldest station log calls that line a return route."
     }
   ]
 }
