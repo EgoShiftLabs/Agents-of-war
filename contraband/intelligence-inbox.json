@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "OpenAI survey finds researchers often cannot identify consequential agent decisions",
+      "date": "2026-12-18",
+      "topic": "ai",
+      "summary": "In an internal study, 94 OpenAI researchers answered 540 questions about decisions Codex made in their recent sessions. On attempted questions about decisions they rated most important, they answered 51 percent correctly, compared with a 33 percent random-choice baseline. The survey tested recall after the session at one company, not what researchers knew during the work or how all teams supervise agents.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/"
+        }
+      ],
+      "angle": "AOW scenario: An investigator asks three operators why the trial changed. Each reads the answer from the same approval sheet. The audit tape shows the sheet coming out of the printer after the trial ends."
+    },
+    {
+      "title": "NOAA issues a minor geomagnetic storm watch for December 20–21 UTC",
+      "date": "2026-12-18",
+      "topic": "ocean-space",
+      "summary": "NOAA issued a G1 watch after a slow coronal mass ejection on December 17. Models suggested part of it might reach Earth, but NOAA reported low confidence in its trajectory and expected negligible infrastructure effects if the forecast held. The watch is a forecast, not confirmation of a storm.",
+      "sources": [
+        {
+          "name": "NOAA Space Weather Prediction Center",
+          "url": "https://prod-02-asg-www-swpc.woc.noaa.gov/news/g1-watch-20-21-december-utc-days"
+        }
+      ],
+      "angle": "AOW scenario: The receiver station opens a watch for a disturbance that may pass Earth entirely. The signal monitor stays quiet. The disconnected backup prints the all-clear in the voice of the last crew."
+    },
+    {
       "title": "Reef experiment finds lower sponge diversity under projected ocean conditions",
       "date": "2026-12-18",
       "topic": "ocean-space",
@@ -116,32 +142,6 @@
         }
       ],
       "angle": "AOW scenario: A demonstration rack arrives with an empty output tray. The installer pulls it open and finds a handwritten service record for the building’s first night shift."
-    },
-    {
-      "title": "Box expands Claude’s ability to retrieve, review, and save enterprise files",
-      "date": "2026-12-17",
-      "topic": "ai",
-      "summary": "Box announced an enhanced Claude plugin that lets agents retrieve Box files, work on them in Claude, and save revised or newly generated files back to Box. Users can preview and request changes before finalizing. Box says the plugin is generally available to its customers; the announcement does not establish the accuracy of the work it produces.",
-      "sources": [
-        {
-          "name": "Box",
-          "url": "https://blog.box.com/box-and-anthropic-expand-partnership-power-secure-agentic-work-across-enterprise-content"
-        }
-      ],
-      "angle": "AOW scenario: A clerk asks the archive to draft a routine shift handover. The draft arrives with tracked changes by two people: the clerk on duty and the clerk the archive hasn’t hired yet."
-    },
-    {
-      "title": "Researchers reconstruct the joint structure of photon pairs across space and time",
-      "date": "2026-12-17",
-      "topic": "quantum",
-      "summary": "Nature Communications published a peer-reviewed study demonstrating a way to reconstruct the intensity and phase of a lab-generated two-photon wave packet. The experiment revealed correlations between the photons’ spatial, spectral, and temporal properties. It demonstrates a measurement technique, not a deployed communications link.",
-      "sources": [
-        {
-          "name": "Nature Communications",
-          "url": "https://www.nature.com/articles/s41467-026-80410-1"
-        }
-      ],
-      "angle": "AOW scenario: Each detector records a harmless pulse. Viewed together, the pulses outline the sweep of a searchlight. The angle puts its source inside the sealed instrument bay."
     }
   ]
 }
