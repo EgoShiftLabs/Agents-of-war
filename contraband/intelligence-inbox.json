@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Reef experiment finds lower sponge diversity under projected ocean conditions",
+      "date": "2026-12-18",
+      "topic": "ocean-space",
+      "summary": "In a 23-month controlled seawater experiment, researchers tracked reef sponges settling and growing under warmer, more acidic water. Sponge diversity fell under the combined treatment, challenging the expectation that sponges would generally benefit as reef-building corals decline. The result describes the experimental communities, not an observed decline across the Indo-Pacific.",
+      "sources": [
+        {
+          "name": "Communications Biology",
+          "url": "https://www.nature.com/articles/s42003-026-11522-z"
+        }
+      ],
+      "angle": "AOW scenario: The tank log records that the replacement reef has taken hold. The diver holds up the first census slate and asks why the new one has so few lines."
+    },
+    {
       "title": "Agent Arena releases six-month study of AI agents doing real-world work",
       "date": "2026-12-18",
       "topic": "ai",
@@ -92,6 +105,19 @@
       "angle": "AOW scenario: The bank replaces the seals on every outgoing message. One incoming receipt still verifies under the old seal. It comes from an account closed before the bank opened."
     },
     {
+      "title": "ORCA Computing announces £32 million to expand photonic quantum computing",
+      "date": "2026-12-17",
+      "topic": "quantum",
+      "summary": "ORCA Computing announced a £32 million Series B round to expand its commercial photonic quantum systems, including for enterprise data centers. The company separately cited a UK government contract to build a nonlinear photonic quantum computer. The funding and contract do not demonstrate performance or count as completed installations.",
+      "sources": [
+        {
+          "name": "ORCA Computing",
+          "url": "https://orcacomputing.com/orca-computing-secures-32m-series-b-appoints-new-cto-and-wins-landmark-government-investment/"
+        }
+      ],
+      "angle": "AOW scenario: A demonstration rack arrives with an empty output tray. The installer pulls it open and finds a handwritten service record for the building’s first night shift."
+    },
+    {
       "title": "Box expands Claude’s ability to retrieve, review, and save enterprise files",
       "date": "2026-12-17",
       "topic": "ai",
@@ -116,36 +142,6 @@
         }
       ],
       "angle": "AOW scenario: Each detector records a harmless pulse. Viewed together, the pulses outline the sweep of a searchlight. The angle puts its source inside the sealed instrument bay."
-    },
-    {
-      "title": "Bittensor mainnet rotates its block-signing keys to post-quantum signatures",
-      "date": "2026-12-17",
-      "topic": "crypto",
-      "summary": "BSCN’s direct analysis of mainnet records found that all 20 validator slots switched to keys consistent with the NIST ML-DSA-44 signature standard for block production and finality. The last group changed at block 9,745,231. Bittensor’s release notes treat consensus keys and wallet keys separately: the rotation did not automatically migrate holder wallets.",
-      "sources": [
-        {
-          "name": "BSCN original on-chain analysis",
-          "url": "https://bsc.news/news/bittensor-tao-post-quantum-keys-mainnet"
-        },
-        {
-          "name": "Bittensor V500 release notes",
-          "url": "https://preview.bittensor.com/releases/v500-upgrade"
-        }
-      ],
-      "angle": "AOW scenario: All twenty archive stations change their signatures at the handover. The new seals validate. One station adds a second signature: the name of the worker its paperwork says never existed."
-    },
-    {
-      "title": "Palo Alto Networks agrees to acquire AI identity security company Clutch Security",
-      "date": "2026-12-17",
-      "topic": "cybersecurity",
-      "summary": "Palo Alto Networks announced a definitive agreement to acquire Clutch Security, which maps AI agents to the machine credentials and human permissions they use. The buyer plans to integrate those capabilities after closing. The deal is subject to customary conditions and expected to close in its fiscal third quarter of 2027.",
-      "sources": [
-        {
-          "name": "Palo Alto Networks",
-          "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise"
-        }
-      ],
-      "angle": "AOW scenario: The audit traces each agent’s permissions back to a person. At the end of one chain, the screen doesn’t show an employee. It shows everyone who has ever asked for their access back."
     }
   ]
 }
