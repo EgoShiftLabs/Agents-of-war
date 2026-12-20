@@ -2,6 +2,23 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Bipartisan proposal would require AI data centers to report electricity and water use",
+      "date": "2026-12-19",
+      "topic": "other",
+      "summary": "Senator Ruben Gallego and Representative Nick Langworthy announced a proposal requiring covered AI data centers to report annual electricity and water use to the U.S. Energy Information Administration. Facilities would report electricity for training and inference separately, and the agency would publish aggregated or anonymized figures. The proposal is not law and creates no current reporting obligation.",
+      "sources": [
+        {
+          "name": "Office of Senator Ruben Gallego",
+          "url": "https://www.gallego.senate.gov/news/press-releases/gallego-langworthy-introduce-bill-to-bring-transparency-to-ai-data-center-energy-and-water-usage/"
+        },
+        {
+          "name": "Published bill text",
+          "url": "https://www.gallego.senate.gov/wp-content/uploads/2026/12/Final-Senate-PDF-ELT26A79.pdf"
+        }
+      ],
+      "angle": "AOW scenario: The annual filing separates electricity for training from electricity for inference. The water ledger has a third column. Every night operator signs it, but none will say what it measures."
+    },
+    {
       "title": "Google releases a code index to reduce file scanning by AI coding agents",
       "date": "2026-12-19",
       "topic": "ai",
@@ -121,23 +138,6 @@
         }
       ],
       "angle": "AOW scenario: A work order is stamped complete. The signature belongs to the operator, but the shift tape shows both her hands pressed against the observation glass."
-    },
-    {
-      "title": "Google and Harbor publish an open format for recording AI agent runs",
-      "date": "2026-12-18",
-      "topic": "ai",
-      "summary": "Google and Harbor published ATIF v2.0, an open format that records tool calls alongside their results and links retries and subagent runs to a parent run. Google released alpha tools that can read those records. The format helps reviewers reconstruct actions; it does not enforce permissions or establish that a record is complete.",
-      "sources": [
-        {
-          "name": "Google Open Source",
-          "url": "https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html"
-        },
-        {
-          "name": "Harbor",
-          "url": "https://github.com/harbor-framework/atif"
-        }
-      ],
-      "angle": "AOW scenario: The audit tape shows every branch reporting back to its parent except one. Play that branch on its own and it starts before the original recording."
     }
   ]
 }
