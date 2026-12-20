@@ -2,6 +2,49 @@
   "schema": 1,
   "reports": [
     {
+      "title": "European coastal flood exposure could more than double for buildings under moderate sea-level rise",
+      "date": "2026-12-20",
+      "topic": "ocean-space",
+      "summary": "A European modeling study combined dynamic coastal flood simulations and infrastructure inventories. In the area with protection-policy data, building exposure to a modeled 100-year flood more than doubled by 2100 under a scenario with 0.44 meters of global sea-level rise, even accounting for indicative current protection standards. It estimates which buildings could be exposed, not actual damage or the performance of individual defenses.",
+      "sources": [
+        {
+          "name": "Communications Earth & Environment",
+          "url": "https://www.nature.com/articles/s43247-026-04281-6"
+        }
+      ],
+      "angle": "AOW scenario: A coastal facility's evacuation map counts every building behind the sea wall as protected. The night crew's shelter is listed on the other side."
+    },
+    {
+      "title": "Chromium oxide retains an electric-field imprint that steers magnetic order after cooling",
+      "date": "2026-12-20",
+      "topic": "quantum",
+      "summary": "In laboratory tests on bulk chromium oxide crystals, a strong electric field applied above the temperature at which antiferromagnetic order disappears left an imprint after the field was removed. On cooling, that imprint changed which magnetic orientation formed. Researchers could write and erase the imprint, but did not demonstrate a working memory device.",
+      "sources": [
+        {
+          "name": "npj Quantum Materials",
+          "url": "https://www.nature.com/articles/s41535-026-00972-7"
+        }
+      ],
+      "angle": "AOW scenario: Technicians heat a recorder until the magnetic readout goes blank. When it cools, the first thing it writes is the command that was supposed to erase it."
+    },
+    {
+      "title": "Canton Network activates opt-in post-quantum signing on mainnet",
+      "date": "2026-12-19",
+      "topic": "crypto",
+      "summary": "Canton Network reported that a coordinated mainnet upgrade enabled production use of the NIST-standardized ML-DSA-65 signature algorithm. Participants can opt in with compatible wallets and validators. The change enables a signing option; it does not automatically migrate every participant or activate the network's planned post-quantum encryption features.",
+      "sources": [
+        {
+          "name": "Canton Network activation announcement",
+          "url": "https://x.com/CantonNetwork/status/2134298457510936603"
+        },
+        {
+          "name": "Canton Foundation rollout roadmap",
+          "url": "https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/"
+        }
+      ],
+      "angle": "AOW scenario: After a registry upgrade, a worker's exit request comes back with a valid new signature. The old ledger still records it as unsigned."
+    },
+    {
       "title": "Two marine heatwaves stand out in 44 years of squid spawning-ground records",
       "date": "2026-12-19",
       "topic": "ocean-space",
@@ -95,45 +138,6 @@
         }
       ],
       "angle": "AOW scenario: Two forecast tapes start with different ocean records. Only one keeps predicting the same cold patch. The archivist discovers its starting record was dated a year before the first buoy went in."
-    },
-    {
-      "title": "Photon experiment measures how quickly quantum states reach a target",
-      "date": "2026-12-18",
-      "topic": "quantum",
-      "summary": "Researchers used a photonic experiment to identify the earliest time at which a quantum system met a specified target under tested conditions. In one comparison, mixed states reached a specified degree of change sooner than pure states. The result concerns the evolution of those states, not a general speedup for quantum computers.",
-      "sources": [
-        {
-          "name": "npj Quantum Information",
-          "url": "https://www.nature.com/articles/s41534-026-01448-z"
-        }
-      ],
-      "angle": "AOW scenario: A technician logs the earliest moment the lamp can change. The intercom asks her to measure again, this time from when she decided to touch the switch."
-    },
-    {
-      "title": "OpenAI survey finds researchers often cannot identify consequential agent decisions",
-      "date": "2026-12-18",
-      "topic": "ai",
-      "summary": "In an internal study, 94 OpenAI researchers answered 540 questions about decisions Codex made in their recent sessions. On attempted questions about decisions they rated most important, they answered 51 percent correctly, compared with a 33 percent random-choice baseline. The survey tested recall after the session at one company, not what researchers knew during the work or how all teams supervise agents.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/human-oversight-of-ai-research/"
-        }
-      ],
-      "angle": "AOW scenario: An investigator asks three operators why the trial changed. Each reads the answer from the same approval sheet. The audit tape shows the sheet coming out of the printer after the trial ends."
-    },
-    {
-      "title": "NOAA issues a minor geomagnetic storm watch for December 20–21 UTC",
-      "date": "2026-12-18",
-      "topic": "ocean-space",
-      "summary": "NOAA issued a G1 watch after a slow coronal mass ejection on December 17. Models suggested part of it might reach Earth, but NOAA reported low confidence in its trajectory and expected negligible infrastructure effects if the forecast held. The watch is a forecast, not confirmation of a storm.",
-      "sources": [
-        {
-          "name": "NOAA Space Weather Prediction Center",
-          "url": "https://prod-02-asg-www-swpc.woc.noaa.gov/news/g1-watch-20-21-december-utc-days"
-        }
-      ],
-      "angle": "AOW scenario: The receiver station opens a watch for a disturbance that may pass Earth entirely. The signal monitor stays quiet. The disconnected backup prints the all-clear in the voice of the last crew."
     }
   ]
 }
