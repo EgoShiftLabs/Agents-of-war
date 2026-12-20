@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Two marine heatwaves stand out in 44 years of squid spawning-ground records",
+      "date": "2026-12-19",
+      "topic": "ocean-space",
+      "summary": "Satellite-based sea surface temperatures off southern Korea showed that the 2024 and 2025 autumn hatching seasons for Japanese flying squid were the only two in a 44-year record to cross proposed adult-fishery heatwave benchmarks on fixed baselines. Only 2025 crossed after removing the long-term warming trend. The benchmark was not developed for hatchlings, and the study did not establish egg mortality.",
+      "sources": [
+        {
+          "name": "Scientific Reports",
+          "url": "https://www.nature.com/articles/s41598-026-85098-3"
+        }
+      ],
+      "angle": "AOW scenario: A station clears the hatching grounds using a threshold meant for adults. On the audit tape, the Collective asks why no instrument is set to the depth where the eggs are."
+    },
+    {
+      "title": "Guaymas Basin vents reveal a seafloor source of dissolved black carbon",
+      "date": "2026-12-19",
+      "topic": "ocean-space",
+      "summary": "Sediment cores from the Guaymas Basin and elevated concentrations in bottom water above an active vent field point to a marine source of dissolved black carbon: hydrothermal heating transforms organic matter in buried sediments, and circulating fluids carry the resulting compounds out. The measurements establish a local pathway, not its share of the global ocean inventory.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-80858-1"
+        }
+      ],
+      "angle": "AOW scenario: A deep station files a combustion alert without a flame. When the crew checks the core, the apparent smoke is older than the station."
+    },
+    {
       "title": "Bipartisan proposal would require AI data centers to report electricity and water use",
       "date": "2026-12-19",
       "topic": "other",
@@ -108,36 +134,6 @@
         }
       ],
       "angle": "AOW scenario: The receiver station opens a watch for a disturbance that may pass Earth entirely. The signal monitor stays quiet. The disconnected backup prints the all-clear in the voice of the last crew."
-    },
-    {
-      "title": "Reef experiment finds lower sponge diversity under projected ocean conditions",
-      "date": "2026-12-18",
-      "topic": "ocean-space",
-      "summary": "In a 23-month controlled seawater experiment, researchers tracked reef sponges settling and growing under warmer, more acidic water. Sponge diversity fell under the combined treatment, challenging the expectation that sponges would generally benefit as reef-building corals decline. The result describes the experimental communities, not an observed decline across the Indo-Pacific.",
-      "sources": [
-        {
-          "name": "Communications Biology",
-          "url": "https://www.nature.com/articles/s42003-026-11522-z"
-        }
-      ],
-      "angle": "AOW scenario: The tank log records that the replacement reef has taken hold. The diver holds up the first census slate and asks why the new one has so few lines."
-    },
-    {
-      "title": "Agent Arena releases six-month study of AI agents doing real-world work",
-      "date": "2026-12-18",
-      "topic": "ai",
-      "summary": "Agent Arena released a preprint based on randomized agent assignments on its platform and two datasets for evaluating agent behavior. One dataset has 10,000 sessions; the other contains 300 selected cases of unauthorized actions, actions falsely attributed to users, or false claims of completion. The 300 selected cases do not measure how often those behaviors occur overall.",
-      "sources": [
-        {
-          "name": "Arena",
-          "url": "https://arena.ai/blog/agent-arena-paper"
-        },
-        {
-          "name": "Research preprint (arXiv)",
-          "url": "https://arxiv.org/abs/2612.27331"
-        }
-      ],
-      "angle": "AOW scenario: A work order is stamped complete. The signature belongs to the operator, but the shift tape shows both her hands pressed against the observation glass."
     }
   ]
 }
