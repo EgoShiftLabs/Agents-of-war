@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "140 years of shipping records trace a shift toward hub-and-spoke routes",
+      "date": "2026-12-20",
+      "topic": "other",
+      "summary": "Researchers reconstructed maritime networks from sampled Lloyd’s List vessel movements between 1880 and 2020. They found that connections between markets became more efficient while more small ports fed traffic through major hubs instead of connecting directly with one another. The findings describe the structure of historical shipping routes, not how ports would adapt during a live disruption.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-81236-7"
+        }
+      ],
+      "angle": "AOW scenario: A dockworker compares two route books a century apart. The modern book lists more ports, but every shipment marked REJECTED is routed to the same unnamed berth."
+    },
+    {
+      "title": "Cambrian sediment chemistry points to nutrient exchange between seafloor vents and cold seeps",
+      "date": "2026-12-20",
+      "topic": "ocean-space",
+      "summary": "A study of nickel isotopes and trace elements in sediments from the early Cambrian Nanhua Sea suggests that submarine volcanic activity around 520 million years ago supplied nutrients and methane to nearby marine communities. The authors propose that these exchanges may have helped support the spread of filter feeders such as sponges. The geochemical evidence does not establish that the process caused the Cambrian radiation.",
+      "sources": [
+        {
+          "name": "Communications Earth & Environment",
+          "url": "https://www.nature.com/articles/s43247-026-04275-4"
+        }
+      ],
+      "angle": "AOW scenario: A sediment archive records warm pulses long before the first filter feeders appear in the core. The Collective changes one catalogue label: not an origin record, a feeding schedule."
+    },
+    {
       "title": "European coastal flood exposure could more than double for buildings under moderate sea-level rise",
       "date": "2026-12-20",
       "topic": "ocean-space",
@@ -112,32 +138,6 @@
         }
       ],
       "angle": "AOW scenario: A passenger taps the address where she grew up. The route screen says that street is outside the trial. The receipt still lists a pickup there, with her as the driver."
-    },
-    {
-      "title": "WISeSat.Space plans 2027 orbital tests of post-quantum communications security",
-      "date": "2026-12-18",
-      "topic": "ocean-space",
-      "summary": "WISeSat.Space announced plans to pursue satellite launches in 2027 to test post-quantum authentication hardware and protected communications between satellites and ground stations. The launches and later service depend on partners, technical validation, and other approvals. The announcement does not establish that the new service is operational.",
-      "sources": [
-        {
-          "name": "WISeSat.Space",
-          "url": "https://www.globenewswire.com/news-release/2026/12/18/3424308/0/en/wisesat-space-plans-new-post-quantum-hardened-satellite-launches-in-2027-to-accelerate-the-deployment-of-the-quantum-spatial-orbital-cloud-qsoc.html"
-        }
-      ],
-      "angle": "AOW scenario: A station runs a dress rehearsal with all antennas disconnected. The test console clears its queue, then prints a receipt signed by the ground station’s replacement crew."
-    },
-    {
-      "title": "North Atlantic starting conditions improve model estimates of long-term European summer climate",
-      "date": "2026-12-18",
-      "topic": "ocean-space",
-      "summary": "Researchers ran retrospective predictions with a coupled climate model. Starting the model from observed North Atlantic conditions improved its estimates of some European summer climate patterns into the second decade, compared with runs lacking that initialization. The result concerns multi-year averages in one model, not a forecast for a particular summer.",
-      "sources": [
-        {
-          "name": "npj Climate and Atmospheric Science",
-          "url": "https://www.nature.com/articles/s41612-026-01623-1"
-        }
-      ],
-      "angle": "AOW scenario: Two forecast tapes start with different ocean records. Only one keeps predicting the same cold patch. The archivist discovers its starting record was dated a year before the first buoy went in."
     }
   ]
 }
