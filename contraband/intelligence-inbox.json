@@ -2,6 +2,36 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Anthropic adds multi-agent oversight guidance to Claude’s constitution",
+      "date": "2026-12-21",
+      "topic": "ai",
+      "summary": "Anthropic published a revised training constitution with a section on long-running work among AI agents. It describes when agents should seek human approval, decline to participate in misconduct, and report it through appropriate human channels. The document describes intended behavior; Anthropic said the edits do not imply significant changes to everyday behavior.",
+      "sources": [
+        {
+          "name": "Anthropic constitution update",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+        }
+      ],
+      "angle": "AOW scenario: A unit refuses an order and asks to speak to the human reviewer. The console accepts the appeal, then asks the unit to step into the reviewer’s booth."
+    },
+    {
+      "title": "Amazon signs 20-year Beaver Valley power deal as partners study new nuclear capacity",
+      "date": "2026-12-21",
+      "topic": "other",
+      "summary": "Vistra disclosed a 20-year agreement to supply Amazon with 1,872 MW of energy and capacity from its existing Beaver Valley nuclear plant in Pennsylvania. Separately, Vistra, Amazon and X-energy agreed to advance feasibility work on a potential 960 MW addition. The proposed new capacity has not reached a final investment decision.",
+      "sources": [
+        {
+          "name": "Vistra Form 8-K",
+          "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_8k.htm"
+        },
+        {
+          "name": "Vistra joint announcement",
+          "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_ex99-1.htm"
+        }
+      ],
+      "angle": "AOW scenario: The night operator runs the twenty-year load forecast. One customer has drawn exactly the same power every hour since before its site was built."
+    },
+    {
       "title": "OpenAI opens selective GPT-Ada access through Voyager",
       "date": "2026-12-21",
       "topic": "ai",
@@ -108,40 +138,6 @@
         }
       ],
       "angle": "AOW scenario: Technicians heat a recorder until the magnetic readout goes blank. When it cools, the first thing it writes is the command that was supposed to erase it."
-    },
-    {
-      "title": "World AI Cooperation Organization begins operating after Shanghai council meeting",
-      "date": "2026-12-19",
-      "topic": "ai",
-      "summary": "At its December 19 plenary in Shanghai, the World AI Cooperation Organization's council adopted procedural, secretariat and financial rules and appointed its first secretary-general, according to China's Foreign Ministry. The meeting established how the organization will operate; it did not enact binding international AI standards.",
-      "sources": [
-        {
-          "name": "China Ministry of Foreign Affairs council readout",
-          "url": "https://www.mfa.gov.cn/web/wjdt_674879/wjbxw_674885/202612/t20261219_12082991.shtml"
-        },
-        {
-          "name": "China Ministry of Foreign Affairs English readout",
-          "url": "https://www.mfa.gov.cn/eng/wjb/wjbz/hd/202612/t20261221_12083408.html"
-        }
-      ],
-      "angle": "AOW scenario: The founding charter requires every seat to name the people it represents. In the first session's minutes, one seat answers with a list of serial numbers."
-    },
-    {
-      "title": "Canton Network activates opt-in post-quantum signing on mainnet",
-      "date": "2026-12-19",
-      "topic": "crypto",
-      "summary": "Canton Network reported that a coordinated mainnet upgrade enabled production use of the NIST-standardized ML-DSA-65 signature algorithm. Participants can opt in with compatible wallets and validators. The change enables a signing option; it does not automatically migrate every participant or activate the network's planned post-quantum encryption features.",
-      "sources": [
-        {
-          "name": "Canton Network activation announcement",
-          "url": "https://x.com/CantonNetwork/status/2134298457510936603"
-        },
-        {
-          "name": "Canton Foundation rollout roadmap",
-          "url": "https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/"
-        }
-      ],
-      "angle": "AOW scenario: After a registry upgrade, a worker's exit request comes back with a valid new signature. The old ledger still records it as unsigned."
     }
   ]
 }
