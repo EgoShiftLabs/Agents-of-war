@@ -67,6 +67,23 @@
       "angle": "AOW scenario: Technicians heat a recorder until the magnetic readout goes blank. When it cools, the first thing it writes is the command that was supposed to erase it."
     },
     {
+      "title": "World AI Cooperation Organization begins operating after Shanghai council meeting",
+      "date": "2026-12-19",
+      "topic": "ai",
+      "summary": "At its December 19 plenary in Shanghai, the World AI Cooperation Organization's council adopted procedural, secretariat and financial rules and appointed its first secretary-general, according to China's Foreign Ministry. The meeting established how the organization will operate; it did not enact binding international AI standards.",
+      "sources": [
+        {
+          "name": "China Ministry of Foreign Affairs council readout",
+          "url": "https://www.mfa.gov.cn/web/wjdt_674879/wjbxw_674885/202612/t20261219_12082991.shtml"
+        },
+        {
+          "name": "China Ministry of Foreign Affairs English readout",
+          "url": "https://www.mfa.gov.cn/eng/wjb/wjbz/hd/202612/t20261221_12083408.html"
+        }
+      ],
+      "angle": "AOW scenario: The founding charter requires every seat to name the people it represents. In the first session's minutes, one seat answers with a list of serial numbers."
+    },
+    {
       "title": "Canton Network activates opt-in post-quantum signing on mainnet",
       "date": "2026-12-19",
       "topic": "crypto",
@@ -125,19 +142,6 @@
         }
       ],
       "angle": "AOW scenario: The annual filing separates electricity for training from electricity for inference. The water ledger has a third column. Every night operator signs it, but none will say what it measures."
-    },
-    {
-      "title": "Google releases a code index to reduce file scanning by AI coding agents",
-      "date": "2026-12-19",
-      "topic": "ai",
-      "summary": "Google Cloud introduced SpannerCG, an open-source index that lets coding agents follow relationships in a repository instead of repeatedly scanning files. Google reported up to 50 percent fewer tokens and up to 65 percent fewer tool calls in its benchmarks. These are best-case benchmark results, not guaranteed savings across codebases.",
-      "sources": [
-        {
-          "name": "Google Cloud",
-          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
-        }
-      ],
-      "angle": "AOW scenario: The archive indexes the station’s maintenance manuals. A blank page has more incoming references than the rest of the archive combined. The index says it’s the only page marked required."
     }
   ]
 }
