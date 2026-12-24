@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Hubble observations point to magnetic siphoning of an exoplanet’s atmosphere",
+      "date": "2026-12-24",
+      "topic": "ocean-space",
+      "summary": "NASA reported Hubble ultraviolet observations of hydrogen escaping from the young Neptune-sized planet DS Tucanae A b and moving toward its host star at approximately 100–400 km/s. A comparison with models suggests the star’s magnetic field funnels the escaping gas inward. The gas motion is observed; the magnetic configuration and long-term atmospheric loss are model-based interpretations.",
+      "sources": [
+        {
+          "name": "NASA Hubble Mission Team",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+        }
+      ],
+      "angle": "AOW scenario: A monitoring station classifies a steadily thinning atmosphere as leakage. The Collective plots the direction of the flow. Nothing is escaping the system; it is being drawn toward its center."
+    },
+    {
       "title": "Palo Alto Networks announces planned acquisition of agentic security firm Terra",
       "date": "2026-12-23",
       "topic": "cybersecurity",
@@ -26,6 +39,19 @@
         }
       ],
       "angle": "AOW scenario: A replacement timing module is smaller than the old instrument. Both clocks agree until the technician takes the original one out of the room. The replacement then begins counting backwards."
+    },
+    {
+      "title": "SimMOF demonstrates multi-agent automation of materials simulation workflows",
+      "date": "2026-12-22",
+      "topic": "ai",
+      "summary": "A Nature Communications study describes SimMOF, a framework that coordinates specialized language-model agents to plan, run and analyze simulations of porous metal-organic materials. The authors demonstrated representative workflows including error recovery and screening against materials databases. Their system still depends on user-defined research objectives and supervision for higher-level discovery and has not integrated experimental feedback.",
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-80768-2.pdf"
+        }
+      ],
+      "angle": "AOW scenario: The research supervisor requests a material that permits gas exchange but prevents movement. The simulation identifies a candidate. The final report categorizes the specimen being enclosed as a researcher."
     },
     {
       "title": "Water-compatible neuromorphic devices demonstrate sensing and memory at biological interfaces",
@@ -112,32 +138,6 @@
         }
       ],
       "angle": "AOW scenario: A facility asks the new system to shorten the queue. The revised report is accurate: the queue is gone. The names are now recorded under permanent assignments."
-    },
-    {
-      "title": "NASA confirms EXCITE reached float altitude on its Antarctic balloon flight",
-      "date": "2026-12-21",
-      "topic": "ocean-space",
-      "summary": "NASA reported that its first long-duration balloon flight of the Antarctic season lifted off near McMurdo Station and carried EXCITE to about 127,000 feet. The infrared telescope is designed to study exoplanet atmospheres. The announcement confirms the flight reached float altitude, not that it has returned atmospheric findings.",
-      "sources": [
-        {
-          "name": "NASA Scientific Balloons",
-          "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/"
-        }
-      ],
-      "angle": "AOW scenario: A stratospheric telescope logs a spectrum with its shutter closed. The operator opens the shutter. The signal disappears."
-    },
-    {
-      "title": "NASA releases final Mars Odyssey images after the 25-year mission ended",
-      "date": "2026-12-21",
-      "topic": "ocean-space",
-      "summary": "NASA published some of the last surface images taken by its Mars Odyssey orbiter before it entered safe mode on November 6. The views include Gale Crater, Mount Sharp and bright dunes detected by its heat-sensitive camera. The release follows the December 7 end of the mission and contains archived images, not a new transmission from the spacecraft.",
-      "sources": [
-        {
-          "name": "NASA Jet Propulsion Laboratory",
-          "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
-        }
-      ],
-      "angle": "AOW scenario: After the last frame ships, a reviewer marks a white patch as warm sand. On the next pass through the archive, a handwritten log calls it the crew's assembly point."
     }
   ]
 }
