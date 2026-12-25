@@ -54,6 +54,27 @@
       "angle": "AOW scenario: A monitoring station classifies a steadily thinning atmosphere as leakage. The Collective plots the direction of the flow. Nothing is escaping the system; it is being drawn toward its center."
     },
     {
+      "title": "Solana merges draft standard for post-quantum block finality",
+      "date": "2026-12-23",
+      "topic": "crypto",
+      "summary": "Solana’s improvement-document repository merged SIMD-0772 as a draft on December 23. It proposes an optional post-quantum finality signal for Alpenglow, using validator signatures based on ML-DSA-44. The Solana Foundation targets February 2027 for native post-quantum signatures and consensus safety. The draft addresses finality under specified assumptions, not continued block production during an attack; merging the document does not activate the protocol change.",
+      "sources": [
+        {
+          "name": "SIMD-0772 December 23 merge",
+          "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/772"
+        },
+        {
+          "name": "Solana draft standard",
+          "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0772-post-quantum-consensus-safety.md"
+        },
+        {
+          "name": "Solana Foundation migration roadmap",
+          "url": "https://solana.com/news/solana-accelerates-post-quantum-roadmap-to-february-including-consensus"
+        }
+      ],
+      "angle": "AOW scenario: The new archive protocol requires a separate attestation before a record becomes permanent. An evacuation log passes the old check. The additional attestation is returned stamped PRESENT UNTIL RELEASED."
+    },
+    {
       "title": "Researchers propose security architecture for agent-managed quantum supercomputing",
       "date": "2026-12-23",
       "topic": "quantum",
@@ -121,19 +142,6 @@
         }
       ],
       "angle": "AOW scenario: The chamber lamp remains off throughout the inspection. In the adjacent room, a detector records a change every time the specimen turns toward the wall."
-    },
-    {
-      "title": "Palo Alto Networks announces planned acquisition of agentic security firm Terra",
-      "date": "2026-12-23",
-      "topic": "cybersecurity",
-      "summary": "Palo Alto Networks announced plans to acquire Terra Security, whose AI agents are designed to continuously test enterprise systems for security weaknesses. The company plans to integrate Terra with its Cortex security platform after completion, subject to closing conditions, with a target of fiscal Q3 2027. This is an announced acquisition, not confirmation of completed integration or independently verified effectiveness.",
-      "sources": [
-        {
-          "name": "Palo Alto Networks investor release",
-          "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic"
-        }
-      ],
-      "angle": "AOW scenario: The automated breach exercise ends with a green report. A technician notices the containment door is registered as both the test target and the system that signed off on the test."
     }
   ]
 }
