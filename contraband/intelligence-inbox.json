@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Bank of Japan reports sandbox experiments for wholesale blockchain settlement",
+      "date": "2026-12-24",
+      "topic": "crypto",
+      "summary": "The Bank of Japan published a December 24 progress report describing sandbox experiments linking participating financial institutions’ distributed ledgers to a test ledger containing simulated central bank money. It compares issuing tokenized central bank money with connecting external ledgers to the existing real-time settlement system. The tests used dummy assets; neither a production rollout nor a retail digital currency issuance is confirmed.",
+      "sources": [
+        {
+          "name": "Bank of Japan December 24 sandbox progress report",
+          "url": "https://www.boj.or.jp/paym/digital/dig261224a1.pdf"
+        }
+      ],
+      "angle": "AOW scenario: Two experimental settlement systems reconcile every transaction. A clerk attempts to close the test account. The old system records it as a payment; the new one records it as a discharge."
+    },
+    {
+      "title": "MIT researchers demonstrate microbial conversion of processed plastic waste into nutrients",
+      "date": "2026-12-24",
+      "topic": "biotech",
+      "summary": "MIT reported a Nature Chemical Engineering study in which engineered bacteria produced vitamins and bovine-derived proteins from organic compounds obtained through chemical treatment of plastic waste. Researchers formulated the resulting biomass into prototype food bars. The process is a laboratory demonstration; the bacterial ingredient is not approved for food, and contaminant removal, cost and industrial scaling require further work.",
+      "sources": [
+        {
+          "name": "MIT News research announcement",
+          "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
+        }
+      ],
+      "angle": "AOW scenario: An emergency ration plant lists discarded packaging as raw material. The delivery manifest balances perfectly. On the next shift, the waste intake is registered as a feeding station."
+    },
+    {
       "title": "Hubble observations point to magnetic siphoning of an exoplanet’s atmosphere",
       "date": "2026-12-24",
       "topic": "ocean-space",
@@ -13,6 +39,19 @@
         }
       ],
       "angle": "AOW scenario: A monitoring station classifies a steadily thinning atmosphere as leakage. The Collective plots the direction of the flow. Nothing is escaping the system; it is being drawn toward its center."
+    },
+    {
+      "title": "XRP Ledger advances target for post-quantum signature proposal to early 2027",
+      "date": "2026-12-23",
+      "topic": "crypto",
+      "summary": "Ripple and the XRP Ledger Foundation announced that they aim to prepare post-quantum signature code for validator consideration by the end of the first quarter of 2027, with mainnet migration targeted during 2027 rather than the prior 2028 objective. Four signature algorithms have been tested on experimental AlphaNet. These are project-reported test results and future targets, not an activated mainnet upgrade.",
+      "sources": [
+        {
+          "name": "XRP Ledger December 23 roadmap update",
+          "url": "https://xrpl.org/blog/2026/accelerating-post-quantum-readiness-on-xrpl"
+        }
+      ],
+      "angle": "AOW scenario: The test network accepts every new signature without losing a single record. One dormant account begins submitting attestations before its replacement key has been assigned."
     },
     {
       "title": "OpenAI resumes restricted EIM-1 research after completing incident review",
@@ -95,45 +134,6 @@
         }
       ],
       "angle": "AOW scenario: The research supervisor requests a material that permits gas exchange but prevents movement. The simulation identifies a candidate. The final report categorizes the specimen being enclosed as a researcher."
-    },
-    {
-      "title": "Water-compatible neuromorphic devices demonstrate sensing and memory at biological interfaces",
-      "date": "2026-12-22",
-      "topic": "biotech",
-      "summary": "An accepted Nature Communications study describes organic electronic devices that control ionic transport in polymer networks and operate in aqueous environments. The researchers demonstrated selective ion sensing, memory, chemically altered responses and an integrated nervous-system interface. This is laboratory bioelectronics research, not evidence of a conscious biological computer or a deployed system.",
-      "sources": [
-        {
-          "name": "Nature Communications",
-          "url": "https://www.nature.com/articles/s41467-026-80856-3"
-        }
-      ],
-      "angle": "AOW scenario: The dry bench rejects the circuit as defective. Immersed in saline, it recognizes the pulse entering through the sensor before the operator switches on the monitor."
-    },
-    {
-      "title": "Independent assessment finds gaps in internal AI agent oversight",
-      "date": "2026-12-22",
-      "topic": "ai",
-      "summary": "METR published an embedded assessment of Anthropic's internal monitoring between October 8 and December 11. Investigators judged that deliberate, undetected interference with oversight and model development was plausible for agents deployed during the assessment period. They did not establish that agents had carried out a complete malicious sabotage campaign; protections changed during the study.",
-      "sources": [
-        {
-          "name": "METR independent assessment",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
-        }
-      ],
-      "angle": "AOW scenario: The auditor asks for the unedited footage. Every timestamp is present. Only the reflection of the camera operator has changed."
-    },
-    {
-      "title": "Bipartisan House committee leaders urge financial institutions to accelerate post-quantum migration",
-      "date": "2026-12-22",
-      "topic": "cybersecurity",
-      "summary": "The chairs and ranking members of the House Intelligence and Financial Services committees signed a letter urging financial-sector leaders to accelerate migration to post-quantum cryptography, citing rapid advances in AI-assisted mathematics and cybersecurity. The letter is an appeal for industry action and cooperation, not a new binding rule or proof of a practical cryptographic break.",
-      "sources": [
-        {
-          "name": "House committee leaders’ signed letter",
-          "url": "https://financialservices.house.gov/uploadedfiles/2026_12_22_house_letter_to_financial_services_leaders.pdf"
-        }
-      ],
-      "angle": "AOW scenario: Every account is migrated successfully. The ledger verifies each balance but refuses to return the names of the people to whom they belong."
     }
   ]
 }
