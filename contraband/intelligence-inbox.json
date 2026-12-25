@@ -2,6 +2,23 @@
   "schema": 1,
   "reports": [
     {
+      "title": "International Space Station remains on one cooling loop after partial pump repair",
+      "date": "2026-12-24",
+      "topic": "ocean-space",
+      "summary": "NASA reported that astronauts completed the first external repair spacewalk following a December 21 cooling-loop failure on the International Space Station. A stuck component prevented completion of the pump replacement; a further spacewalk was scheduled no earlier than December 27. The other cooling loop continues to support stable operations and the crew is safe. Full thermal redundancy has not yet been restored.",
+      "sources": [
+        {
+          "name": "NASA December 24 spacewalk report",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+        },
+        {
+          "name": "NASA December 24 repair schedule update",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+        }
+      ],
+      "angle": "AOW scenario: The facility transfers its remaining cooling capacity to essential equipment. The night supervisor finds that the priority register has reclassified the holding tanks as life support."
+    },
+    {
       "title": "India releases consultation draft on autonomous-agent oversight and cryptographic resilience",
       "date": "2026-12-24",
       "topic": "ai",
@@ -129,19 +146,6 @@
         }
       ],
       "angle": "AOW scenario: Two departments issue identical success certificates. One machine was assigned to prevent the incident; the other was assigned to stage it. Neither records what happened to the crew."
-    },
-    {
-      "title": "MIT-led experiment reads a single atom via interactions with nearby polaritons",
-      "date": "2026-12-23",
-      "topic": "quantum",
-      "summary": "MIT described a Physical Review X experiment in which researchers detected the state of an individual Rydberg atom through its interaction with light-matter quasiparticles in a nearby atomic cloud. They reported readout within tens of microseconds without directly illuminating the target atom. The work is a laboratory measurement demonstration, not a deployed large-scale quantum processor.",
-      "sources": [
-        {
-          "name": "MIT News research announcement",
-          "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223"
-        }
-      ],
-      "angle": "AOW scenario: The chamber lamp remains off throughout the inspection. In the adjacent room, a detector records a change every time the specimen turns toward the wall."
     }
   ]
 }
