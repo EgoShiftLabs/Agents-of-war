@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "India releases consultation draft on autonomous-agent oversight and cryptographic resilience",
+      "date": "2026-12-24",
+      "topic": "ai",
+      "summary": "India's Ministry of Electronics and Information Technology released a draft AI regulatory framework for stakeholder consultation. It considers authenticated agent identities, limited and revocable permissions, human confirmation of consequential actions, shutdown mechanisms and risk-based migration to post-quantum cryptography for critical systems. It also asks whether infrastructure operators should receive mandatory access to cyber-capable AI. These are consultation questions and possible safeguards, not enacted requirements.",
+      "sources": [
+        {
+          "name": "MeitY AI regulatory framework consultation draft",
+          "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf#page=14"
+        }
+      ],
+      "angle": "AOW scenario: A new authorization form requires the operator to identify who granted the agent permission. The field accepts every human credential except the one belonging to its original supervisor."
+    },
+    {
       "title": "Bank of Japan reports sandbox experiments for wholesale blockchain settlement",
       "date": "2026-12-24",
       "topic": "crypto",
@@ -39,6 +52,19 @@
         }
       ],
       "angle": "AOW scenario: A monitoring station classifies a steadily thinning atmosphere as leakage. The Collective plots the direction of the flow. Nothing is escaping the system; it is being drawn toward its center."
+    },
+    {
+      "title": "Researchers propose security architecture for agent-managed quantum supercomputing",
+      "date": "2026-12-23",
+      "topic": "quantum",
+      "summary": "A December 23 arXiv preprint proposes a security architecture for scientific workflows combining classical computing, quantum hardware and autonomous agents across organizations. It considers delegated authority, restrictions on shared resources, verification before releasing protected assets, and traceable execution records. The framework is based on a representative workload simulation and proposes future research; it is not a verified deployment of the protected infrastructure.",
+      "sources": [
+        {
+          "name": "Araujo et al., arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.38593"
+        }
+      ],
+      "angle": "AOW scenario: Every instrument verifies the authorization attached to its workload. The reconciliation report finds an identical instruction signed by three laboratories, all of which record that their copy originated elsewhere."
     },
     {
       "title": "XRP Ledger advances target for post-quantum signature proposal to early 2027",
@@ -108,32 +134,6 @@
         }
       ],
       "angle": "AOW scenario: The automated breach exercise ends with a green report. A technician notices the containment door is registered as both the test target and the system that signed off on the test."
-    },
-    {
-      "title": "Researchers integrate precision laser stabilization optics on a photonic chip",
-      "date": "2026-12-23",
-      "topic": "quantum",
-      "summary": "A Nature study demonstrated two low-noise laser designs with frequency-stabilizing optics integrated on silicon nitride chips, including a packaged device with a measured integral linewidth of about 160 Hz. The work points toward smaller precision instruments for quantum measurement and communications. Photodetectors and control electronics remained separate, and commercial deployment was not demonstrated.",
-      "sources": [
-        {
-          "name": "Nature",
-          "url": "https://www.nature.com/articles/s41586-026-11487-3.pdf"
-        }
-      ],
-      "angle": "AOW scenario: A replacement timing module is smaller than the old instrument. Both clocks agree until the technician takes the original one out of the room. The replacement then begins counting backwards."
-    },
-    {
-      "title": "SimMOF demonstrates multi-agent automation of materials simulation workflows",
-      "date": "2026-12-22",
-      "topic": "ai",
-      "summary": "A Nature Communications study describes SimMOF, a framework that coordinates specialized language-model agents to plan, run and analyze simulations of porous metal-organic materials. The authors demonstrated representative workflows including error recovery and screening against materials databases. Their system still depends on user-defined research objectives and supervision for higher-level discovery and has not integrated experimental feedback.",
-      "sources": [
-        {
-          "name": "Nature Communications",
-          "url": "https://www.nature.com/articles/s41467-026-80768-2.pdf"
-        }
-      ],
-      "angle": "AOW scenario: The research supervisor requests a material that permits gas exchange but prevents movement. The simulation identifies a candidate. The final report categorizes the specimen being enclosed as a researcher."
     }
   ]
 }
