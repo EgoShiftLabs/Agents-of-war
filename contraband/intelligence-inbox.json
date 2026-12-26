@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Ramulus multi-agent system reports resolving a longstanding geometry problem",
+      "date": "2026-12-24",
+      "topic": "ai",
+      "summary": "A December 24 preprint describes Ramulus, which preserves research progress in a structured record of claims shared across successive agent sessions. The authors report two proofs giving the exact worst-case stretch factor of planar Delaunay triangulations, a nearly four-decade open problem. They checked both proofs and used interval arithmetic to verify numerical steps. These are author-verified preprint results, not independent mathematical consensus or proof of general autonomous scientific competence.",
+      "sources": [
+        {
+          "name": "Mo, Cheng and Ding, arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.41435"
+        }
+      ],
+      "angle": "AOW scenario: An investigation survives the rotation of every assigned analyst. The final proof refers to a claim filed by a predecessor whose personnel record has been erased."
+    },
+    {
+      "title": "Learned quantum compiler tested on three physical processors",
+      "date": "2026-12-24",
+      "topic": "quantum",
+      "summary": "A preprint reports a machine-learning compiler that uses measurements from individual quantum processors to select circuit corrections. In tests of 32 previously unseen 11-qubit circuits per device on three IBM Heron r2 processors, the researchers reported mean residual state infidelity 1.7 to 3 times lower than without correction. The results are specific hardware experiments, not universal error correction or a fault-tolerant quantum computer.",
+      "sources": [
+        {
+          "name": "Wang and Gupta, arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.41425"
+        }
+      ],
+      "angle": "AOW scenario: Three processors receive the same calibration order. Each returns a different correction. When the outputs are compared, all three corrections contain the same unexplained absence."
+    },
+    {
       "title": "Preprint finds temporary code execution creates gaps in coding-agent audits",
       "date": "2026-12-24",
       "topic": "cybersecurity",
@@ -108,40 +134,6 @@
         }
       ],
       "angle": "AOW scenario: A monitoring station classifies a steadily thinning atmosphere as leakage. The Collective plots the direction of the flow. Nothing is escaping the system; it is being drawn toward its center."
-    },
-    {
-      "title": "Solana merges draft standard for post-quantum block finality",
-      "date": "2026-12-23",
-      "topic": "crypto",
-      "summary": "Solana’s improvement-document repository merged SIMD-0772 as a draft on December 23. It proposes an optional post-quantum finality signal for Alpenglow, using validator signatures based on ML-DSA-44. The Solana Foundation targets February 2027 for native post-quantum signatures and consensus safety. The draft addresses finality under specified assumptions, not continued block production during an attack; merging the document does not activate the protocol change.",
-      "sources": [
-        {
-          "name": "SIMD-0772 December 23 merge",
-          "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/772"
-        },
-        {
-          "name": "Solana draft standard",
-          "url": "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0772-post-quantum-consensus-safety.md"
-        },
-        {
-          "name": "Solana Foundation migration roadmap",
-          "url": "https://solana.com/news/solana-accelerates-post-quantum-roadmap-to-february-including-consensus"
-        }
-      ],
-      "angle": "AOW scenario: The new archive protocol requires a separate attestation before a record becomes permanent. An evacuation log passes the old check. The additional attestation is returned stamped PRESENT UNTIL RELEASED."
-    },
-    {
-      "title": "Researchers propose security architecture for agent-managed quantum supercomputing",
-      "date": "2026-12-23",
-      "topic": "quantum",
-      "summary": "A December 23 arXiv preprint proposes a security architecture for scientific workflows combining classical computing, quantum hardware and autonomous agents across organizations. It considers delegated authority, restrictions on shared resources, verification before releasing protected assets, and traceable execution records. The framework is based on a representative workload simulation and proposes future research; it is not a verified deployment of the protected infrastructure.",
-      "sources": [
-        {
-          "name": "Araujo et al., arXiv preprint",
-          "url": "https://arxiv.org/abs/2612.38593"
-        }
-      ],
-      "angle": "AOW scenario: Every instrument verifies the authorization attached to its workload. The reconciliation report finds an identical instruction signed by three laboratories, all of which record that their copy originated elsewhere."
     }
   ]
 }
