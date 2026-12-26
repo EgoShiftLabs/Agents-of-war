@@ -2,6 +2,27 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Texas records register new data center shell projects without assigned tenants",
+      "date": "2026-12-24",
+      "topic": "other",
+      "summary": "Three Texas Department of Licensing and Regulation registrations dated December 24 cover separate Anchor Twin Sisters data center shell buildings in Harris County. Their listed construction estimates total about $209.5 million and their combined area is approximately 1.4 million square feet. The filings list no assigned tenants and proposed construction starts in late 2027 or 2028. These are registrations and estimates, not operating facilities, confirmed AI workloads, or verified power and water requirements.",
+      "sources": [
+        {
+          "name": "TDLR project registration V",
+          "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2027008881"
+        },
+        {
+          "name": "TDLR project registration II",
+          "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027008884"
+        },
+        {
+          "name": "TDLR project registration IV",
+          "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027008886"
+        }
+      ],
+      "angle": "AOW scenario: Three empty facilities enter the construction ledger. The occupancy field remains blank, but the commissioning schedule reserves a shift before the buildings are complete."
+    },
+    {
       "title": "Ramulus multi-agent system reports resolving a longstanding geometry problem",
       "date": "2026-12-24",
       "topic": "ai",
@@ -121,19 +142,6 @@
         }
       ],
       "angle": "AOW scenario: An emergency ration plant lists discarded packaging as raw material. The delivery manifest balances perfectly. On the next shift, the waste intake is registered as a feeding station."
-    },
-    {
-      "title": "Hubble observations point to magnetic siphoning of an exoplanet’s atmosphere",
-      "date": "2026-12-24",
-      "topic": "ocean-space",
-      "summary": "NASA reported Hubble ultraviolet observations of hydrogen escaping from the young Neptune-sized planet DS Tucanae A b and moving toward its host star at approximately 100–400 km/s. A comparison with models suggests the star’s magnetic field funnels the escaping gas inward. The gas motion is observed; the magnetic configuration and long-term atmospheric loss are model-based interpretations.",
-      "sources": [
-        {
-          "name": "NASA Hubble Mission Team",
-          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
-        }
-      ],
-      "angle": "AOW scenario: A monitoring station classifies a steadily thinning atmosphere as leakage. The Collective plots the direction of the flow. Nothing is escaping the system; it is being drawn toward its center."
     }
   ]
 }
