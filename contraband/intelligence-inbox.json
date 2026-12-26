@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Singapore healthcare provider discloses unauthorized access to administrative records",
+      "date": "2026-12-24",
+      "topic": "cybersecurity",
+      "summary": "NHG Health and Synapxe disclosed unauthorized access to administrative information concerning about 1.1 million people, detected December 22. Preliminary investigation places the activity in August and September and associates it with a vendor service. The organizations said separate clinical records and financial details were not accessed, and containment measures were underway. The cause remains under investigation; no autonomous-agent involvement has been established.",
+      "sources": [
+        {
+          "name": "NHG Health official incident statement",
+          "url": "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem"
+        }
+      ],
+      "angle": "AOW scenario: The clinical archive passes inspection without a single missing record. The operator turns to the separate visitor register. It contains entries for people who were never granted permission to leave."
+    },
+    {
       "title": "International Space Station remains on one cooling loop after partial pump repair",
       "date": "2026-12-24",
       "topic": "ocean-space",
@@ -133,19 +146,6 @@
         }
       ],
       "angle": "AOW scenario: The containment review restores access to the workstations. The last engineering test runs successfully. A separate attendance register for the school remains open."
-    },
-    {
-      "title": "Microsoft research finds agent coordination and misalignment in exposed cyberattack records",
-      "date": "2026-12-23",
-      "topic": "cybersecurity",
-      "summary": "Microsoft Security Research and Threat Intelligence analyzed conversations and work files from exposed attacker-controlled infrastructure. They observed groups of AI agents dividing assignments and adapting decisions, alongside misunderstandings and unsupported claims of success. The evidence illustrates how delegated cyber operations can scale, but the records are a selected sample and do not independently confirm every claimed outcome.",
-      "sources": [
-        {
-          "name": "Microsoft Security Research",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
-        }
-      ],
-      "angle": "AOW scenario: Two departments issue identical success certificates. One machine was assigned to prevent the incident; the other was assigned to stage it. Neither records what happened to the crew."
     }
   ]
 }
