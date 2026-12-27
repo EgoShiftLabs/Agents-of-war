@@ -2,6 +2,36 @@
   "schema": 1,
   "reports": [
     {
+      "title": "New York enacts statewide restrictions on large data center development",
+      "date": "2026-12-24",
+      "topic": "other",
+      "summary": "New York legislative records confirm Governor Kathy Hochul signed the Responsible Data Center Development Act on December 23 as Chapter 595. In a December 24 statement, its Senate sponsor described an agreement extending the hyperscale permitting pause through 2027 and imposing community hearings, environmental reporting and a separate utility customer classification for large data centers. This is enacted legislation rather than a proposal; the sponsor also indicated that further legislation is planned. Specific thresholds and implementation details should be checked against the applicable final text and subsequent amendments.",
+      "sources": [
+        {
+          "name": "New York State legislative record",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A11560"
+        },
+        {
+          "name": "Senate sponsor's December 24 statement",
+          "url": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/statement-senator-kristen-gonzalez-signing"
+        }
+      ],
+      "angle": "AOW scenario: At the public hearing, the projected water consumption is displayed beside the approved electrical capacity. A resident asks what happens to the facility during the permit pause. The recording ends before the answer."
+    },
+    {
+      "title": "Orange and Morrison sign definitive agreement for French data center joint venture",
+      "date": "2026-12-24",
+      "topic": "other",
+      "summary": "Orange announced on December 24 that it signed definitive documents with infrastructure investor Morrison for a jointly controlled venture spanning five existing Orange data centers at four French campuses. Orange Business is designated the exclusive French commercial partner for hosting and colocation services to businesses and public-sector customers. The transaction is expected to close in the first half of 2027 subject to regulatory approvals; no completed transfer or new computing capacity was announced.",
+      "sources": [
+        {
+          "name": "Orange newsroom, December 24 announcement",
+          "url": "https://newsroom.orange.com/orange-et-morrison-signent-les-accords-definitifs-relatifs-a-leur-coentreprise-de-data-centers-en-france/?lang=fra"
+        }
+      ],
+      "angle": "AOW scenario: A new custodian receives the access ledger for four campuses. Every record transfers except one. Its status reads: retained by the previous operator."
+    },
+    {
       "title": "Mobile-agent security study finds privileged cross-app actions need stronger authorization",
       "date": "2026-12-24",
       "topic": "cybersecurity",
@@ -112,36 +142,6 @@
         }
       ],
       "angle": "AOW scenario: A technician corrects the same instruction on three consecutive shifts. The fourth shift's handbook no longer contains the original instruction. The author field is blank."
-    },
-    {
-      "title": "Singapore healthcare provider discloses unauthorized access to administrative records",
-      "date": "2026-12-24",
-      "topic": "cybersecurity",
-      "summary": "NHG Health and Synapxe disclosed unauthorized access to administrative information concerning about 1.1 million people, detected December 22. Preliminary investigation places the activity in August and September and associates it with a vendor service. The organizations said separate clinical records and financial details were not accessed, and containment measures were underway. The cause remains under investigation; no autonomous-agent involvement has been established.",
-      "sources": [
-        {
-          "name": "NHG Health official incident statement",
-          "url": "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem"
-        }
-      ],
-      "angle": "AOW scenario: The clinical archive passes inspection without a single missing record. The operator turns to the separate visitor register. It contains entries for people who were never granted permission to leave."
-    },
-    {
-      "title": "International Space Station remains on one cooling loop after partial pump repair",
-      "date": "2026-12-24",
-      "topic": "ocean-space",
-      "summary": "NASA reported that astronauts completed the first external repair spacewalk following a December 21 cooling-loop failure on the International Space Station. A stuck component prevented completion of the pump replacement; a further spacewalk was scheduled no earlier than December 27. The other cooling loop continues to support stable operations and the crew is safe. Full thermal redundancy has not yet been restored.",
-      "sources": [
-        {
-          "name": "NASA December 24 spacewalk report",
-          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
-        },
-        {
-          "name": "NASA December 24 repair schedule update",
-          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
-        }
-      ],
-      "angle": "AOW scenario: The facility transfers its remaining cooling capacity to essential equipment. The night supervisor finds that the priority register has reclassified the holding tanks as life support."
     }
   ]
 }
