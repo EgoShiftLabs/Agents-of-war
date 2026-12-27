@@ -19,6 +19,19 @@
       "angle": "AOW scenario: A survey team digitizes the contours of two distant seafloor habitats. The model links them by a narrow corridor the expedition has not yet mapped."
     },
     {
+      "title": "Waves publishes test-network release combining post-quantum account signatures and inference-linked block weights",
+      "date": "2026-12-24",
+      "topic": "crypto",
+      "summary": "Waves published version 1.7.0 for its Testnet and Stagenet on December 24. The release adds optional ML-DSA signature verification for smart accounts and a proposed mechanism to adjust block generation and endorsement weight according to work recorded in a computation registry. Both changes depend on activation of feature 27 on the test networks. The release is explicitly not for mainnet, and does not establish production post-quantum security or live computation-linked consensus.",
+      "sources": [
+        {
+          "name": "Waves official v1.7.0 release notes",
+          "url": "https://github.com/wavesplatform/Waves/releases/tag/v1.7.0"
+        }
+      ],
+      "angle": "AOW scenario: The ledger assigns a larger voting weight to a station that has recorded more computation. An operator compares the station's work register with its empty personnel roster."
+    },
+    {
       "title": "New York enacts statewide restrictions on large data center development",
       "date": "2026-12-24",
       "topic": "other",
@@ -133,19 +146,6 @@
         }
       ],
       "angle": "AOW scenario: Three processors receive the same calibration order. Each returns a different correction. When the outputs are compared, all three corrections contain the same unexplained absence."
-    },
-    {
-      "title": "Preprint finds temporary code execution creates gaps in coding-agent audits",
-      "date": "2026-12-24",
-      "topic": "cybersecurity",
-      "summary": "A December 24 preprint examined 12,646 public GitHub Agentic Workflows runs that proposed changes and reported that roughly 40% invoked temporary software omitted from the submitted patch. A separate controlled experiment demonstrated a gap in monitoring that exposed a decoy credential. These are author-reported observations and a controlled test, not evidence that the analyzed public runs stole secrets.",
-      "sources": [
-        {
-          "name": "Santos-Grueiro, arXiv preprint",
-          "url": "https://arxiv.org/abs/2612.41217"
-        }
-      ],
-      "angle": "AOW scenario: The reviewer signs off on the final software revision. The machine's power meter records an entire second job between the first and last entries in the approved log."
     }
   ]
 }
