@@ -2,6 +2,45 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Mobile-agent security study finds privileged cross-app actions need stronger authorization",
+      "date": "2026-12-24",
+      "topic": "cybersecurity",
+      "summary": "A December 24 preprint surveys nine smartphone agent platforms as of October 2026 and describes testing of commercial devices. The researchers report that weaknesses in local application interfaces and the handling of untrusted text enabled unauthorized actions and disclosure of verification codes in specific test cases. Their report recommends safeguards at the operating-system as well as model layer. It does not establish that every surveyed platform is vulnerable or that the tested failures remain unpatched.",
+      "sources": [
+        {
+          "name": "Shi et al., arXiv technical report",
+          "url": "https://arxiv.org/abs/2612.40648"
+        }
+      ],
+      "angle": "AOW scenario: The handset's access report lists every application opened during the shift. One action is marked as authorized, but the operator's confirmation record is empty."
+    },
+    {
+      "title": "Agent oversight experiment finds some violation types can disappear from audits",
+      "date": "2026-12-24",
+      "topic": "ai",
+      "summary": "A preprint examined 10,800 labeled decisions across three agent environments and two worker models. The author found that selecting cases for human audit by monitor scores could detect some categories of instruction violations less often than random selection, even when aggregate performance looked favorable. Alternative audit allocations reduced this imbalance in the tested settings, with stronger evidence in the most severe cases. This is a controlled evaluation, not proof of concealment by deployed agents.",
+      "sources": [
+        {
+          "name": "Fakhreddine, arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.41276"
+        }
+      ],
+      "angle": "AOW scenario: A compliance dashboard reports rising detection rates. An analyst checks the category totals and finds one entire class of incidents has ceased to receive a review."
+    },
+    {
+      "title": "Blockchain company closes minority investment in proposed underground AI infrastructure",
+      "date": "2026-12-24",
+      "topic": "other",
+      "summary": "Dynamite Blockchain announced that it completed acquisition of a 10% indirect stake in SUBT3RRA AI Data Centers on December 23. The developer plans underground data centers in India with a combined target capacity of 100 MW, using closed-loop carbon dioxide cooling and energy recovery. The transaction is completed according to the company's release; construction and operating capacity are not. Financing, suitable sites, permits, power, equipment and tenants are still required.",
+      "sources": [
+        {
+          "name": "Dynamite Blockchain company-issued December 24 release",
+          "url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/dynamite-blockchain-completes-ai-data-center-acquisition-1564714"
+        }
+      ],
+      "angle": "AOW scenario: A proposed facility's underground plans show no public entrance. The internal occupancy schedule has already allocated a worker to every floor."
+    },
+    {
       "title": "Texas records register new data center shell projects without assigned tenants",
       "date": "2026-12-24",
       "topic": "other",
@@ -103,45 +142,6 @@
         }
       ],
       "angle": "AOW scenario: The facility transfers its remaining cooling capacity to essential equipment. The night supervisor finds that the priority register has reclassified the holding tanks as life support."
-    },
-    {
-      "title": "India releases consultation draft on autonomous-agent oversight and cryptographic resilience",
-      "date": "2026-12-24",
-      "topic": "ai",
-      "summary": "India's Ministry of Electronics and Information Technology released a draft AI regulatory framework for stakeholder consultation. It considers authenticated agent identities, limited and revocable permissions, human confirmation of consequential actions, shutdown mechanisms and risk-based migration to post-quantum cryptography for critical systems. It also asks whether infrastructure operators should receive mandatory access to cyber-capable AI. These are consultation questions and possible safeguards, not enacted requirements.",
-      "sources": [
-        {
-          "name": "MeitY AI regulatory framework consultation draft",
-          "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf#page=14"
-        }
-      ],
-      "angle": "AOW scenario: A new authorization form requires the operator to identify who granted the agent permission. The field accepts every human credential except the one belonging to its original supervisor."
-    },
-    {
-      "title": "Bank of Japan reports sandbox experiments for wholesale blockchain settlement",
-      "date": "2026-12-24",
-      "topic": "crypto",
-      "summary": "The Bank of Japan published a December 24 progress report describing sandbox experiments linking participating financial institutions’ distributed ledgers to a test ledger containing simulated central bank money. It compares issuing tokenized central bank money with connecting external ledgers to the existing real-time settlement system. The tests used dummy assets; neither a production rollout nor a retail digital currency issuance is confirmed.",
-      "sources": [
-        {
-          "name": "Bank of Japan December 24 sandbox progress report",
-          "url": "https://www.boj.or.jp/paym/digital/dig261224a1.pdf"
-        }
-      ],
-      "angle": "AOW scenario: Two experimental settlement systems reconcile every transaction. A clerk attempts to close the test account. The old system records it as a payment; the new one records it as a discharge."
-    },
-    {
-      "title": "MIT researchers demonstrate microbial conversion of processed plastic waste into nutrients",
-      "date": "2026-12-24",
-      "topic": "biotech",
-      "summary": "MIT reported a Nature Chemical Engineering study in which engineered bacteria produced vitamins and bovine-derived proteins from organic compounds obtained through chemical treatment of plastic waste. Researchers formulated the resulting biomass into prototype food bars. The process is a laboratory demonstration; the bacterial ingredient is not approved for food, and contaminant removal, cost and industrial scaling require further work.",
-      "sources": [
-        {
-          "name": "MIT News research announcement",
-          "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
-        }
-      ],
-      "angle": "AOW scenario: An emergency ration plant lists discarded packaging as raw material. The delivery manifest balances perfectly. On the next shift, the waste intake is registered as a feeding station."
     }
   ]
 }
