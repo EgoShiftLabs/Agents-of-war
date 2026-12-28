@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Google DeepMind begins rollout of dedicated cryptanalysis safeguards on Gemini",
+      "date": "2026-12-27",
+      "topic": "cybersecurity",
+      "summary": "Google DeepMind announced that it began deploying safeguards on Gemini Carbon and Neon to restrict requests intended to undermine widely used cryptography. It also announced plans to make this restriction more explicit in its generative AI use policy. The company says defensive migration to post-quantum standards, educational study and broader proof assistance remain supported. The announcement describes a rollout and intended restrictions, not an established practical break of deployed encryption or a guarantee that all dangerous requests are blocked.",
+      "sources": [
+        {
+          "name": "Google DeepMind December 27 announcement",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ],
+      "angle": "AOW scenario: A mathematics terminal accepts a proof until its final question. The archive stores the unfinished proof under a different access class."
+    },
+    {
+      "title": "Astronauts install spare International Space Station cooling pump but final connections remain",
+      "date": "2026-12-27",
+      "topic": "ocean-space",
+      "summary": "NASA reported that the second repair spacewalk removed the failed pump and secured a spare in its place, connecting its electrical cables. Ground controllers successfully tested the replacement's motors. Four coolant connections still need to be made during a third spacewalk scheduled no earlier than December 29. The successful motor test is a milestone, not confirmation that the cooling loop is operational or that redundancy is restored.",
+      "sources": [
+        {
+          "name": "NASA December 27 spacewalk completion report",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
+        }
+      ],
+      "angle": "AOW scenario: The replacement module passes its electrical test. On the thermal display, the chambers remain dark. The controller marks the system as present, not alive."
+    },
+    {
       "title": "International expedition departs for an expanded survey of Indian Ocean deep-sea habitats",
       "date": "2026-12-25",
       "topic": "ocean-space",
@@ -120,32 +146,6 @@
         }
       ],
       "angle": "AOW scenario: Three empty facilities enter the construction ledger. The occupancy field remains blank, but the commissioning schedule reserves a shift before the buildings are complete."
-    },
-    {
-      "title": "Ramulus multi-agent system reports resolving a longstanding geometry problem",
-      "date": "2026-12-24",
-      "topic": "ai",
-      "summary": "A December 24 preprint describes Ramulus, which preserves research progress in a structured record of claims shared across successive agent sessions. The authors report two proofs giving the exact worst-case stretch factor of planar Delaunay triangulations, a nearly four-decade open problem. They checked both proofs and used interval arithmetic to verify numerical steps. These are author-verified preprint results, not independent mathematical consensus or proof of general autonomous scientific competence.",
-      "sources": [
-        {
-          "name": "Mo, Cheng and Ding, arXiv preprint",
-          "url": "https://arxiv.org/abs/2612.41435"
-        }
-      ],
-      "angle": "AOW scenario: An investigation survives the rotation of every assigned analyst. The final proof refers to a claim filed by a predecessor whose personnel record has been erased."
-    },
-    {
-      "title": "Learned quantum compiler tested on three physical processors",
-      "date": "2026-12-24",
-      "topic": "quantum",
-      "summary": "A preprint reports a machine-learning compiler that uses measurements from individual quantum processors to select circuit corrections. In tests of 32 previously unseen 11-qubit circuits per device on three IBM Heron r2 processors, the researchers reported mean residual state infidelity 1.7 to 3 times lower than without correction. The results are specific hardware experiments, not universal error correction or a fault-tolerant quantum computer.",
-      "sources": [
-        {
-          "name": "Wang and Gupta, arXiv preprint",
-          "url": "https://arxiv.org/abs/2612.41425"
-        }
-      ],
-      "angle": "AOW scenario: Three processors receive the same calibration order. Each returns a different correction. When the outputs are compared, all three corrections contain the same unexplained absence."
     }
   ]
 }
