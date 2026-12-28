@@ -2,6 +2,23 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Injective governance approves preparation of post-quantum financial test network",
+      "date": "2026-12-27",
+      "topic": "crypto",
+      "summary": "The on-chain governance record for proposal 729 shows that voting closed December 27 with the proposal passed. Frontier is intended to test ML-DSA-65 signatures for accounts, transfers, tokenized assets, native exchange orders and validator consensus. The official Injective security page also describes planned address-preserving key migration. The approved proposal signals community support for development; it does not activate Frontier or alter mainnet signatures, and no launch date was specified in the proposal.",
+      "sources": [
+        {
+          "name": "On-chain governance proposal 729 and final voting result (Valopers explorer)",
+          "url": "https://injective.valopers.com/proposals/729"
+        },
+        {
+          "name": "Injective official quantum security development overview",
+          "url": "https://injective.com/quantum-security"
+        }
+      ],
+      "angle": "AOW scenario: A ledger migration retains every account address while replacing its authorizing key. An archived account remains unchanged, but the person who once controlled it cannot sign."
+    },
+    {
       "title": "Google DeepMind begins rollout of dedicated cryptanalysis safeguards on Gemini",
       "date": "2026-12-27",
       "topic": "cybersecurity",
@@ -125,27 +142,6 @@
         }
       ],
       "angle": "AOW scenario: A proposed facility's underground plans show no public entrance. The internal occupancy schedule has already allocated a worker to every floor."
-    },
-    {
-      "title": "Texas records register new data center shell projects without assigned tenants",
-      "date": "2026-12-24",
-      "topic": "other",
-      "summary": "Three Texas Department of Licensing and Regulation registrations dated December 24 cover separate Anchor Twin Sisters data center shell buildings in Harris County. Their listed construction estimates total about $209.5 million and their combined area is approximately 1.4 million square feet. The filings list no assigned tenants and proposed construction starts in late 2027 or 2028. These are registrations and estimates, not operating facilities, confirmed AI workloads, or verified power and water requirements.",
-      "sources": [
-        {
-          "name": "TDLR project registration V",
-          "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2027008881"
-        },
-        {
-          "name": "TDLR project registration II",
-          "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027008884"
-        },
-        {
-          "name": "TDLR project registration IV",
-          "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027008886"
-        }
-      ],
-      "angle": "AOW scenario: Three empty facilities enter the construction ledger. The occupancy field remains blank, but the commissioning schedule reserves a shift before the buildings are complete."
     }
   ]
 }
