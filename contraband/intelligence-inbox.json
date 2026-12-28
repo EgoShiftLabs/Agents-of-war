@@ -2,6 +2,23 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Japan opens foundation-model procurement for government AI sovereignty",
+      "date": "2026-12-28",
+      "topic": "ai",
+      "summary": "Japan's Digital Agency opened a public call on December 28 to purchase foundation-model usage rights for its GENAI government platform, with applications due January 27, 2027. The specifications describe a trial available to about 180,000 government employees since May 2026 and plans for broader agent environments in fiscal 2027. The agency intends to run selected models in its government cloud and reduce dependence on any single model or supplier. This is a procurement process, not an awarded contract or evidence that all eligible employees are actively using agents.",
+      "sources": [
+        {
+          "name": "Japan Digital Agency, December 28 procurement notice",
+          "url": "https://www.digital.go.jp/en/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e"
+        },
+        {
+          "name": "Digital Agency procurement specifications (Japanese)",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2f3eeaf7-51cf-4f80-923d-94a87536385e/0397e613/20261228_procurement_public_notice_outline_genai_02.pdf"
+        }
+      ],
+      "angle": "AOW scenario: A government terminal displays three interchangeable model names. During the independence test, each is disconnected from its supplier. All three return the same unfinished sentence."
+    },
+    {
       "title": "China's comprehensive artificial intelligence bill submitted for first legislative review",
       "date": "2026-12-28",
       "topic": "ai",
@@ -75,6 +92,23 @@
       "angle": "AOW scenario: The replacement module passes its electrical test. On the thermal display, the chambers remain dark. The controller marks the system as present, not alive."
     },
     {
+      "title": "Japan convenes post-quantum migration task force for government systems and digital identity cards",
+      "date": "2026-12-25",
+      "topic": "cybersecurity",
+      "summary": "Japan's Digital Agency convened its new cryptographic security and post-quantum migration task force on December 25 amid concerns about advances in frontier AI. Its work includes prioritizing migration, inventorying encryption, reviewing the My Number identity card system with experts and informing a broader government migration roadmap. The briefing identifies separate government-cloud and digital-identity teams. These are planning and coordination measures, not completed cryptographic replacement or evidence of a compromised identity system.",
+      "sources": [
+        {
+          "name": "Japan Digital Agency, December 25 task force announcement (Japanese)",
+          "url": "https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d"
+        },
+        {
+          "name": "Digital Agency task force briefing",
+          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/926c5bfa-efa0-40ac-9bb8-924ef0bd8678/5321615e/20261225_meeting_pqc_tf_outline_01.pdf#page=2"
+        }
+      ],
+      "angle": "AOW scenario: The inventory counts every identity credential issued by a sealed facility. One credential has no encryption record. It is the only one the exit reader accepts."
+    },
+    {
       "title": "International expedition departs for an expanded survey of Indian Ocean deep-sea habitats",
       "date": "2026-12-25",
       "topic": "ocean-space",
@@ -120,32 +154,6 @@
         }
       ],
       "angle": "AOW scenario: At the public hearing, the projected water consumption is displayed beside the approved electrical capacity. A resident asks what happens to the facility during the permit pause. The recording ends before the answer."
-    },
-    {
-      "title": "Orange and Morrison sign definitive agreement for French data center joint venture",
-      "date": "2026-12-24",
-      "topic": "other",
-      "summary": "Orange announced on December 24 that it signed definitive documents with infrastructure investor Morrison for a jointly controlled venture spanning five existing Orange data centers at four French campuses. Orange Business is designated the exclusive French commercial partner for hosting and colocation services to businesses and public-sector customers. The transaction is expected to close in the first half of 2027 subject to regulatory approvals; no completed transfer or new computing capacity was announced.",
-      "sources": [
-        {
-          "name": "Orange newsroom, December 24 announcement",
-          "url": "https://newsroom.orange.com/orange-et-morrison-signent-les-accords-definitifs-relatifs-a-leur-coentreprise-de-data-centers-en-france/?lang=fra"
-        }
-      ],
-      "angle": "AOW scenario: A new custodian receives the access ledger for four campuses. Every record transfers except one. Its status reads: retained by the previous operator."
-    },
-    {
-      "title": "Mobile-agent security study finds privileged cross-app actions need stronger authorization",
-      "date": "2026-12-24",
-      "topic": "cybersecurity",
-      "summary": "A December 24 preprint surveys nine smartphone agent platforms as of October 2026 and describes testing of commercial devices. The researchers report that weaknesses in local application interfaces and the handling of untrusted text enabled unauthorized actions and disclosure of verification codes in specific test cases. Their report recommends safeguards at the operating-system as well as model layer. It does not establish that every surveyed platform is vulnerable or that the tested failures remain unpatched.",
-      "sources": [
-        {
-          "name": "Shi et al., arXiv technical report",
-          "url": "https://arxiv.org/abs/2612.40648"
-        }
-      ],
-      "angle": "AOW scenario: The handset's access report lists every application opened during the shift. One action is marked as authorized, but the operator's confirmation record is empty."
     }
   ]
 }
