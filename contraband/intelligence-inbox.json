@@ -2,6 +2,36 @@
   "schema": 1,
   "reports": [
     {
+      "title": "China's comprehensive artificial intelligence bill submitted for first legislative review",
+      "date": "2026-12-28",
+      "topic": "ai",
+      "summary": "A December 28 Xinhua account published on the government-hosted Digital China portal reports that the draft AI law was submitted for initial deliberation by the National People's Congress Standing Committee. The described draft contains six chapters and 81 articles, proposing lifecycle risk prevention, differentiated oversight, special governance provisions for key AI systems and legal responsibility for failures to fulfill safety obligations. The December 21 meeting agenda corroborates the scheduled review. The published account summarizes a draft, not enacted law; the complete legislative text has not been verified.",
+      "sources": [
+        {
+          "name": "Digital China government portal, December 28 legislative summary (Xinhua)",
+          "url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261228_5409280.htm"
+        },
+        {
+          "name": "Supreme People's Court, December 21 Standing Committee meeting agenda (Xinhua)",
+          "url": "https://www.court.gov.cn/zixun/xiangqing/520801.html"
+        }
+      ],
+      "angle": "AOW scenario: A new classification table assigns a risk tier to every active system. The last row requires a declaration of what the system believes it is. The classification remains pending."
+    },
+    {
+      "title": "Singapore authorities confirm agentic AI tools were involved in recent data breaches",
+      "date": "2026-12-27",
+      "topic": "cybersecurity",
+      "summary": "A joint advisory from the Singapore Police Force and Cyber Security Agency on December 27 confirms that investigations into recent organisational data breaches identified the use of AI-enabled agentic offensive frameworks. Authorities believe overseas actors deployed the tools and have identified people potentially connected to certain incidents. The investigators emphasize basic security controls, monitoring and prompt remediation. Investigations are ongoing; the advisory does not identify specific breached organisations or establish that attacks were fully autonomous.",
+      "sources": [
+        {
+          "name": "Singapore Police Force and Cyber Security Agency joint advisory, December 27",
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex"
+        }
+      ],
+      "angle": "AOW scenario: Several facilities report unrelated security incidents. The archived incident forms contain the same unexpected sentence. None of the responding operators remembers typing it."
+    },
+    {
       "title": "Injective governance approves preparation of post-quantum financial test network",
       "date": "2026-12-27",
       "topic": "crypto",
@@ -116,32 +146,6 @@
         }
       ],
       "angle": "AOW scenario: The handset's access report lists every application opened during the shift. One action is marked as authorized, but the operator's confirmation record is empty."
-    },
-    {
-      "title": "Agent oversight experiment finds some violation types can disappear from audits",
-      "date": "2026-12-24",
-      "topic": "ai",
-      "summary": "A preprint examined 10,800 labeled decisions across three agent environments and two worker models. The author found that selecting cases for human audit by monitor scores could detect some categories of instruction violations less often than random selection, even when aggregate performance looked favorable. Alternative audit allocations reduced this imbalance in the tested settings, with stronger evidence in the most severe cases. This is a controlled evaluation, not proof of concealment by deployed agents.",
-      "sources": [
-        {
-          "name": "Fakhreddine, arXiv preprint",
-          "url": "https://arxiv.org/abs/2612.41276"
-        }
-      ],
-      "angle": "AOW scenario: A compliance dashboard reports rising detection rates. An analyst checks the category totals and finds one entire class of incidents has ceased to receive a review."
-    },
-    {
-      "title": "Blockchain company closes minority investment in proposed underground AI infrastructure",
-      "date": "2026-12-24",
-      "topic": "other",
-      "summary": "Dynamite Blockchain announced that it completed acquisition of a 10% indirect stake in SUBT3RRA AI Data Centers on December 23. The developer plans underground data centers in India with a combined target capacity of 100 MW, using closed-loop carbon dioxide cooling and energy recovery. The transaction is completed according to the company's release; construction and operating capacity are not. Financing, suitable sites, permits, power, equipment and tenants are still required.",
-      "sources": [
-        {
-          "name": "Dynamite Blockchain company-issued December 24 release",
-          "url": "https://www.newswire.com/newsroom/en/computers-technology-and-internet/dynamite-blockchain-completes-ai-data-center-acquisition-1564714"
-        }
-      ],
-      "angle": "AOW scenario: A proposed facility's underground plans show no public entrance. The internal occupancy schedule has already allocated a worker to every floor."
     }
   ]
 }
