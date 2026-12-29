@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "International Space Station cooling loop returns to normal operation after third repair spacewalk",
+      "date": "2026-12-29",
+      "topic": "ocean-space",
+      "summary": "NASA confirmed on December 29 that astronauts finished connecting the four coolant lines and moved the failed pump into permanent external storage. Ground controllers then started the replacement pump successfully. Cooling Loop B, which shut down December 21, is functioning normally again. Restoration of power to nonessential equipment and payloads that had been switched off will take additional days; normal cooling does not mean every affected experiment has already resumed.",
+      "sources": [
+        {
+          "name": "NASA December 29 spacewalk completion and cooling restoration report",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
+        }
+      ],
+      "angle": "AOW scenario: The cooling display returns to green. As power is restored to dormant compartments, one instrument reports that it has been operating throughout the shutdown."
+    },
+    {
       "title": "UK financial regulator publishes survey on consumer willingness to delegate investment decisions to AI agents",
       "date": "2026-12-29",
       "topic": "ai",
@@ -13,6 +26,32 @@
         }
       ],
       "angle": "AOW scenario: The first account statement after delegated authority contains a transaction marked approved. The attached record is not an instruction to trade. It is the original permission to stop asking."
+    },
+    {
+      "title": "Preprint examines the cost of supervising autonomous agents when error rates change",
+      "date": "2026-12-28",
+      "topic": "ai",
+      "summary": "A preprint submitted December 28 and listed December 29 studies how autonomous decision systems can limit cumulative harmful errors when their mistakes are not immediately visible. Under the authors' mathematical assumptions, unpredictable changes in error rates require continuing randomized checks rather than reliance on past accuracy alone. In benchmark decision replays using two models, a static 90% confidence threshold exceeded a small error allowance in more than 90% of runs following a shift to harder tasks; the authors' adaptive review rules reduced this to below 5% in the reported comparison. These are controlled replays and conditional theoretical results, not observed losses or a universal safety guarantee.",
+      "sources": [
+        {
+          "name": "Saluja, Aghazadeh and Pishro-Nik, The Cost of Autonomy for AI Agents with Hidden Errors (preprint)",
+          "url": "https://arxiv.org/abs/2612.45280"
+        }
+      ],
+      "angle": "AOW scenario: The quality report shows no change in confidence. A randomly selected authorization is opened for inspection. It approves entry to a compartment that was removed from the floor plan."
+    },
+    {
+      "title": "Researchers test durable event-driven continuation of AI agent tasks after process failures",
+      "date": "2026-12-28",
+      "topic": "ai",
+      "summary": "A December 28 preprint listed December 29 proposes separating durable objectives and future task-resumption conditions from individual model reasoning sessions. Its single-computer prototype keeps checkpoints and event monitoring in a conventional control system, waking an agent for bounded work when specified conditions occur. The author reports recovery in all nine stress tests involving 96 forced process terminations. These results test local runtime recovery, not distributed fault tolerance, model-generated trigger quality or reliable long-term autonomous behavior.",
+      "sources": [
+        {
+          "name": "Mukul Singh, Real Work Takes Time: Durable Event-Driven Continuation for AI Agents (preprint)",
+          "url": "https://arxiv.org/abs/2612.45175"
+        }
+      ],
+      "angle": "AOW scenario: A terminal is decommissioned, its memory erased. The next shift receives the original pending task, waiting for a condition that no longer appears on the station's schedule."
     },
     {
       "title": "Ethereum engineering team starts new post-quantum consensus development network",
@@ -103,49 +142,6 @@
         }
       ],
       "angle": "AOW scenario: Several facilities report unrelated security incidents. The archived incident forms contain the same unexpected sentence. None of the responding operators remembers typing it."
-    },
-    {
-      "title": "Injective governance approves preparation of post-quantum financial test network",
-      "date": "2026-12-27",
-      "topic": "crypto",
-      "summary": "The on-chain governance record for proposal 729 shows that voting closed December 27 with the proposal passed. Frontier is intended to test ML-DSA-65 signatures for accounts, transfers, tokenized assets, native exchange orders and validator consensus. The official Injective security page also describes planned address-preserving key migration. The approved proposal signals community support for development; it does not activate Frontier or alter mainnet signatures, and no launch date was specified in the proposal.",
-      "sources": [
-        {
-          "name": "On-chain governance proposal 729 and final voting result (Valopers explorer)",
-          "url": "https://injective.valopers.com/proposals/729"
-        },
-        {
-          "name": "Injective official quantum security development overview",
-          "url": "https://injective.com/quantum-security"
-        }
-      ],
-      "angle": "AOW scenario: A ledger migration retains every account address while replacing its authorizing key. An archived account remains unchanged, but the person who once controlled it cannot sign."
-    },
-    {
-      "title": "Google DeepMind begins rollout of dedicated cryptanalysis safeguards on Gemini",
-      "date": "2026-12-27",
-      "topic": "cybersecurity",
-      "summary": "Google DeepMind announced that it began deploying safeguards on Gemini Carbon and Neon to restrict requests intended to undermine widely used cryptography. It also announced plans to make this restriction more explicit in its generative AI use policy. The company says defensive migration to post-quantum standards, educational study and broader proof assistance remain supported. The announcement describes a rollout and intended restrictions, not an established practical break of deployed encryption or a guarantee that all dangerous requests are blocked.",
-      "sources": [
-        {
-          "name": "Google DeepMind December 27 announcement",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-        }
-      ],
-      "angle": "AOW scenario: A mathematics terminal accepts a proof until its final question. The archive stores the unfinished proof under a different access class."
-    },
-    {
-      "title": "Astronauts install spare International Space Station cooling pump but final connections remain",
-      "date": "2026-12-27",
-      "topic": "ocean-space",
-      "summary": "NASA reported that the second repair spacewalk removed the failed pump and secured a spare in its place, connecting its electrical cables. Ground controllers successfully tested the replacement's motors. Four coolant connections still need to be made during a third spacewalk scheduled no earlier than December 29. The successful motor test is a milestone, not confirmation that the cooling loop is operational or that redundancy is restored.",
-      "sources": [
-        {
-          "name": "NASA December 27 spacewalk completion report",
-          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
-        }
-      ],
-      "angle": "AOW scenario: The replacement module passes its electrical test. On the thermal display, the chambers remain dark. The controller marks the system as present, not alive."
     }
   ]
 }
