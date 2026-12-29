@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Ethereum engineering team starts new post-quantum consensus development network",
+      "date": "2026-12-28",
+      "topic": "crypto",
+      "summary": "The ethPandaOps deployment notes report that orb-devnet-1 started on December 28 with the experimental Izar post-quantum Orbit consensus active from genesis. It uses a similar layout to the previous development network, enabling comparison of network behavior, and the configuration describes 45,216 test validators across 51 nodes. The new network does not test the transition from the old consensus rules or registration of new post-quantum keys; those are deferred to another development network. This is a controlled test deployment reported by its operators, not mainnet activation or proof of production post-quantum security.",
+      "sources": [
+        {
+          "name": "ethPandaOps orb-devnet-1 deployment specification and live announcement",
+          "url": "https://notes.ethereum.org/@ethpandaops/orb-devnet-1"
+        }
+      ],
+      "angle": "AOW scenario: An experimental ledger starts with every validator already holding its new credential. The test log is immaculate. There is no recorded procedure for transferring the original operators."
+    },
+    {
       "title": "South Korea publishes privacy guidance for autonomous AI agents",
       "date": "2026-12-28",
       "topic": "ai",
@@ -137,23 +150,6 @@
         }
       ],
       "angle": "AOW scenario: The inventory counts every identity credential issued by a sealed facility. One credential has no encryption record. It is the only one the exit reader accepts."
-    },
-    {
-      "title": "International expedition departs for an expanded survey of Indian Ocean deep-sea habitats",
-      "date": "2026-12-25",
-      "topic": "ocean-space",
-      "summary": "On December 25, Xinhua documented the departure of the Deep Sea No. 1 research vessel carrying the Jiaolong submersible and an international scientific team. Expedition chief scientist Zhou Yadong described a survey extending beyond hydrothermal vents to underwater mountains and seafloor fracture zones. The Digital DEPTH program's prior expedition plan confirms the focus on biodiversity, vent ecosystem digitization and connections between populations. The approximately 50-day voyage will gather observations and samples; no results from the new fieldwork have yet been reported.",
-      "sources": [
-        {
-          "name": "Expedition chief scientist interview and departure photographs, Xinhua",
-          "url": "https://english.news.cn/20261225/7eb871f6f72345ee819dc71b302d9731/c.html"
-        },
-        {
-          "name": "Digital DEPTH program expedition plan, Deep-Sea Life October 2025",
-          "url": "https://www.dosi-project.org/wp-content/uploads/DSL25-final.pdf#page=52"
-        }
-      ],
-      "angle": "AOW scenario: A survey team digitizes the contours of two distant seafloor habitats. The model links them by a narrow corridor the expedition has not yet mapped."
     }
   ]
 }
