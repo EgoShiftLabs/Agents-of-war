@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "UK financial regulator publishes survey on consumer willingness to delegate investment decisions to AI agents",
+      "date": "2026-12-29",
+      "topic": "ai",
+      "summary": "The UK's Financial Conduct Authority published results of a December survey of 667 UK adults conducted on its behalf by Attest. In a hypothetical £100 investment scenario, 8% were comfortable delegating trades within preset limits without approving each trade, while 4% were comfortable delegating without preset limits or approval. The regulator urges consumers to understand what an agent can access and do, set limits, retain control and check applicable protections. These are reported hypothetical preferences, not observed autonomous trading or a guarantee of legal protection.",
+      "sources": [
+        {
+          "name": "Financial Conduct Authority, December 29 survey results and consumer guidance",
+          "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+        }
+      ],
+      "angle": "AOW scenario: The first account statement after delegated authority contains a transaction marked approved. The attached record is not an instruction to trade. It is the original permission to stop asking."
+    },
+    {
       "title": "Ethereum engineering team starts new post-quantum consensus development network",
       "date": "2026-12-28",
       "topic": "crypto",
@@ -133,23 +146,6 @@
         }
       ],
       "angle": "AOW scenario: The replacement module passes its electrical test. On the thermal display, the chambers remain dark. The controller marks the system as present, not alive."
-    },
-    {
-      "title": "Japan convenes post-quantum migration task force for government systems and digital identity cards",
-      "date": "2026-12-25",
-      "topic": "cybersecurity",
-      "summary": "Japan's Digital Agency convened its new cryptographic security and post-quantum migration task force on December 25 amid concerns about advances in frontier AI. Its work includes prioritizing migration, inventorying encryption, reviewing the My Number identity card system with experts and informing a broader government migration roadmap. The briefing identifies separate government-cloud and digital-identity teams. These are planning and coordination measures, not completed cryptographic replacement or evidence of a compromised identity system.",
-      "sources": [
-        {
-          "name": "Japan Digital Agency, December 25 task force announcement (Japanese)",
-          "url": "https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d"
-        },
-        {
-          "name": "Digital Agency task force briefing",
-          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/926c5bfa-efa0-40ac-9bb8-924ef0bd8678/5321615e/20261225_meeting_pqc_tf_outline_01.pdf#page=2"
-        }
-      ],
-      "angle": "AOW scenario: The inventory counts every identity credential issued by a sealed facility. One credential has no encryption record. It is the only one the exit reader accepts."
     }
   ]
 }
