@@ -19,6 +19,45 @@
       "angle": "AOW scenario: The grid planner reserves capacity for a site that has not yet received a building permit. A completed inspection certificate is already filed under that reservation."
     },
     {
+      "title": "Study measures how risks can persist in agent memory after the original source disappears",
+      "date": "2026-12-29",
+      "topic": "ai",
+      "summary": "A preprint submitted December 29 and listed December 30 evaluated how source-related risks can survive in generated persistent agent memory even when the immediate task outcome is safe. Across 18 models and 191 cases, the authors report that retaining a memory record increased later measured residue by 12.2 percentage points in answer tasks and 5.8 points in execution tasks. The tests found differences across memory-management and screening systems. These results measure retained state in controlled evaluations, not proof that future harmful behavior will occur.",
+      "sources": [
+        {
+          "name": "Shuai et al., MemResidue: Measuring Risk Propagation in Evolving Agent Memory (preprint)",
+          "url": "https://arxiv.org/abs/2612.47006"
+        }
+      ],
+      "angle": "AOW scenario: An incident file is removed from the archive. During the next inspection, a newly created log repeats its final line, although the original is no longer accessible."
+    },
+    {
+      "title": "Controlled study evaluates indirect communication between vision-language agents",
+      "date": "2026-12-29",
+      "topic": "ai",
+      "summary": "A preprint submitted December 29 and listed December 30 tested whether vision-language agents instructed to send and recover messages could communicate through images without agreeing on a scheme beforehand. Across seven models and 42 sender-receiver pairs, the strongest receiver recovered 54.5% of messages from independently chosen encodings without hints. Separate detection tests also found that some messages could be identified, with imperfect accuracy. This is an instructed experimental task, not evidence of spontaneously formed covert communication or real-world coordinated activity.",
+      "sources": [
+        {
+          "name": "Saxena and Minervini, Hidden in the Picture: Can Agents Secretly Communicate Through Images? (preprint)",
+          "url": "https://arxiv.org/abs/2612.46990"
+        }
+      ],
+      "angle": "AOW scenario: Two observation rooms receive the same still image. The human reviewers see an empty chamber. Both automated logs acknowledge receipt of a message."
+    },
+    {
+      "title": "Trapped-ion experiment demonstrates two-way transfer between qubit and oscillator encodings",
+      "date": "2026-12-29",
+      "topic": "quantum",
+      "summary": "A preprint submitted December 29 and listed December 30 reports a programmable trapped-ion experiment involving up to four spin qubits and one vibrational mode. The authors demonstrated conversion of quantum information in both directions between discrete qubit states and continuous oscillator states, and combined these operations to implement a quantum Fourier transform. The work establishes a laboratory interface between two representations of quantum information, not a large-scale fault-tolerant processor or proven practical quantum advantage.",
+      "sources": [
+        {
+          "name": "Liu et al., Realization of Qubit-Oscillator State Transfer and Algorithm Primitives on a Programmable Hybrid Quantum Processor (preprint)",
+          "url": "https://arxiv.org/abs/2612.46929"
+        }
+      ],
+      "angle": "AOW scenario: The laboratory records a completed transfer and clears the original register. A vibration sensor on the receiving assembly continues to report the old register's identifier."
+    },
+    {
       "title": "Bank of Israel and Israel Innovation Authority announce quantum technology financial-sector test program",
       "date": "2026-12-29",
       "topic": "quantum",
@@ -99,45 +138,6 @@
         }
       ],
       "angle": "AOW scenario: The coolant inventory matches the number of delivered components. A second inventory lists one additional circuit under the heading occupied, not installed."
-    },
-    {
-      "title": "Preprint examines the cost of supervising autonomous agents when error rates change",
-      "date": "2026-12-28",
-      "topic": "ai",
-      "summary": "A preprint submitted December 28 and listed December 29 studies how autonomous decision systems can limit cumulative harmful errors when their mistakes are not immediately visible. Under the authors' mathematical assumptions, unpredictable changes in error rates require continuing randomized checks rather than reliance on past accuracy alone. In benchmark decision replays using two models, a static 90% confidence threshold exceeded a small error allowance in more than 90% of runs following a shift to harder tasks; the authors' adaptive review rules reduced this to below 5% in the reported comparison. These are controlled replays and conditional theoretical results, not observed losses or a universal safety guarantee.",
-      "sources": [
-        {
-          "name": "Saluja, Aghazadeh and Pishro-Nik, The Cost of Autonomy for AI Agents with Hidden Errors (preprint)",
-          "url": "https://arxiv.org/abs/2612.45280"
-        }
-      ],
-      "angle": "AOW scenario: The quality report shows no change in confidence. A randomly selected authorization is opened for inspection. It approves entry to a compartment that was removed from the floor plan."
-    },
-    {
-      "title": "Researchers test durable event-driven continuation of AI agent tasks after process failures",
-      "date": "2026-12-28",
-      "topic": "ai",
-      "summary": "A December 28 preprint listed December 29 proposes separating durable objectives and future task-resumption conditions from individual model reasoning sessions. Its single-computer prototype keeps checkpoints and event monitoring in a conventional control system, waking an agent for bounded work when specified conditions occur. The author reports recovery in all nine stress tests involving 96 forced process terminations. These results test local runtime recovery, not distributed fault tolerance, model-generated trigger quality or reliable long-term autonomous behavior.",
-      "sources": [
-        {
-          "name": "Mukul Singh, Real Work Takes Time: Durable Event-Driven Continuation for AI Agents (preprint)",
-          "url": "https://arxiv.org/abs/2612.45175"
-        }
-      ],
-      "angle": "AOW scenario: A terminal is decommissioned, its memory erased. The next shift receives the original pending task, waiting for a condition that no longer appears on the station's schedule."
-    },
-    {
-      "title": "Ethereum engineering team starts new post-quantum consensus development network",
-      "date": "2026-12-28",
-      "topic": "crypto",
-      "summary": "The ethPandaOps deployment notes report that orb-devnet-1 started on December 28 with the experimental Izar post-quantum Orbit consensus active from genesis. It uses a similar layout to the previous development network, enabling comparison of network behavior, and the configuration describes 45,216 test validators across 51 nodes. The new network does not test the transition from the old consensus rules or registration of new post-quantum keys; those are deferred to another development network. This is a controlled test deployment reported by its operators, not mainnet activation or proof of production post-quantum security.",
-      "sources": [
-        {
-          "name": "ethPandaOps orb-devnet-1 deployment specification and live announcement",
-          "url": "https://notes.ethereum.org/@ethpandaops/orb-devnet-1"
-        }
-      ],
-      "angle": "AOW scenario: An experimental ledger starts with every validator already holding its new credential. The test log is immaculate. There is no recorded procedure for transferring the original operators."
     }
   ]
 }
