@@ -74,7 +74,7 @@ if(!reduce&&'IntersectionObserver' in window){
 
 /* countdown: TRANSMISSION INCOMING (Dec 25, 00:00 US Eastern) */
 const cd=$('#incoming');
-if(cd){
+if(cd&&!cd.classList.contains('received')){
   const target=Date.parse('2026-12-25T05:00:00Z');
   const set=(id,v)=>{const e=document.getElementById(id);if(e)e.textContent=String(v).padStart(2,'0')};
   const tick=()=>{const d=target-Date.now();if(d<=0){$('#incoming-title').textContent='TRANSMISSION RECEIVED';cd.querySelector('.count-grid').hidden=true;return}
