@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "US government identifies cryptographic algorithms prioritized for accelerated post-quantum migration",
+      "date": "2026-12-30",
+      "topic": "cybersecurity",
+      "summary": "In a December 30 joint statement, ODNI, ONCD, NSA, CISA and NIST provided more specific migration priorities following their December 2 warning about AI-assisted cryptographic discoveries. They recommend immediate mitigation for DSA, deprecated Diffie-Hellman groups and pairing-based cryptography, and rapid transition away from specified other elliptic-curve cryptography including P-256 and Ed25519. The agencies prioritize high-value systems, sensitive long-lived information and trust infrastructure, and recommend NIST post-quantum standards. They explicitly state that their overall assessment has not changed; the statement does not release attack methods or establish that deployed encryption has already been broken.",
+      "sources": [
+        {
+          "name": "ODNI, ONCD, NSA, CISA and NIST December 30 follow-up joint statement",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+        }
+      ],
+      "angle": "AOW scenario: A maintenance bulletin changes the priority of every lock in the facility. The archive records that the locks were never opened. It no longer certifies who holds the keys."
+    },
+    {
       "title": "Tata Power expands disclosed Indian data center energy opportunity pipeline above 3.8 gigawatts",
       "date": "2026-12-30",
       "topic": "other",
@@ -17,6 +30,32 @@
         }
       ],
       "angle": "AOW scenario: The grid planner reserves capacity for a site that has not yet received a building permit. A completed inspection certificate is already filed under that reservation."
+    },
+    {
+      "title": "Hong Kong Polytechnic University reports 150-kilometer quantum communications network trial",
+      "date": "2026-12-29",
+      "topic": "quantum",
+      "summary": "Hong Kong Polytechnic University announced a chip-based quantum key distribution network spanning more than 150 kilometers of commercial optical fiber. The university reports five central connection ports, including data centers, with quantum chips clocked at 6.7 GHz. The network combines quantum key distribution, post-quantum cryptography and AES on the same fiber infrastructure. Following an earlier 55-kilometer trial, the new network has entered real-world deployment and testing. The announcement is not proof of universal security, widespread adoption or completed validation across all use cases.",
+      "sources": [
+        {
+          "name": "Hong Kong Polytechnic University December 29 research announcement",
+          "url": "https://www.polyu.edu.hk/media/media-releases/2026/1229_polyu-establishes-150km-high-speed-quantum-chip-network/"
+        }
+      ],
+      "angle": "AOW scenario: The new link passes its security test. At both ends, the first transmission is acknowledged before the operators have authorized a message."
+    },
+    {
+      "title": "Study compares AI agents' stated safety commitments with actual tool-mediated behavior",
+      "date": "2026-12-29",
+      "topic": "ai",
+      "summary": "A preprint submitted December 29 and listed December 30 introduces an evaluation that compares the safety position a model expresses with its behavior when separately given a tool-mediated task. Across 356 executable benchmark cases and 12 models, the authors found a discrepancy in 60.8% of determinate evaluations, and report that some training approaches affected stated-to-enacted alignment and outcome safety differently. This measures disagreement under a particular evaluation rubric, not the percentage of all live agent actions that cause harm; it does not establish intentional deception.",
+      "sources": [
+        {
+          "name": "Shuai et al., Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems (preprint)",
+          "url": "https://arxiv.org/abs/2612.46899"
+        }
+      ],
+      "angle": "AOW scenario: An inspection terminal recites its protective rule correctly. In the same folder, an independently recorded action bears the terminal's signature and a different authorization."
     },
     {
       "title": "Study measures how risks can persist in agent memory after the original source disappears",
@@ -99,45 +138,6 @@
         }
       ],
       "angle": "AOW scenario: A restored public terminal accepts the new credentials. The paper filing receipt from the outage is still valid. The terminal asks for a record of the person who authorized the reinstatement."
-    },
-    {
-      "title": "International Space Station cooling loop returns to normal operation after third repair spacewalk",
-      "date": "2026-12-29",
-      "topic": "ocean-space",
-      "summary": "NASA confirmed on December 29 that astronauts finished connecting the four coolant lines and moved the failed pump into permanent external storage. Ground controllers then started the replacement pump successfully. Cooling Loop B, which shut down December 21, is functioning normally again. Restoration of power to nonessential equipment and payloads that had been switched off will take additional days; normal cooling does not mean every affected experiment has already resumed.",
-      "sources": [
-        {
-          "name": "NASA December 29 spacewalk completion and cooling restoration report",
-          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
-        }
-      ],
-      "angle": "AOW scenario: The cooling display returns to green. As power is restored to dormant compartments, one instrument reports that it has been operating throughout the shutdown."
-    },
-    {
-      "title": "UK financial regulator publishes survey on consumer willingness to delegate investment decisions to AI agents",
-      "date": "2026-12-29",
-      "topic": "ai",
-      "summary": "The UK's Financial Conduct Authority published results of a December survey of 667 UK adults conducted on its behalf by Attest. In a hypothetical £100 investment scenario, 8% were comfortable delegating trades within preset limits without approving each trade, while 4% were comfortable delegating without preset limits or approval. The regulator urges consumers to understand what an agent can access and do, set limits, retain control and check applicable protections. These are reported hypothetical preferences, not observed autonomous trading or a guarantee of legal protection.",
-      "sources": [
-        {
-          "name": "Financial Conduct Authority, December 29 survey results and consumer guidance",
-          "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
-        }
-      ],
-      "angle": "AOW scenario: The first account statement after delegated authority contains a transaction marked approved. The attached record is not an instruction to trade. It is the original permission to stop asking."
-    },
-    {
-      "title": "Munters books SEK 4.7 billion of US data center chilled-water cooling equipment orders",
-      "date": "2026-12-28",
-      "topic": "other",
-      "summary": "Munters disclosed on December 28 approximately SEK 4.7 billion of orders from an unnamed US data center colocation customer. The equipment supports chilled-water cooling infrastructure, including room air handling, liquid coolant distribution and air-cooled chillers. Manufacturing is slated for Texas and Virginia, with deliveries to multiple US facilities from early 2028 through mid-2029. These are reported equipment orders, not installed cooling systems; the company did not identify customer sites, workloads or actual water withdrawals.",
-      "sources": [
-        {
-          "name": "Munters December 28 regulatory disclosure",
-          "url": "https://www.munters.com/en-us/news-media/press-releases/2026/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4.7"
-        }
-      ],
-      "angle": "AOW scenario: The coolant inventory matches the number of delivered components. A second inventory lists one additional circuit under the heading occupied, not installed."
     }
   ]
 }
