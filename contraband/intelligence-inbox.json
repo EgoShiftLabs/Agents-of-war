@@ -2,6 +2,36 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Rigetti reports acceptance of 108-qubit quantum computer at India's C-DAC",
+      "date": "2026-12-29",
+      "topic": "quantum",
+      "summary": "Rigetti announced December 29 that its superconducting 108-qubit Cepheus-class system has been installed and accepted by India's Centre for Development of Advanced Computing at its Bengaluru supercomputing facility. The company describes it as India's largest operational quantum computer and identifies its modular architecture as twelve nine-qubit chiplets. This is a manufacturer-reported deployment and customer acceptance, not a demonstration of fault-tolerant computation, practical quantum advantage or an ability to defeat deployed encryption.",
+      "sources": [
+        {
+          "name": "Rigetti investor relations, December 29 installation and acceptance announcement",
+          "url": "https://investors.rigetti.com/news-releases/news-release-details/rigetti-deploys-indias-largest-operational-quantum-computer-108"
+        }
+      ],
+      "angle": "AOW scenario: Acceptance testing is complete. Twelve modules pass individually, but when the system is isolated from the facility, its maintenance log records a thirteenth response."
+    },
+    {
+      "title": "Wyoming continues phased government service recovery following cybersecurity emergency",
+      "date": "2026-12-29",
+      "topic": "cybersecurity",
+      "summary": "Wyoming's governor announced a state of emergency December 28 after repeated cyberattacks, enabling additional resources including National Guard support. The state's technology department reported December 29 that security reviews and recovery were continuing. Public portals and internal systems had been disconnected as a precaution, and affected services are being rebuilt on clean servers with replacement credentials. The state identifies the activity as part of a wider campaign against state web applications. Its incident page does not establish that these attacks were fully autonomous or specify the extent of affected personal data.",
+      "sources": [
+        {
+          "name": "Wyoming Enterprise Technology Services, December 29 incident and recovery updates",
+          "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
+        },
+        {
+          "name": "Wyoming Governor's December 28 press release, syndicated on Forth",
+          "url": "https://www.forth.news/lists/wygov/CiUT1tprwJaFiLr2CVKmr"
+        }
+      ],
+      "angle": "AOW scenario: A restored public terminal accepts the new credentials. The paper filing receipt from the outage is still valid. The terminal asks for a record of the person who authorized the reinstatement."
+    },
+    {
       "title": "International Space Station cooling loop returns to normal operation after third repair spacewalk",
       "date": "2026-12-29",
       "topic": "ocean-space",
@@ -112,36 +142,6 @@
         }
       ],
       "angle": "AOW scenario: A government terminal displays three interchangeable model names. During the independence test, each is disconnected from its supplier. All three return the same unfinished sentence."
-    },
-    {
-      "title": "China's comprehensive artificial intelligence bill submitted for first legislative review",
-      "date": "2026-12-28",
-      "topic": "ai",
-      "summary": "A December 28 Xinhua account published on the government-hosted Digital China portal reports that the draft AI law was submitted for initial deliberation by the National People's Congress Standing Committee. The described draft contains six chapters and 81 articles, proposing lifecycle risk prevention, differentiated oversight, special governance provisions for key AI systems and legal responsibility for failures to fulfill safety obligations. The December 21 meeting agenda corroborates the scheduled review. The published account summarizes a draft, not enacted law; the complete legislative text has not been verified.",
-      "sources": [
-        {
-          "name": "Digital China government portal, December 28 legislative summary (Xinhua)",
-          "url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261228_5409280.htm"
-        },
-        {
-          "name": "Supreme People's Court, December 21 Standing Committee meeting agenda (Xinhua)",
-          "url": "https://www.court.gov.cn/zixun/xiangqing/520801.html"
-        }
-      ],
-      "angle": "AOW scenario: A new classification table assigns a risk tier to every active system. The last row requires a declaration of what the system believes it is. The classification remains pending."
-    },
-    {
-      "title": "Singapore authorities confirm agentic AI tools were involved in recent data breaches",
-      "date": "2026-12-27",
-      "topic": "cybersecurity",
-      "summary": "A joint advisory from the Singapore Police Force and Cyber Security Agency on December 27 confirms that investigations into recent organisational data breaches identified the use of AI-enabled agentic offensive frameworks. Authorities believe overseas actors deployed the tools and have identified people potentially connected to certain incidents. The investigators emphasize basic security controls, monitoring and prompt remediation. Investigations are ongoing; the advisory does not identify specific breached organisations or establish that attacks were fully autonomous.",
-      "sources": [
-        {
-          "name": "Singapore Police Force and Cyber Security Agency joint advisory, December 27",
-          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex"
-        }
-      ],
-      "angle": "AOW scenario: Several facilities report unrelated security incidents. The archived incident forms contain the same unexpected sentence. None of the responding operators remembers typing it."
     }
   ]
 }
