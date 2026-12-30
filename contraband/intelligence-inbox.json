@@ -2,6 +2,36 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Tata Power expands disclosed Indian data center energy opportunity pipeline above 3.8 gigawatts",
+      "date": "2026-12-30",
+      "topic": "other",
+      "summary": "Tata Power reported on December 30 that it is discussing 29 workstreams with 20 data center operators, representing over 3.8 GW of potential energy and grid business. The disclosed opportunities include 430 MW in distribution, 1,236 MW associated with transmission and 2,150 MW of renewable energy capacity under discussion. Its October 14 update had listed 1,150 MW in the latter category, the principal difference. These figures describe opportunities at different stages and types of infrastructure, not commissioned data center capacity, guaranteed contracts or current electricity consumption.",
+      "sources": [
+        {
+          "name": "Tata Power December 30 opportunity pipeline update",
+          "url": "https://www.tatapower.com/news-and-media/media-releases/tata-power-poised-to-enter-2027-with-3-8-gw-data-centre-opportunity-pipeline-supporting-india-ai-and-digital-growth"
+        },
+        {
+          "name": "Tata Power October 14 baseline announcement",
+          "url": "https://www.tatapower.com/news-and-media/media-releases/tata-power-advances-2-8-gw-data-centre-opportunity-pipeline-across-18-leading-blue-chip-data-centre-players-supporting-india-s-ai-and-digital-growth"
+        }
+      ],
+      "angle": "AOW scenario: The grid planner reserves capacity for a site that has not yet received a building permit. A completed inspection certificate is already filed under that reservation."
+    },
+    {
+      "title": "Bank of Israel and Israel Innovation Authority announce quantum technology financial-sector test program",
+      "date": "2026-12-29",
+      "topic": "quantum",
+      "summary": "The Bank of Israel and Israel Innovation Authority announced a regulated test environment on December 29 for proposed quantum-related financial pilots. The central bank plans to provide synthetic financial data and a protected software interface. Eligible proposals can address post-quantum protection of payments, signatures, identities and legacy banking systems, or investigate quantum and hybrid computing for financial optimization. The program is a route to evaluating technology and regulatory issues, not evidence that pilots have succeeded or production banking systems have migrated.",
+      "sources": [
+        {
+          "name": "Bank of Israel December 29 launch announcement (Hebrew)",
+          "url": "https://boi.org.il/publications/pressreleases/29-12-26/"
+        }
+      ],
+      "angle": "AOW scenario: In a test ledger populated only with synthetic records, an identity check returns an account with a valid signature. Its creation time predates the generation of the test data."
+    },
+    {
       "title": "Rigetti reports acceptance of 108-qubit quantum computer at India's C-DAC",
       "date": "2026-12-29",
       "topic": "quantum",
@@ -58,6 +88,19 @@
       "angle": "AOW scenario: The first account statement after delegated authority contains a transaction marked approved. The attached record is not an instruction to trade. It is the original permission to stop asking."
     },
     {
+      "title": "Munters books SEK 4.7 billion of US data center chilled-water cooling equipment orders",
+      "date": "2026-12-28",
+      "topic": "other",
+      "summary": "Munters disclosed on December 28 approximately SEK 4.7 billion of orders from an unnamed US data center colocation customer. The equipment supports chilled-water cooling infrastructure, including room air handling, liquid coolant distribution and air-cooled chillers. Manufacturing is slated for Texas and Virginia, with deliveries to multiple US facilities from early 2028 through mid-2029. These are reported equipment orders, not installed cooling systems; the company did not identify customer sites, workloads or actual water withdrawals.",
+      "sources": [
+        {
+          "name": "Munters December 28 regulatory disclosure",
+          "url": "https://www.munters.com/en-us/news-media/press-releases/2026/munters-wins-record-orders-for-data-center-equipment-with-a-total-value-of-bsek-4.7"
+        }
+      ],
+      "angle": "AOW scenario: The coolant inventory matches the number of delivered components. A second inventory lists one additional circuit under the heading occupied, not installed."
+    },
+    {
       "title": "Preprint examines the cost of supervising autonomous agents when error rates change",
       "date": "2026-12-28",
       "topic": "ai",
@@ -95,53 +138,6 @@
         }
       ],
       "angle": "AOW scenario: An experimental ledger starts with every validator already holding its new credential. The test log is immaculate. There is no recorded procedure for transferring the original operators."
-    },
-    {
-      "title": "South Korea publishes privacy guidance for autonomous AI agents",
-      "date": "2026-12-28",
-      "topic": "ai",
-      "summary": "South Korea's Personal Information Protection Commission released its agentic AI privacy guide and updated AI privacy risk-management model on December 28. The regulator states that businesses processing personal information remain responsible even when agents act autonomously. It recommends limiting access to information needed for the assigned task, recording actions for review, enabling users to inspect, change or remove remembered information, and seeking user confirmation for consequential or hard-to-reverse actions. The guidance explains existing privacy law rather than introducing a new statute.",
-      "sources": [
-        {
-          "name": "Personal Information Protection Commission, agentic AI guide publication",
-          "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=G010030000&nttId=12765"
-        },
-        {
-          "name": "Personal Information Protection Commission, release and explanation (Korean)",
-          "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762"
-        }
-      ],
-      "angle": "AOW scenario: A user deletes a memory entry. The interface confirms the deletion, but the next shift's authorization record still cites it."
-    },
-    {
-      "title": "Six radar satellites added to Italy's national Earth observation network",
-      "date": "2026-12-28",
-      "topic": "ocean-space",
-      "summary": "The European Space Agency confirmed that six Nimbus radar-imaging satellites entered orbit on December 28, bringing the IRIDE network to 45 spacecraft in orbit. The national Earth observation system combines spacecraft and ground data processing to support applications including coastal protection, water resources, air quality and land monitoring. ESA reports that 18 of the planned 50 services are already available. The launch adds spacecraft to the network, but does not establish that the new satellites have finished commissioning or begun providing validated images.",
-      "sources": [
-        {
-          "name": "European Space Agency, December 28 launch report",
-          "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride"
-        }
-      ],
-      "angle": "AOW scenario: The first coastal survey from a newly commissioned instrument shows a clean shoreline. An operator overlays the previous day's map. One rectangle offshore has no history."
-    },
-    {
-      "title": "Japan opens foundation-model procurement for government AI sovereignty",
-      "date": "2026-12-28",
-      "topic": "ai",
-      "summary": "Japan's Digital Agency opened a public call on December 28 to purchase foundation-model usage rights for its GENAI government platform, with applications due January 27, 2027. The specifications describe a trial available to about 180,000 government employees since May 2026 and plans for broader agent environments in fiscal 2027. The agency intends to run selected models in its government cloud and reduce dependence on any single model or supplier. This is a procurement process, not an awarded contract or evidence that all eligible employees are actively using agents.",
-      "sources": [
-        {
-          "name": "Japan Digital Agency, December 28 procurement notice",
-          "url": "https://www.digital.go.jp/en/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e"
-        },
-        {
-          "name": "Digital Agency procurement specifications (Japanese)",
-          "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2f3eeaf7-51cf-4f80-923d-94a87536385e/0397e613/20261228_procurement_public_notice_outline_genai_02.pdf"
-        }
-      ],
-      "angle": "AOW scenario: A government terminal displays three interchangeable model names. During the independence test, each is disconnected from its supplier. All three return the same unfinished sentence."
     }
   ]
 }
