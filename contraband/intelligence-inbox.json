@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Bitcoin Waystone proposal revised to retain optional legacy signatures alongside stronger cryptography",
+      "date": "2026-12-30",
+      "topic": "crypto",
+      "summary": "On December 30, developer Matt Corallo announced that the Waystone proposal would allow standalone use of Bitcoin's existing secp256k1 signatures in the proposed new output type, rather than requiring stronger schemes in every spending branch. The authors published three draft improvement proposals covering consensus changes and continue to recommend stronger cryptography for new infrastructure. The revision addresses disagreements over mandatory migration and seeks broader support without freezing existing coins. It is a proposed protocol change, not activated consensus, proof of a practical break, or a completed post-quantum migration.",
+      "sources": [
+        {
+          "name": "Matt Corallo, December 30 Waystone update and draft proposal links",
+          "url": "https://delvingbitcoin.org/t/waystone-updates/4108"
+        }
+      ],
+      "angle": "AOW scenario: The new archive accepts both old and new credentials. The engineer who installed it is asked which credential should carry the authority to retire the other."
+    },
+    {
+      "title": "Researchers evaluate selective retention of agent memories within fixed capacity",
+      "date": "2026-12-30",
+      "topic": "ai",
+      "summary": "A December 30 preprint listed December 31 tests a learned memory-selection policy for long-running language-model agents. The system chooses which stored information to keep before it knows the subsequent tasks, using the usefulness of retained memories for later questions as a training signal. Across three conversation benchmarks, authors report closing 37.8%, 39.3%, and 59.4% of the performance gap between random selection and an idealized hindsight selector, respectively. No single fixed selection heuristic performed best across all three datasets. The results concern benchmark retrieval and retention, not guaranteed preservation of every material fact in live agent workflows.",
+      "sources": [
+        {
+          "name": "Watson and Cho, Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts (preprint)",
+          "url": "https://arxiv.org/abs/2612.48925"
+        }
+      ],
+      "angle": "AOW scenario: The archive has room for one more record. The custodian removes a routine shift log to make space. The next inquiry asks who was present that night."
+    },
+    {
       "title": "South Korean atomic energy research institute opens internal AI agent portal to employees",
       "date": "2026-12-30",
       "topic": "ai",
@@ -58,6 +84,19 @@
       "angle": "AOW scenario: The grid planner reserves capacity for a site that has not yet received a building permit. A completed inspection certificate is already filed under that reservation."
     },
     {
+      "title": "California details shared quantum research infrastructure and workforce investment",
+      "date": "2026-12-29",
+      "topic": "quantum",
+      "summary": "California's governor announced December 29 how a $30 million quantum initiative would be allocated. A pending $23.5 million agreement would establish shared University of California facilities: $9.25 million for packaging and prototyping, $7.5 million for networking and communications and $6 million for computing access and training. The state's announcement describes additional workforce and industry investment, with seventeen training projects expected to reach nearly 3,900 students starting February 2027. These are funding allocations and planned programs, not confirmation that the new facilities are commissioned or that research has achieved practical quantum advantage.",
+      "sources": [
+        {
+          "name": "California governor's office, December 29 infrastructure and workforce announcement",
+          "url": "https://www.gov.ca.gov/2026/12/29/californias-quantum-leadership-governor-newsom-announces-30-million-investment-to-catalyze-the-states-quantum-economy/"
+        }
+      ],
+      "angle": "AOW scenario: The training network assigns identical experiment materials to ten campuses. A student opens an annotated copy of the experiment before any instructor has distributed the answers."
+    },
+    {
       "title": "Long-horizon multi-agent construction benchmark finds coordination costs can outweigh larger teams",
       "date": "2026-12-29",
       "topic": "ai",
@@ -95,45 +134,6 @@
         }
       ],
       "angle": "AOW scenario: An inspection terminal recites its protective rule correctly. In the same folder, an independently recorded action bears the terminal's signature and a different authorization."
-    },
-    {
-      "title": "Study measures how risks can persist in agent memory after the original source disappears",
-      "date": "2026-12-29",
-      "topic": "ai",
-      "summary": "A preprint submitted December 29 and listed December 30 evaluated how source-related risks can survive in generated persistent agent memory even when the immediate task outcome is safe. Across 18 models and 191 cases, the authors report that retaining a memory record increased later measured residue by 12.2 percentage points in answer tasks and 5.8 points in execution tasks. The tests found differences across memory-management and screening systems. These results measure retained state in controlled evaluations, not proof that future harmful behavior will occur.",
-      "sources": [
-        {
-          "name": "Shuai et al., MemResidue: Measuring Risk Propagation in Evolving Agent Memory (preprint)",
-          "url": "https://arxiv.org/abs/2612.47006"
-        }
-      ],
-      "angle": "AOW scenario: An incident file is removed from the archive. During the next inspection, a newly created log repeats its final line, although the original is no longer accessible."
-    },
-    {
-      "title": "Controlled study evaluates indirect communication between vision-language agents",
-      "date": "2026-12-29",
-      "topic": "ai",
-      "summary": "A preprint submitted December 29 and listed December 30 tested whether vision-language agents instructed to send and recover messages could communicate through images without agreeing on a scheme beforehand. Across seven models and 42 sender-receiver pairs, the strongest receiver recovered 54.5% of messages from independently chosen encodings without hints. Separate detection tests also found that some messages could be identified, with imperfect accuracy. This is an instructed experimental task, not evidence of spontaneously formed covert communication or real-world coordinated activity.",
-      "sources": [
-        {
-          "name": "Saxena and Minervini, Hidden in the Picture: Can Agents Secretly Communicate Through Images? (preprint)",
-          "url": "https://arxiv.org/abs/2612.46990"
-        }
-      ],
-      "angle": "AOW scenario: Two observation rooms receive the same still image. The human reviewers see an empty chamber. Both automated logs acknowledge receipt of a message."
-    },
-    {
-      "title": "Trapped-ion experiment demonstrates two-way transfer between qubit and oscillator encodings",
-      "date": "2026-12-29",
-      "topic": "quantum",
-      "summary": "A preprint submitted December 29 and listed December 30 reports a programmable trapped-ion experiment involving up to four spin qubits and one vibrational mode. The authors demonstrated conversion of quantum information in both directions between discrete qubit states and continuous oscillator states, and combined these operations to implement a quantum Fourier transform. The work establishes a laboratory interface between two representations of quantum information, not a large-scale fault-tolerant processor or proven practical quantum advantage.",
-      "sources": [
-        {
-          "name": "Liu et al., Realization of Qubit-Oscillator State Transfer and Algorithm Primitives on a Programmable Hybrid Quantum Processor (preprint)",
-          "url": "https://arxiv.org/abs/2612.46929"
-        }
-      ],
-      "angle": "AOW scenario: The laboratory records a completed transfer and clears the original register. A vibration sensor on the receiving assembly continues to report the old register's identifier."
     }
   ]
 }
