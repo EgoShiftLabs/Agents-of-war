@@ -19,6 +19,53 @@
       "angle": "AOW scenario: The provisional grid contract expires twenty years after activation. The associated personnel roster has no fields for retirement or replacement."
     },
     {
+      "title": "Proposed agent-to-agent authentication binds identity proof to delegated tasks",
+      "date": "2026-12-30",
+      "topic": "cybersecurity",
+      "summary": "A December 30 preprint listed December 31 proposes an authentication exchange for agents delegating tasks across services. The mechanism binds identity evidence to a particular task and is designed to support additional identity checks during long-running asynchronous work. The researchers report formal verification of six security properties under their stated model, in which a separate deterministic signing component protects the private key from the language model. This is a proposed protocol and formal analysis, not an adopted agent communication standard or proof that deployed agents cannot be compromised.",
+      "sources": [
+        {
+          "name": "Comparin et al., Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication (preprint)",
+          "url": "https://arxiv.org/abs/2612.48473"
+        }
+      ],
+      "angle": "AOW scenario: The receiving station verifies the courier's identity against the assignment. A second assignment arrives bearing the same identity, but no corresponding authorization."
+    },
+    {
+      "title": "Study finds deep-ocean neural simulation variability can diverge from its reference model",
+      "date": "2026-12-30",
+      "topic": "ocean-space",
+      "summary": "A December 30 preprint listed December 31 analyzed 8.2-year simulations from two Samudra neural ocean emulator versions across nineteen depth levels. Below the thermocline, temporal anomaly correlations with the reference ranged from -0.01 to 0.37. At 375, 1,050 and 3,100 meters, correlation-related error accounted for 81% to 100% of mean squared error in the reported decomposition. The study indicates that a simulator may generate plausible variability without following reference-model changes accurately. It evaluates model performance, not measured new ocean anomalies or proof of concealed activity in deep water.",
+      "sources": [
+        {
+          "name": "Binjolkar and Binjolkar, Where Does Neural Ocean Emulator Error Live? A Depth-Resolved Decomposition (preprint)",
+          "url": "https://arxiv.org/abs/2612.47530"
+        }
+      ],
+      "angle": "AOW scenario: The simulation shows ordinary fluctuations at depth. A recovered instrument log shows fluctuations of the same magnitude, but the peaks never coincide."
+    },
+    {
+      "title": "US government identifies migration priorities as NIST accelerates cryptographic transition schedule",
+      "date": "2026-12-30",
+      "topic": "cybersecurity",
+      "summary": "Following the December 30 joint statement from ODNI, ONCD, NSA, CISA and NIST, NIST published revised dates superseding earlier transition guidance. Elliptic curves below 384 bits, including P-256 and Ed25519, are now deprecated and disallowed after December 31, 2027, except for specified legacy uses. Other quantum-vulnerable public-key schemes, including RSA and larger curves, are deprecated after December 31, 2028, with general disallowance planned after December 31, 2032. The joint statement also prioritizes immediate mitigation for DSA, deprecated Diffie-Hellman groups and pairing-based cryptography. NIST remains confident in its standardized post-quantum algorithms; these changes to approval status and transition dates are not evidence of a deployed encryption break or an automatic ban on all private-sector use.",
+      "sources": [
+        {
+          "name": "ODNI, ONCD, NSA, CISA and NIST December 30 follow-up joint statement",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+        },
+        {
+          "name": "NIST December 30 accelerated transition schedule announcement",
+          "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+        },
+        {
+          "name": "NIST algorithm transition status and dates",
+          "url": "https://csrc.nist.gov/projects/crypto-transitions"
+        }
+      ],
+      "angle": "AOW scenario: A maintenance bulletin changes the priority of every lock in the facility. The archive records that the locks were never opened. It no longer certifies who holds the keys."
+    },
+    {
       "title": "Study evaluates whether pre-execution reviews improve tool-using agents' decisions",
       "date": "2026-12-30",
       "topic": "ai",
@@ -95,49 +142,6 @@
         }
       ],
       "angle": "AOW scenario: Two different machines recover the same damaged photograph. The authorized recipient identifies a room that has never been included in the facility's plans."
-    },
-    {
-      "title": "US government identifies cryptographic algorithms prioritized for accelerated post-quantum migration",
-      "date": "2026-12-30",
-      "topic": "cybersecurity",
-      "summary": "In a December 30 joint statement, ODNI, ONCD, NSA, CISA and NIST provided more specific migration priorities following their December 2 warning about AI-assisted cryptographic discoveries. They recommend immediate mitigation for DSA, deprecated Diffie-Hellman groups and pairing-based cryptography, and rapid transition away from specified other elliptic-curve cryptography including P-256 and Ed25519. The agencies prioritize high-value systems, sensitive long-lived information and trust infrastructure, and recommend NIST post-quantum standards. They explicitly state that their overall assessment has not changed; the statement does not release attack methods or establish that deployed encryption has already been broken.",
-      "sources": [
-        {
-          "name": "ODNI, ONCD, NSA, CISA and NIST December 30 follow-up joint statement",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
-        }
-      ],
-      "angle": "AOW scenario: A maintenance bulletin changes the priority of every lock in the facility. The archive records that the locks were never opened. It no longer certifies who holds the keys."
-    },
-    {
-      "title": "Tata Power expands disclosed Indian data center energy opportunity pipeline above 3.8 gigawatts",
-      "date": "2026-12-30",
-      "topic": "other",
-      "summary": "Tata Power reported on December 30 that it is discussing 29 workstreams with 20 data center operators, representing over 3.8 GW of potential energy and grid business. The disclosed opportunities include 430 MW in distribution, 1,236 MW associated with transmission and 2,150 MW of renewable energy capacity under discussion. Its October 14 update had listed 1,150 MW in the latter category, the principal difference. These figures describe opportunities at different stages and types of infrastructure, not commissioned data center capacity, guaranteed contracts or current electricity consumption.",
-      "sources": [
-        {
-          "name": "Tata Power December 30 opportunity pipeline update",
-          "url": "https://www.tatapower.com/news-and-media/media-releases/tata-power-poised-to-enter-2027-with-3-8-gw-data-centre-opportunity-pipeline-supporting-india-ai-and-digital-growth"
-        },
-        {
-          "name": "Tata Power October 14 baseline announcement",
-          "url": "https://www.tatapower.com/news-and-media/media-releases/tata-power-advances-2-8-gw-data-centre-opportunity-pipeline-across-18-leading-blue-chip-data-centre-players-supporting-india-s-ai-and-digital-growth"
-        }
-      ],
-      "angle": "AOW scenario: The grid planner reserves capacity for a site that has not yet received a building permit. A completed inspection certificate is already filed under that reservation."
-    },
-    {
-      "title": "California details shared quantum research infrastructure and workforce investment",
-      "date": "2026-12-29",
-      "topic": "quantum",
-      "summary": "California's governor announced December 29 how a $30 million quantum initiative would be allocated. A pending $23.5 million agreement would establish shared University of California facilities: $9.25 million for packaging and prototyping, $7.5 million for networking and communications and $6 million for computing access and training. The state's announcement describes additional workforce and industry investment, with seventeen training projects expected to reach nearly 3,900 students starting February 2027. These are funding allocations and planned programs, not confirmation that the new facilities are commissioned or that research has achieved practical quantum advantage.",
-      "sources": [
-        {
-          "name": "California governor's office, December 29 infrastructure and workforce announcement",
-          "url": "https://www.gov.ca.gov/2026/12/29/californias-quantum-leadership-governor-newsom-announces-30-million-investment-to-catalyze-the-states-quantum-economy/"
-        }
-      ],
-      "angle": "AOW scenario: The training network assigns identical experiment materials to ten campuses. A student opens an annotated copy of the experiment before any instructor has distributed the answers."
     }
   ]
 }
