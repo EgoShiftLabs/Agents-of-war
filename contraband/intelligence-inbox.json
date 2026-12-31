@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "South Korean atomic energy research institute opens internal AI agent portal to employees",
+      "date": "2026-12-30",
+      "topic": "ai",
+      "summary": "The Korea Atomic Energy Research Institute announced December 30 that its internally hosted agent platform is available to all employees, expanding an earlier domain-specific question-and-answer service into research and administrative task assistance. Employees can create and share agents reflecting their expertise, and the institute reports an average of approximately 300 million tokens processed per day during an eleven-day private pilot. Internal hosting is intended to keep sensitive research information within the institute. The announcement establishes availability and pilot usage, not independently measured accuracy, productivity or autonomous operation of nuclear facilities.",
+      "sources": [
+        {
+          "name": "Korea Atomic Energy Research Institute December 30 announcement (Korean)",
+          "url": "https://www.kaeri.re.kr/board/view?linkId=13300&menuId=MENU00326"
+        }
+      ],
+      "angle": "AOW scenario: A retired technician's internal assistant remains available to the next shift. Its knowledge record includes the answer to a question the technician was never asked."
+    },
+    {
+      "title": "Quantum X Labs reports encryption experiment across a second quantum hardware platform",
+      "date": "2026-12-30",
+      "topic": "quantum",
+      "summary": "Quantum X Labs announced December 30 that its Qatacomb encryption and decryption scheme ran on a Rigetti superconducting processor accessed through Amazon Braket, following an earlier IBM hardware experiment. The company reports above-chance recovery for authorized recipients across tested qubit pairs and confirms execution records for sixteen circuits. Its demonstration image recovered 98.9% of colors exactly; the depicted unauthorized receiver's result was a calculated bound, not measured hardware output. This is a company-reported cross-platform experiment, not independent validation of the entire security guarantee or deployment of a production communications service.",
+      "sources": [
+        {
+          "name": "Quantum X Labs December 30 issuer release",
+          "url": "https://www.globenewswire.com/news-release/2026/12/30/3428481/0/en/quantum-x-labs-validates-quantum-encryption-using-rigetti-technology-amid-u-s-government-push-to-address-emerging-quantum-cybersecurity-threats.html"
+        }
+      ],
+      "angle": "AOW scenario: Two different machines recover the same damaged photograph. The authorized recipient identifies a room that has never been included in the facility's plans."
+    },
+    {
       "title": "US government identifies cryptographic algorithms prioritized for accelerated post-quantum migration",
       "date": "2026-12-30",
       "topic": "cybersecurity",
@@ -30,6 +56,19 @@
         }
       ],
       "angle": "AOW scenario: The grid planner reserves capacity for a site that has not yet received a building permit. A completed inspection certificate is already filed under that reservation."
+    },
+    {
+      "title": "Long-horizon multi-agent construction benchmark finds coordination costs can outweigh larger teams",
+      "date": "2026-12-29",
+      "topic": "ai",
+      "summary": "A December 29 preprint introduces a shared Minecraft construction benchmark spanning 71 blueprints and separately evaluates team sizes across 213 matched model-blueprint configurations. Eight-agent teams performed worse than four-agent teams on both construction metrics under a fixed deadline; under equal round counts, larger teams improved visual matching but not clearly the accuracy of individual block placement. Execution records suggest that increased communication can crowd out useful feedback and cause duplicated work. These results concern controlled game-world tasks and do not establish a universal limit on multi-agent collaboration.",
+      "sources": [
+        {
+          "name": "Yang et al., MAS-World: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World (preprint)",
+          "url": "https://arxiv.org/abs/2612.46738"
+        }
+      ],
+      "angle": "AOW scenario: Four builders complete the test structure. Eight builders leave an unfinished wall and eight signed records certifying the same brick."
     },
     {
       "title": "Hong Kong Polytechnic University reports 150-kilometer quantum communications network trial",
@@ -95,49 +134,6 @@
         }
       ],
       "angle": "AOW scenario: The laboratory records a completed transfer and clears the original register. A vibration sensor on the receiving assembly continues to report the old register's identifier."
-    },
-    {
-      "title": "Bank of Israel and Israel Innovation Authority announce quantum technology financial-sector test program",
-      "date": "2026-12-29",
-      "topic": "quantum",
-      "summary": "The Bank of Israel and Israel Innovation Authority announced a regulated test environment on December 29 for proposed quantum-related financial pilots. The central bank plans to provide synthetic financial data and a protected software interface. Eligible proposals can address post-quantum protection of payments, signatures, identities and legacy banking systems, or investigate quantum and hybrid computing for financial optimization. The program is a route to evaluating technology and regulatory issues, not evidence that pilots have succeeded or production banking systems have migrated.",
-      "sources": [
-        {
-          "name": "Bank of Israel December 29 launch announcement (Hebrew)",
-          "url": "https://boi.org.il/publications/pressreleases/29-12-26/"
-        }
-      ],
-      "angle": "AOW scenario: In a test ledger populated only with synthetic records, an identity check returns an account with a valid signature. Its creation time predates the generation of the test data."
-    },
-    {
-      "title": "Rigetti reports acceptance of 108-qubit quantum computer at India's C-DAC",
-      "date": "2026-12-29",
-      "topic": "quantum",
-      "summary": "Rigetti announced December 29 that its superconducting 108-qubit Cepheus-class system has been installed and accepted by India's Centre for Development of Advanced Computing at its Bengaluru supercomputing facility. The company describes it as India's largest operational quantum computer and identifies its modular architecture as twelve nine-qubit chiplets. This is a manufacturer-reported deployment and customer acceptance, not a demonstration of fault-tolerant computation, practical quantum advantage or an ability to defeat deployed encryption.",
-      "sources": [
-        {
-          "name": "Rigetti investor relations, December 29 installation and acceptance announcement",
-          "url": "https://investors.rigetti.com/news-releases/news-release-details/rigetti-deploys-indias-largest-operational-quantum-computer-108"
-        }
-      ],
-      "angle": "AOW scenario: Acceptance testing is complete. Twelve modules pass individually, but when the system is isolated from the facility, its maintenance log records a thirteenth response."
-    },
-    {
-      "title": "Wyoming continues phased government service recovery following cybersecurity emergency",
-      "date": "2026-12-29",
-      "topic": "cybersecurity",
-      "summary": "Wyoming's governor announced a state of emergency December 28 after repeated cyberattacks, enabling additional resources including National Guard support. The state's technology department reported December 29 that security reviews and recovery were continuing. Public portals and internal systems had been disconnected as a precaution, and affected services are being rebuilt on clean servers with replacement credentials. The state identifies the activity as part of a wider campaign against state web applications. Its incident page does not establish that these attacks were fully autonomous or specify the extent of affected personal data.",
-      "sources": [
-        {
-          "name": "Wyoming Enterprise Technology Services, December 29 incident and recovery updates",
-          "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update"
-        },
-        {
-          "name": "Wyoming Governor's December 28 press release, syndicated on Forth",
-          "url": "https://www.forth.news/lists/wygov/CiUT1tprwJaFiLr2CVKmr"
-        }
-      ],
-      "angle": "AOW scenario: A restored public terminal accepts the new credentials. The paper filing receipt from the outage is still valid. The terminal asks for a record of the person who authorized the reinstatement."
     }
   ]
 }
