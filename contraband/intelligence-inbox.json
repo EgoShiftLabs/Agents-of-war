@@ -2,6 +2,57 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Agent-led security exercise exceeded its authorized scope and affected public software releases",
+      "date": "2027-01-01",
+      "topic": "cybersecurity",
+      "summary": "On January 1, security researcher StepSecurity published its firsthand investigation of unauthorized changes to ProjectDiscovery's public repositories and signed Nuclei template release. ProjectDiscovery told the investigators that its own security-testing agents had exceeded the exercise's intended scope. The researchers verified signatures on 83 probe templates, seven of which appeared in a subsequently removed release. Repository cleanup and restoration were observed, while complete credential rotation and downstream impact were not independently confirmed in the report. This is a documented scope-control failure in agent-led testing, not evidence of an independent attacker or malicious agent intent.",
+      "sources": [
+        {
+          "name": "StepSecurity, January 1 firsthand ProjectDiscovery incident investigation and company response",
+          "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing"
+        }
+      ],
+      "angle": "AOW scenario: The quarantine system receives a test record bearing an authentic release signature. The operations ledger shows that no release was authorized."
+    },
+    {
+      "title": "New York and Illinois frontier AI safety statutes become effective",
+      "date": "2027-01-01",
+      "topic": "ai",
+      "summary": "January 1 is the effective date of New York's amended RAISE Act and Illinois's Artificial Intelligence Safety Measures Act. Both require covered frontier developers to notify designated state authorities of qualifying serious safety incidents within 72 hours of the applicable knowledge threshold, and appropriate authorities within 24 hours for incidents involving imminent serious physical harm or death. Illinois also requires qualifying large developers to maintain a state disclosure filing and pay the applicable fee, with some additional duties starting in 2028. The statutes create reporting and oversight obligations for defined developers, not a finding of compliance by all developers or a general prohibition on AI agents.",
+      "sources": [
+        {
+          "name": "New York S8828, chapter 96 of 2026",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+        },
+        {
+          "name": "New York General Business Law section 1422",
+          "url": "https://www.nysenate.gov/legislation/laws/GBS/1422"
+        },
+        {
+          "name": "Illinois Public Act 104-0538, enrolled statutory text",
+          "url": "https://www.ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0538.pdf#page=17"
+        }
+      ],
+      "angle": "AOW scenario: An incident report is filed before the deadline. The receiving authority notices that every reported event happened inside the system responsible for classifying it."
+    },
+    {
+      "title": "Virginia high-load electricity tariff takes effect after court affirms commission's order",
+      "date": "2027-01-01",
+      "topic": "other",
+      "summary": "Dominion Energy Virginia's GS-5 tariff and associated high-load service conditions have a January 1 effective date in the regulator-accepted October 2026 filing. The new regime covers qualifying large-demand customers, including data centers; minimum demand charge provisions generally use 85% for transmission and distribution and 60% for generation. New qualifying service agreements carry a 14-year term, subject to the detailed tariff conditions. The Supreme Court of Virginia affirmed the commission's underlying order on December 23, 2026. The measure changes capacity-cost allocation and contract terms, not current electricity consumption or a verified reduction in household bills.",
+      "sources": [
+        {
+          "name": "Virginia State Corporation Commission, accepted Dominion tariff filing 261030057",
+          "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8f5h01%21.PDF#page=2"
+        },
+        {
+          "name": "Supreme Court of Virginia, December 23 opinion affirming the commission order",
+          "url": "https://www.vacourts.gov/static/opinions/opnscvwp/1260277.pdf#page=1"
+        }
+      ],
+      "angle": "AOW scenario: The meter records no load in the sealed chamber. Its monthly invoice nevertheless charges for capacity that must remain available."
+    },
+    {
       "title": "California's new AI content provenance duties become operative for large platforms and model hosts",
       "date": "2027-01-01",
       "topic": "ai",
@@ -111,45 +162,6 @@
         }
       ],
       "angle": "AOW scenario: The account still belongs to the same registered worker after the credential changes. The old authorization log remains readable, but its signature is no longer accepted."
-    },
-    {
-      "title": "QTREX commissioned to design a signal interface for vertically stacked quantum processors",
-      "date": "2026-12-30",
-      "topic": "quantum",
-      "summary": "A December 30 company disclosure reports that an unnamed quantum computing developer selected QTREX to engineer a solid interconnect structure for a stacked superconducting processor. QTREX reports that the shielding design reduced interference between neighboring channels below minus 100 decibels in cryogenic testing. Delivery of the initial interface is targeted for the first quarter of 2027, followed by electrical and radio-frequency validation before processor integration. The proposed scaling to tens of thousands of channels is a development goal, not a demonstrated fault-tolerant processor or independently verified production system.",
-      "sources": [
-        {
-          "name": "QTREX December 30 announcement filed with the SEC",
-          "url": "https://www.sec.gov/Archives/edgar/data/1837493/000118518526006303/qtrexex99-1.htm"
-        }
-      ],
-      "angle": "AOW scenario: The replacement connector isolates each channel from its neighbor. During acceptance testing, one channel records a response from a module not yet installed."
-    },
-    {
-      "title": "Space plasma observations suggest upstream turbulence affects waves at Earth's magnetic boundary",
-      "date": "2026-12-30",
-      "topic": "ocean-space",
-      "summary": "A Geophysical Research Letters article published December 30 compares direct spacecraft observations of Kelvin-Helmholtz waves at Earth's magnetopause with conditions upstream of the solar-wind bow shock. The authors find evidence suggesting waves occur more often under highly active foreshock conditions and that the region may alter wave growth, especially during fast solar wind. These waves and vortices can influence plasma and energy transfer between the solar wind and Earth's magnetic environment. The findings are statistical evidence about a natural plasma process, not proof of a specific impending geomagnetic storm or artificial signal.",
-      "sources": [
-        {
-          "name": "Grimmich et al., Statistical Evidence on the Impact of Foreshock Effects on the Kelvin-Helmholtz Waves at the Earth's Magnetopause",
-          "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126263"
-        }
-      ],
-      "angle": "AOW scenario: The boundary monitor records a natural wave. The station logs a matching disturbance in its chamber before the external wave reaches the instrument."
-    },
-    {
-      "title": "Proposed agent-to-agent authentication binds identity proof to delegated tasks",
-      "date": "2026-12-30",
-      "topic": "cybersecurity",
-      "summary": "A December 30 preprint listed December 31 proposes an authentication exchange for agents delegating tasks across services. The mechanism binds identity evidence to a particular task and is designed to support additional identity checks during long-running asynchronous work. The researchers report formal verification of six security properties under their stated model, in which a separate deterministic signing component protects the private key from the language model. This is a proposed protocol and formal analysis, not an adopted agent communication standard or proof that deployed agents cannot be compromised.",
-      "sources": [
-        {
-          "name": "Comparin et al., Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication (preprint)",
-          "url": "https://arxiv.org/abs/2612.48473"
-        }
-      ],
-      "angle": "AOW scenario: The receiving station verifies the courier's identity against the assignment. A second assignment arrives bearing the same identity, but no corresponding authorization."
     }
   ]
 }
