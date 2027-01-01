@@ -2,6 +2,27 @@
   "schema": 1,
   "reports": [
     {
+      "title": "California's new AI content provenance duties become operative for large platforms and model hosts",
+      "date": "2027-01-01",
+      "topic": "ai",
+      "summary": "January 1 is the statutory operative date for California's large-platform and model-hosting requirements under the AI Transparency Act. AB 2713, chaptered September 30, 2026, revises the platform obligations: covered large online platforms must detect available standards-compatible provenance data, provide accessible information about origin and modifications, and preserve compliant provenance and signatures where technically feasible. AB 853 separately prohibits covered model hosts from knowingly offering systems that omit required disclosures; SB 1000 updated the related disclosure provisions. The rules concern specified platforms and available metadata, not a guarantee that every synthetic file is detectable or that the depicted events are true.",
+      "sources": [
+        {
+          "name": "California AB 2713, chaptered amendment to section 22757.3.1",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2713"
+        },
+        {
+          "name": "California AB 853, chaptered text",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853"
+        },
+        {
+          "name": "California SB 1000, chaptered amendments to disclosure requirements",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1000"
+        }
+      ],
+      "angle": "AOW scenario: The recovered recording carries a valid certificate of origin. The archive identifies the camera, but the certificate says nothing about the room it recorded."
+    },
+    {
       "title": "Satellite study resolves Antarctic coastal thin ice previously obscured by coarse observations",
       "date": "2026-12-31",
       "topic": "ocean-space",
@@ -30,6 +51,32 @@
         }
       ],
       "angle": "AOW scenario: The provisional grid contract expires twenty years after activation. The associated personnel roster has no fields for retirement or replacement."
+    },
+    {
+      "title": "Pharos announces post-quantum development network for blockchain transactions and consensus",
+      "date": "2026-12-30",
+      "topic": "crypto",
+      "summary": "On December 30, Pharos Network announced a development network intended to test quantum-resistant signatures, validator consensus and encrypted communications, with Ant Digital Technologies' ZAN joining as technical adviser. The announced design includes ML-DSA signatures, hybrid key exchange and hash-based finality proofs. Planned account abstraction would allow changes in signature verification methods without changing account addresses. The development-network launch is company-reported; performance and integration remain under evaluation, public operation has not been independently verified here, and no mainnet migration was announced.",
+      "sources": [
+        {
+          "name": "Pharos Network December 30 launch announcement",
+          "url": "https://www.globenewswire.com/news-release/2026/12/30/3428643/0/en/pharos-launches-post-quantum-devnet-spanning-transactions-consensus-and-networking.html"
+        }
+      ],
+      "angle": "AOW scenario: The account still belongs to the same registered worker after the credential changes. The old authorization log remains readable, but its signature is no longer accepted."
+    },
+    {
+      "title": "QTREX commissioned to design a signal interface for vertically stacked quantum processors",
+      "date": "2026-12-30",
+      "topic": "quantum",
+      "summary": "A December 30 company disclosure reports that an unnamed quantum computing developer selected QTREX to engineer a solid interconnect structure for a stacked superconducting processor. QTREX reports that the shielding design reduced interference between neighboring channels below minus 100 decibels in cryogenic testing. Delivery of the initial interface is targeted for the first quarter of 2027, followed by electrical and radio-frequency validation before processor integration. The proposed scaling to tens of thousands of channels is a development goal, not a demonstrated fault-tolerant processor or independently verified production system.",
+      "sources": [
+        {
+          "name": "QTREX December 30 announcement filed with the SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1837493/000118518526006303/qtrexex99-1.htm"
+        }
+      ],
+      "angle": "AOW scenario: The replacement connector isolates each channel from its neighbor. During acceptance testing, one channel records a response from a module not yet installed."
     },
     {
       "title": "Space plasma observations suggest upstream turbulence affects waves at Earth's magnetic boundary",
@@ -103,45 +150,6 @@
         }
       ],
       "angle": "AOW scenario: A second reviewer approves an action because the instrument reports no error. The operator discovers that successful execution and authorization are separate fields."
-    },
-    {
-      "title": "Research explores hour-scale interpretation of radar observations by compact AI agents",
-      "date": "2026-12-30",
-      "topic": "ai",
-      "summary": "A December 30 preprint listed December 31 evaluates an agent system for answering questions about extended millimeter-wave radar recordings, motivated by healthcare and residential applications. A benchmark of 110 sequences involving 19 people yielded reported single-turn accuracy gains of 21 to 37 percentage points over comparison approaches, and researchers also present a 24-hour recorded example. The authors aim to support local processing without sending recordings to cloud services. The results are controlled research, not proof of universal accuracy, privacy guarantees or widespread deployment.",
-      "sources": [
-        {
-          "name": "Zhang et al., Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior (preprint)",
-          "url": "https://arxiv.org/abs/2612.48125"
-        }
-      ],
-      "angle": "AOW scenario: The room has no camera. An archived activity report nevertheless lists every hour its occupant spent waiting for a response."
-    },
-    {
-      "title": "Bitcoin Waystone proposal revised to retain optional legacy signatures alongside stronger cryptography",
-      "date": "2026-12-30",
-      "topic": "crypto",
-      "summary": "On December 30, developer Matt Corallo announced that the Waystone proposal would allow standalone use of Bitcoin's existing secp256k1 signatures in the proposed new output type, rather than requiring stronger schemes in every spending branch. The authors published three draft improvement proposals covering consensus changes and continue to recommend stronger cryptography for new infrastructure. The revision addresses disagreements over mandatory migration and seeks broader support without freezing existing coins. It is a proposed protocol change, not activated consensus, proof of a practical break, or a completed post-quantum migration.",
-      "sources": [
-        {
-          "name": "Matt Corallo, December 30 Waystone update and draft proposal links",
-          "url": "https://delvingbitcoin.org/t/waystone-updates/4108"
-        }
-      ],
-      "angle": "AOW scenario: The new archive accepts both old and new credentials. The engineer who installed it is asked which credential should carry the authority to retire the other."
-    },
-    {
-      "title": "Researchers evaluate selective retention of agent memories within fixed capacity",
-      "date": "2026-12-30",
-      "topic": "ai",
-      "summary": "A December 30 preprint listed December 31 tests a learned memory-selection policy for long-running language-model agents. The system chooses which stored information to keep before it knows the subsequent tasks, using the usefulness of retained memories for later questions as a training signal. Across three conversation benchmarks, authors report closing 37.8%, 39.3%, and 59.4% of the performance gap between random selection and an idealized hindsight selector, respectively. No single fixed selection heuristic performed best across all three datasets. The results concern benchmark retrieval and retention, not guaranteed preservation of every material fact in live agent workflows.",
-      "sources": [
-        {
-          "name": "Watson and Cho, Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts (preprint)",
-          "url": "https://arxiv.org/abs/2612.48925"
-        }
-      ],
-      "angle": "AOW scenario: The archive has room for one more record. The custodian removes a routine shift log to make space. The next inquiry asks who was present that night."
     }
   ]
 }
