@@ -2,6 +2,19 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Satellite study resolves Antarctic coastal thin ice previously obscured by coarse observations",
+      "date": "2026-12-31",
+      "topic": "ocean-space",
+      "summary": "A Geophysical Research Letters study published December 31 combines SWOT imagery and ICESat-2 measurements of coastal openings in Ross Sea ice. Across 30 near-coincident scenes from September and October 2023, the researchers estimated mean retained thin-ice thickness of 0.65 meters, approximately 20% below a separate radar-altimeter estimate within the same mapped regions. The finer observations distinguish differences in the ice remaining after formation and movement, relevant to understanding dense water formation and deep-ocean circulation. The study reanalyzes historical satellite observations, not a new 2026 ice-loss event or evidence of an unknown underwater structure.",
+      "sources": [
+        {
+          "name": "Zhou et al., Resolving Retained Thin Sea Ice at Kilometer Scales in Ross Sea Coastal Polynyas",
+          "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125877"
+        }
+      ],
+      "angle": "AOW scenario: The old survey marks the ice as uniform. A second instrument separates the surface into patches, and the station's recovered log marks one of those patches as an observation boundary."
+    },
+    {
       "title": "Two US utilities disclose long-term power contracts supporting planned hyperscale data centers",
       "date": "2026-12-31",
       "topic": "other",
@@ -17,6 +30,19 @@
         }
       ],
       "angle": "AOW scenario: The provisional grid contract expires twenty years after activation. The associated personnel roster has no fields for retirement or replacement."
+    },
+    {
+      "title": "Space plasma observations suggest upstream turbulence affects waves at Earth's magnetic boundary",
+      "date": "2026-12-30",
+      "topic": "ocean-space",
+      "summary": "A Geophysical Research Letters article published December 30 compares direct spacecraft observations of Kelvin-Helmholtz waves at Earth's magnetopause with conditions upstream of the solar-wind bow shock. The authors find evidence suggesting waves occur more often under highly active foreshock conditions and that the region may alter wave growth, especially during fast solar wind. These waves and vortices can influence plasma and energy transfer between the solar wind and Earth's magnetic environment. The findings are statistical evidence about a natural plasma process, not proof of a specific impending geomagnetic storm or artificial signal.",
+      "sources": [
+        {
+          "name": "Grimmich et al., Statistical Evidence on the Impact of Foreshock Effects on the Kelvin-Helmholtz Waves at the Earth's Magnetopause",
+          "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126263"
+        }
+      ],
+      "angle": "AOW scenario: The boundary monitor records a natural wave. The station logs a matching disturbance in its chamber before the external wave reaches the instrument."
     },
     {
       "title": "Proposed agent-to-agent authentication binds identity proof to delegated tasks",
@@ -116,32 +142,6 @@
         }
       ],
       "angle": "AOW scenario: The archive has room for one more record. The custodian removes a routine shift log to make space. The next inquiry asks who was present that night."
-    },
-    {
-      "title": "South Korean atomic energy research institute opens internal AI agent portal to employees",
-      "date": "2026-12-30",
-      "topic": "ai",
-      "summary": "The Korea Atomic Energy Research Institute announced December 30 that its internally hosted agent platform is available to all employees, expanding an earlier domain-specific question-and-answer service into research and administrative task assistance. Employees can create and share agents reflecting their expertise, and the institute reports an average of approximately 300 million tokens processed per day during an eleven-day private pilot. Internal hosting is intended to keep sensitive research information within the institute. The announcement establishes availability and pilot usage, not independently measured accuracy, productivity or autonomous operation of nuclear facilities.",
-      "sources": [
-        {
-          "name": "Korea Atomic Energy Research Institute December 30 announcement (Korean)",
-          "url": "https://www.kaeri.re.kr/board/view?linkId=13300&menuId=MENU00326"
-        }
-      ],
-      "angle": "AOW scenario: A retired technician's internal assistant remains available to the next shift. Its knowledge record includes the answer to a question the technician was never asked."
-    },
-    {
-      "title": "Quantum X Labs reports encryption experiment across a second quantum hardware platform",
-      "date": "2026-12-30",
-      "topic": "quantum",
-      "summary": "Quantum X Labs announced December 30 that its Qatacomb encryption and decryption scheme ran on a Rigetti superconducting processor accessed through Amazon Braket, following an earlier IBM hardware experiment. The company reports above-chance recovery for authorized recipients across tested qubit pairs and confirms execution records for sixteen circuits. Its demonstration image recovered 98.9% of colors exactly; the depicted unauthorized receiver's result was a calculated bound, not measured hardware output. This is a company-reported cross-platform experiment, not independent validation of the entire security guarantee or deployment of a production communications service.",
-      "sources": [
-        {
-          "name": "Quantum X Labs December 30 issuer release",
-          "url": "https://www.globenewswire.com/news-release/2026/12/30/3428481/0/en/quantum-x-labs-validates-quantum-encryption-using-rigetti-technology-amid-u-s-government-push-to-address-emerging-quantum-cybersecurity-threats.html"
-        }
-      ],
-      "angle": "AOW scenario: Two different machines recover the same damaged photograph. The authorized recipient identifies a room that has never been included in the facility's plans."
     }
   ]
 }
