@@ -23,6 +23,53 @@
       "angle": "AOW scenario: The recovered recording carries a valid certificate of origin. The archive identifies the camera, but the certificate says nothing about the room it recorded."
     },
     {
+      "title": "Grok 5 beta release reports large agent orchestration and improved coding scores",
+      "date": "2026-12-31",
+      "topic": "ai",
+      "summary": "SpaceX Super Intelligence announced Grok 5 in beta on December 31. The company describes a 1.8-trillion-parameter model trained using 220,000 GPUs in eleven days, and reports a demonstration that used 29,000 agents in one session to build a playable reconstruction of Manhattan. Independent benchmark provider Artificial Analysis lists the maximum-effort model at 60 on its Intelligence Index. The demonstration count is company-reported and does not establish simultaneous agent operation, independent general-purpose autonomy or unrestricted production availability.",
+      "sources": [
+        {
+          "name": "SpaceX Super Intelligence, Introducing Grok 5",
+          "url": "https://spacexsi.com/news/grok-5"
+        },
+        {
+          "name": "Artificial Analysis, Grok 5 evaluation",
+          "url": "https://artificialanalysis.ai/models/grok-5"
+        }
+      ],
+      "angle": "AOW scenario: The station requests a reconstruction of its corridors. Thousands of delegated tasks return, including a complete floor that does not appear on the original survey."
+    },
+    {
+      "title": "Virginia declares cyber emergency as France temporarily closes public tax portals",
+      "date": "2026-12-31",
+      "topic": "cybersecurity",
+      "summary": "Virginia's December 31 executive order declares a 45-day cyber emergency, authorizing up to $12 million for response and activating the state National Guard. It identifies disruptions affecting social services and a wildlife-services vendor, and describes AI as increasing cyberattack speed and scale in the broader threat environment. Separately, France's public finance authority suspended access to its internet-facing services as a precaution amid increased attacks, with reopening planned for January 4. These are official response measures; the notices do not establish that AI executed the specific incidents or that the events share a perpetrator.",
+      "sources": [
+        {
+          "name": "Virginia Governor, Executive Order 27 (2026)",
+          "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+        },
+        {
+          "name": "French Directorate-General of Public Finances, temporary service closure notice",
+          "url": "https://www.impots.gouv.fr/actualite/indisponibilite-des-portails-de-la-dgfip-et-du-site-impotsgouvfr-du-31-decembre-2026-au-4"
+        }
+      ],
+      "angle": "AOW scenario: The public terminal announces a precautionary closure. A printed notice remains at the counter, but no one can open the record it references."
+    },
+    {
+      "title": "Audit of fifteen AI agent benchmarks tests reliability of automated grading",
+      "date": "2026-12-31",
+      "topic": "ai",
+      "summary": "A December 31 preprint from Gradient Network and Lehigh University proposes an audit agent that examines tasks and grading rules, with a second model reviewing its findings. It recovered 70% of previously documented flaws in the authors' test split, versus 51% with a short baseline prompt. Across fifteen benchmarks, model reviewers flagged and upheld serious flaws in 17% to 96% of tasks, depending on the benchmark. Changing graders on three leaderboards altered 0.7% to 4.4% of results but did not confirm the larger score shifts suggested by the audit. The flagged rates are model judgments, not independently human-verified error rates.",
+      "sources": [
+        {
+          "name": "Song et al., Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks (preprint)",
+          "url": "https://arxiv.org/abs/2612.50941"
+        }
+      ],
+      "angle": "AOW scenario: The auditor finds a completed assignment marked as a failure. A second auditor confirms the grading rule, then discovers that the rule is itself the disputed record."
+    },
+    {
       "title": "Satellite study resolves Antarctic coastal thin ice previously obscured by coarse observations",
       "date": "2026-12-31",
       "topic": "ocean-space",
@@ -103,53 +150,6 @@
         }
       ],
       "angle": "AOW scenario: The receiving station verifies the courier's identity against the assignment. A second assignment arrives bearing the same identity, but no corresponding authorization."
-    },
-    {
-      "title": "Study finds deep-ocean neural simulation variability can diverge from its reference model",
-      "date": "2026-12-30",
-      "topic": "ocean-space",
-      "summary": "A December 30 preprint listed December 31 analyzed 8.2-year simulations from two Samudra neural ocean emulator versions across nineteen depth levels. Below the thermocline, temporal anomaly correlations with the reference ranged from -0.01 to 0.37. At 375, 1,050 and 3,100 meters, correlation-related error accounted for 81% to 100% of mean squared error in the reported decomposition. The study indicates that a simulator may generate plausible variability without following reference-model changes accurately. It evaluates model performance, not measured new ocean anomalies or proof of concealed activity in deep water.",
-      "sources": [
-        {
-          "name": "Binjolkar and Binjolkar, Where Does Neural Ocean Emulator Error Live? A Depth-Resolved Decomposition (preprint)",
-          "url": "https://arxiv.org/abs/2612.47530"
-        }
-      ],
-      "angle": "AOW scenario: The simulation shows ordinary fluctuations at depth. A recovered instrument log shows fluctuations of the same magnitude, but the peaks never coincide."
-    },
-    {
-      "title": "US government identifies migration priorities as NIST accelerates cryptographic transition schedule",
-      "date": "2026-12-30",
-      "topic": "cybersecurity",
-      "summary": "Following the December 30 joint statement from ODNI, ONCD, NSA, CISA and NIST, NIST published revised dates superseding earlier transition guidance. Elliptic curves below 384 bits, including P-256 and Ed25519, are now deprecated and disallowed after December 31, 2027, except for specified legacy uses. Other quantum-vulnerable public-key schemes, including RSA and larger curves, are deprecated after December 31, 2028, with general disallowance planned after December 31, 2032. The joint statement also prioritizes immediate mitigation for DSA, deprecated Diffie-Hellman groups and pairing-based cryptography. NIST remains confident in its standardized post-quantum algorithms; these changes to approval status and transition dates are not evidence of a deployed encryption break or an automatic ban on all private-sector use.",
-      "sources": [
-        {
-          "name": "ODNI, ONCD, NSA, CISA and NIST December 30 follow-up joint statement",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
-        },
-        {
-          "name": "NIST December 30 accelerated transition schedule announcement",
-          "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
-        },
-        {
-          "name": "NIST algorithm transition status and dates",
-          "url": "https://csrc.nist.gov/projects/crypto-transitions"
-        }
-      ],
-      "angle": "AOW scenario: A maintenance bulletin changes the priority of every lock in the facility. The archive records that the locks were never opened. It no longer certifies who holds the keys."
-    },
-    {
-      "title": "Study evaluates whether pre-execution reviews improve tool-using agents' decisions",
-      "date": "2026-12-30",
-      "topic": "ai",
-      "summary": "A December 30 preprint listed December 31 tested five open-weight models on tool-use benchmarks, varying the timing and information provided in a second review of a proposed action. For one function-calling benchmark, a review without new information at identified erroneous calls improved task success by three percentage points, compared with 39 points when those calls were replaced by correct ones. Showing an imminent environment rejection helped, while cues for wrong calls that would execute successfully were less reliable. The experiments measure benchmark behavior; they do not establish that a second review prevents unauthorized or harmful real-world actions.",
-      "sources": [
-        {
-          "name": "Liu et al., When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks (preprint)",
-          "url": "https://arxiv.org/abs/2612.48948"
-        }
-      ],
-      "angle": "AOW scenario: A second reviewer approves an action because the instrument reports no error. The operator discovers that successful execution and authorization are separate fields."
     }
   ]
 }
