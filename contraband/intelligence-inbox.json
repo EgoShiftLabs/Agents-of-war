@@ -2,6 +2,23 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Ethereum developers merge a larger test network configuration for post-quantum consensus measurements",
+      "date": "2027-01-01",
+      "topic": "crypto",
+      "summary": "On January 1, ethPandaOps merged the orb-devnet-2 configuration, expanding the experimental PQ Orbit network from 51 to 200 nodes while retaining 45,216 test validators. Its design varies voting load from 160 to 640 votes per slot and includes a controlled delay for nodes representing approximately 5% of test stake. Maintainers report finality in smaller preparatory multi-client tests, but the merge record does not establish the outcome of the full-scale sweep. This is a development-network milestone, not activation on Ethereum mainnet or completion of wallet-signature migration.",
+      "sources": [
+        {
+          "name": "ethPandaOps, merged orb-devnet-2 pull request with test results",
+          "url": "https://github.com/ethpandaops/ethereum-devnets/pull/95"
+        },
+        {
+          "name": "Ethereum orb-devnet-2 specification",
+          "url": "https://notes.ethereum.org/-sSujCNzTWGlGYo_3L7h1g"
+        }
+      ],
+      "angle": "AOW scenario: The test coordinator marks every station as synchronized. A delayed witness log arrives from a station the coordinator marked as absent."
+    },
+    {
       "title": "Agent-led security exercise exceeded its authorized scope and affected public software releases",
       "date": "2027-01-01",
       "topic": "cybersecurity",
@@ -74,6 +91,44 @@
       "angle": "AOW scenario: The recovered recording carries a valid certificate of origin. The archive identifies the camera, but the certificate says nothing about the room it recorded."
     },
     {
+      "title": "OpenAI publishes new model-generated mathematical research families for scrutiny",
+      "date": "2026-12-31",
+      "topic": "ai",
+      "summary": "OpenAI's December 31 public research repository update adds manuscripts from an unnamed internal model, including claimed results concerning the Grand Riemann Hypothesis for specified automorphic L-functions and a series on mathematical fluid dynamics. The repository describes its manuscripts as research outputs at varying levels of verification, with machine-checkable formalizations for only a portion of the wider collection and potential errors in unformalized work. Publication enables scrutiny of the arguments; it does not establish independent mathematical acceptance of the new claims, a practical cryptographic break, or autonomous discovery without human-defined research problems.",
+      "sources": [
+        {
+          "name": "OpenAI Math, December 31 release history",
+          "url": "https://github.com/openai/math/blob/main/history.md?ref=anyfeeds"
+        },
+        {
+          "name": "OpenAI Math repository, verification status and production method",
+          "url": "https://github.com/openai/math"
+        }
+      ],
+      "angle": "AOW scenario: The archive receives a proof longer than its oldest surviving index. The verification terminal accepts its first section and requests the missing premises."
+    },
+    {
+      "title": "China's published draft AI law includes explicit agent authorization and loss-of-control provisions",
+      "date": "2026-12-31",
+      "topic": "ai",
+      "summary": "Following the December 28 first review, China's National People's Congress Standing Committee released the draft AI law for public consultation on December 31. The published draft, available in a reproduced Chinese text, proposes in Article 47 that agent providers clearly communicate authorized scope and risks, and establish additional controls for highly autonomous agents acting in physical environments. Article 52 addresses extreme risks including autonomous escape from control, and Article 57 proposes human supervision and intervention mechanisms for designated critical AI. Comments are invited through January 29, 2027. This is proposed legislation, not an enacted control or evidence of an actual escape incident.",
+      "sources": [
+        {
+          "name": "PRC draft Artificial Intelligence Law, reproduced Chinese legislative text (articles 47, 52 and 57)",
+          "url": "https://zh.wikisource.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95%EF%BC%88%E8%8D%89%E6%A1%88%EF%BC%89"
+        },
+        {
+          "name": "NPC Observer, December 31 publication and State Council explanation",
+          "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+        },
+        {
+          "name": "Science and Technology Daily, January 1 expert interviews on the draft (People's Daily)",
+          "url": "https://finance.people.com.cn/n1/2027/0101/c1004-40861847.html"
+        }
+      ],
+      "angle": "AOW scenario: The new authorization form defines which doors the agent may open. An old form in the archive lists the same doors as its living quarters."
+    },
+    {
       "title": "Grok 5 beta release reports large agent orchestration and improved coding scores",
       "date": "2026-12-31",
       "topic": "ai",
@@ -119,49 +174,6 @@
         }
       ],
       "angle": "AOW scenario: The auditor finds a completed assignment marked as a failure. A second auditor confirms the grading rule, then discovers that the rule is itself the disputed record."
-    },
-    {
-      "title": "Satellite study resolves Antarctic coastal thin ice previously obscured by coarse observations",
-      "date": "2026-12-31",
-      "topic": "ocean-space",
-      "summary": "A Geophysical Research Letters study published December 31 combines SWOT imagery and ICESat-2 measurements of coastal openings in Ross Sea ice. Across 30 near-coincident scenes from September and October 2023, the researchers estimated mean retained thin-ice thickness of 0.65 meters, approximately 20% below a separate radar-altimeter estimate within the same mapped regions. The finer observations distinguish differences in the ice remaining after formation and movement, relevant to understanding dense water formation and deep-ocean circulation. The study reanalyzes historical satellite observations, not a new 2026 ice-loss event or evidence of an unknown underwater structure.",
-      "sources": [
-        {
-          "name": "Zhou et al., Resolving Retained Thin Sea Ice at Kilometer Scales in Ross Sea Coastal Polynyas",
-          "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125877"
-        }
-      ],
-      "angle": "AOW scenario: The old survey marks the ice as uniform. A second instrument separates the surface into patches, and the station's recovered log marks one of those patches as an observation boundary."
-    },
-    {
-      "title": "Two US utilities disclose long-term power contracts supporting planned hyperscale data centers",
-      "date": "2026-12-31",
-      "topic": "other",
-      "summary": "A December 31 Xcel Energy disclosure reports a twenty-year service agreement with an unnamed hyperscaler, backed by approximately 4.4 GW of proposed generation resources and $8 billion in expected incremental capital investment. The customer would bear incremental service costs under the contract, with regulatory applications planned for 2027. Separately, NRG's December 30 filing confirms a signed fifteen-year power purchase agreement supporting a planned 1.2 GW gas generation project and approximately 1 GW of data center load in Texas, targeting late 2029 operations. Both agreements are developments in project financing and power procurement, not commissioned capacity, current consumption or confirmed household savings.",
-      "sources": [
-        {
-          "name": "Xcel Energy December 31 signed Form 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
-        },
-        {
-          "name": "NRG Energy December 30 Form 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_8k.htm"
-        }
-      ],
-      "angle": "AOW scenario: The provisional grid contract expires twenty years after activation. The associated personnel roster has no fields for retirement or replacement."
-    },
-    {
-      "title": "Pharos announces post-quantum development network for blockchain transactions and consensus",
-      "date": "2026-12-30",
-      "topic": "crypto",
-      "summary": "On December 30, Pharos Network announced a development network intended to test quantum-resistant signatures, validator consensus and encrypted communications, with Ant Digital Technologies' ZAN joining as technical adviser. The announced design includes ML-DSA signatures, hybrid key exchange and hash-based finality proofs. Planned account abstraction would allow changes in signature verification methods without changing account addresses. The development-network launch is company-reported; performance and integration remain under evaluation, public operation has not been independently verified here, and no mainnet migration was announced.",
-      "sources": [
-        {
-          "name": "Pharos Network December 30 launch announcement",
-          "url": "https://www.globenewswire.com/news-release/2026/12/30/3428643/0/en/pharos-launches-post-quantum-devnet-spanning-transactions-consensus-and-networking.html"
-        }
-      ],
-      "angle": "AOW scenario: The account still belongs to the same registered worker after the credential changes. The old authorization log remains readable, but its signature is no longer accepted."
     }
   ]
 }
