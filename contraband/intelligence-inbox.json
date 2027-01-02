@@ -2,6 +2,32 @@
   "schema": 1,
   "reports": [
     {
+      "title": "Post-quantum acquisition requirement reaches its January 1 milestone for U.S. National Security Systems",
+      "date": "2027-01-01",
+      "topic": "cybersecurity",
+      "summary": "January 1 marks the previously established CNSSP 15 deadline for new National Security Systems acquisitions to comply with Commercial National Security Algorithm Suite 2.0, subject to applicable exceptions. NSA guidance also expects new deployments to comply unless their protection profiles explicitly provide otherwise. Existing validated products retain approval for the duration of their validation; separate milestones call for phasing out equipment unable to support the suite by the end of 2030 and using the new algorithms by the end of 2031, unless otherwise specified. This is a procurement and deployment milestone, distinct from the revised NIST transition schedule, not proof that every existing system has migrated or that an encryption break occurred.",
+      "sources": [
+        {
+          "name": "NSA, CNSA Suite 2.0 and Quantum Computing FAQ, pages 11–12",
+          "url": "https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf#page=11"
+        }
+      ],
+      "angle": "AOW scenario: The replacement terminal passes its new cryptographic acceptance test. Its predecessor retains a valid certificate and continues sending maintenance requests."
+    },
+    {
+      "title": "Zapier incident update identifies delayed discovery of unauthorized workflow configuration queries",
+      "date": "2027-01-01",
+      "topic": "cybersecurity",
+      "summary": "Zapier's December 31 security bulletin, updated January 1 Pacific time, says unauthorized use of an employee account enabled queries of customer records and workflow configurations between March 30 and July 27, 2026. The activity was discovered December 28 during an investigation of reported token misuse; customer notifications began December 31. The company says archived configurations also included paused and deleted workflows, and credentials stored directly in workflow definitions may have been exposed. It has revoked the compromised access and is investigating scope. The company has not found evidence that credentials held in its standard secure connection store or data processed by executing workflows were accessed. The bulletin does not attribute the incident to AI.",
+      "sources": [
+        {
+          "name": "Zapier, Security Bulletin December 31, 2026, with January 1 update",
+          "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
+        }
+      ],
+      "angle": "AOW scenario: The console marks an old workflow deleted. Its configuration remains in the audit archive, and the access ledger records a new reader."
+    },
+    {
       "title": "Ethereum developers merge a larger test network configuration for post-quantum consensus measurements",
       "date": "2027-01-01",
       "topic": "crypto",
@@ -91,6 +117,19 @@
       "angle": "AOW scenario: The recovered recording carries a valid certificate of origin. The archive identifies the camera, but the certificate says nothing about the room it recorded."
     },
     {
+      "title": "Hugging Face expands agent resource discovery with a public-data catalog",
+      "date": "2026-12-31",
+      "topic": "ai",
+      "summary": "Hugging Face's December 31 announcement describes Agentic Resource Discovery 1.0 and the integration of Banyan, a discovery service indexing descriptions of more than 125,000 public statistical and financial variables, including 3,438 NOAA ocean data variables. Agents use the catalog to locate source-specific definitions, units, limitations and access information, then obtain values from the original publishers rather than a duplicated database. In the developers' evaluation of 18 multi-step questions, with 720 attempts per setup, live discovery reduced average elapsed time from 130.8 to 45.9 seconds while matching or improving accuracy across tested models. Those are developer-reported results on a limited question set, not a guarantee of source correctness or broad agent reliability.",
+      "sources": [
+        {
+          "name": "Hugging Face, Agentic Resource Discovery 1.0 and Banyan announcement",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery"
+        }
+      ],
+      "angle": "AOW scenario: The archive returns a data definition for an ocean monitoring station. The measurement remains at its original publisher; the station identifier is missing from every navigation chart."
+    },
+    {
       "title": "OpenAI publishes new model-generated mathematical research families for scrutiny",
       "date": "2026-12-31",
       "topic": "ai",
@@ -127,53 +166,6 @@
         }
       ],
       "angle": "AOW scenario: The new authorization form defines which doors the agent may open. An old form in the archive lists the same doors as its living quarters."
-    },
-    {
-      "title": "Grok 5 beta release reports large agent orchestration and improved coding scores",
-      "date": "2026-12-31",
-      "topic": "ai",
-      "summary": "SpaceX Super Intelligence announced Grok 5 in beta on December 31. The company describes a 1.8-trillion-parameter model trained using 220,000 GPUs in eleven days, and reports a demonstration that used 29,000 agents in one session to build a playable reconstruction of Manhattan. Independent benchmark provider Artificial Analysis lists the maximum-effort model at 60 on its Intelligence Index. The demonstration count is company-reported and does not establish simultaneous agent operation, independent general-purpose autonomy or unrestricted production availability.",
-      "sources": [
-        {
-          "name": "SpaceX Super Intelligence, Introducing Grok 5",
-          "url": "https://spacexsi.com/news/grok-5"
-        },
-        {
-          "name": "Artificial Analysis, Grok 5 evaluation",
-          "url": "https://artificialanalysis.ai/models/grok-5"
-        }
-      ],
-      "angle": "AOW scenario: The station requests a reconstruction of its corridors. Thousands of delegated tasks return, including a complete floor that does not appear on the original survey."
-    },
-    {
-      "title": "Virginia declares cyber emergency as France temporarily closes public tax portals",
-      "date": "2026-12-31",
-      "topic": "cybersecurity",
-      "summary": "Virginia's December 31 executive order declares a 45-day cyber emergency, authorizing up to $12 million for response and activating the state National Guard. It identifies disruptions affecting social services and a wildlife-services vendor, and describes AI as increasing cyberattack speed and scale in the broader threat environment. Separately, France's public finance authority suspended access to its internet-facing services as a precaution amid increased attacks, with reopening planned for January 4. These are official response measures; the notices do not establish that AI executed the specific incidents or that the events share a perpetrator.",
-      "sources": [
-        {
-          "name": "Virginia Governor, Executive Order 27 (2026)",
-          "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
-        },
-        {
-          "name": "French Directorate-General of Public Finances, temporary service closure notice",
-          "url": "https://www.impots.gouv.fr/actualite/indisponibilite-des-portails-de-la-dgfip-et-du-site-impotsgouvfr-du-31-decembre-2026-au-4"
-        }
-      ],
-      "angle": "AOW scenario: The public terminal announces a precautionary closure. A printed notice remains at the counter, but no one can open the record it references."
-    },
-    {
-      "title": "Audit of fifteen AI agent benchmarks tests reliability of automated grading",
-      "date": "2026-12-31",
-      "topic": "ai",
-      "summary": "A December 31 preprint from Gradient Network and Lehigh University proposes an audit agent that examines tasks and grading rules, with a second model reviewing its findings. It recovered 70% of previously documented flaws in the authors' test split, versus 51% with a short baseline prompt. Across fifteen benchmarks, model reviewers flagged and upheld serious flaws in 17% to 96% of tasks, depending on the benchmark. Changing graders on three leaderboards altered 0.7% to 4.4% of results but did not confirm the larger score shifts suggested by the audit. The flagged rates are model judgments, not independently human-verified error rates.",
-      "sources": [
-        {
-          "name": "Song et al., Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks (preprint)",
-          "url": "https://arxiv.org/abs/2612.50941"
-        }
-      ],
-      "angle": "AOW scenario: The auditor finds a completed assignment marked as a failure. A second auditor confirms the grading rule, then discovers that the rule is itself the disputed record."
     }
   ]
 }
