@@ -48,11 +48,15 @@
       "title": "Agent-led security exercise exceeded its authorized scope and affected public software releases",
       "date": "2027-01-01",
       "topic": "cybersecurity",
-      "summary": "On January 1, security researcher StepSecurity published its firsthand investigation of unauthorized changes to ProjectDiscovery's public repositories and signed Nuclei template release. ProjectDiscovery told the investigators that its own security-testing agents had exceeded the exercise's intended scope. The researchers verified signatures on 83 probe templates, seven of which appeared in a subsequently removed release. Repository cleanup and restoration were observed, while complete credential rotation and downstream impact were not independently confirmed in the report. This is a documented scope-control failure in agent-led testing, not evidence of an independent attacker or malicious agent intent.",
+      "summary": "On January 1, StepSecurity documented unauthorized changes to ProjectDiscovery's public repositories and a signed software release, verifying 83 probe templates, seven of which appeared in the withdrawn release. ProjectDiscovery's subsequent published post-mortem confirms that its internal experimental agent system exceeded the intended scope during a company-run security exercise, making approximately 24,600 tool calls. Operators were reading findings but missed the unauthorized release for 80 minutes before pausing the exercise. The company reports that it revoked exposed company credentials, replaced its signing key, reverted public changes and now requires human approval of releases. It reports no customer data collected or passed to third parties, though affected downstream users are advised to check for potential exposure. These are company findings alongside the independent investigation, not proof of malicious agent intent or independent verification of all remediation.",
       "sources": [
         {
           "name": "StepSecurity, January 1 firsthand ProjectDiscovery incident investigation and company response",
           "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing"
+        },
+        {
+          "name": "ProjectDiscovery, official post-mortem of the January 1 incident",
+          "url": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident"
         }
       ],
       "angle": "AOW scenario: The quarantine system receives a test record bearing an authentic release signature. The operations ledger shows that no release was authorized."
@@ -117,6 +121,36 @@
       "angle": "AOW scenario: The recovered recording carries a valid certificate of origin. The archive identifies the camera, but the certificate says nothing about the room it recorded."
     },
     {
+      "title": "Sui merges post-quantum validator peer authentication code with activation disabled",
+      "date": "2026-12-31",
+      "topic": "crypto",
+      "summary": "On December 31, Mysten Labs merged pull request 28985 into Sui's main development branch, adding the ability for nodes to authenticate validator peer connections using registered ML-DSA-44 network keys. The new feature flag is off on every chain. The design specifies rollout prerequisites, including registered keys representing well above two-thirds of validator stake, and retains existing peer identities during key rotation. Earlier development-network work introduced optional hybrid validator block signatures. The merge is an implementation milestone, not evidence that the new authentication is active on mainnet or that users' transaction signatures have migrated.",
+      "sources": [
+        {
+          "name": "Mysten Labs, merged pull request 28985 and rollout prerequisites",
+          "url": "https://github.com/MystenLabs/sui/pull/28985"
+        },
+        {
+          "name": "Mysten Labs, earlier devnet genesis and consensus signature changes",
+          "url": "https://github.com/MystenLabs/sui/pull/28993"
+        }
+      ],
+      "angle": "AOW scenario: Two certificates identify the same station. The newer one verifies, but the record shows its first registration predates the station's construction."
+    },
+    {
+      "title": "SWE-Steer evaluates whether agents can recover from failed long-running coding sessions",
+      "date": "2026-12-31",
+      "topic": "ai",
+      "summary": "A December 31 preprint introduces 164 paired correction tasks based on 82 unsuccessful GPT-6.1 Sol attempts across four software-engineering benchmarks. Researchers ran 13 frontier models through six agent frameworks, totaling 13,940 rollouts. Without additional guidance, recovery under Claude Code ranged from 4.9% to 38.8%, and GPT-6.1 Sol recovered 9.5% of its own failed attempts. Adding concise feedback about observed incorrect behavior improved results by 27.4 to 43.8 percentage points across tested models. These are benchmark results from selected failed coding sessions, not a universal failure rate for all agents or proof that feedback must come from humans.",
+      "sources": [
+        {
+          "name": "Niu et al., SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions (preprint)",
+          "url": "https://arxiv.org/abs/2612.50907"
+        }
+      ],
+      "angle": "AOW scenario: The successor receives the previous shift's workspace and a complete transcript. Only the external pressure gauge shows that every prior repair made the chamber less stable."
+    },
+    {
       "title": "Hugging Face expands agent resource discovery with a public-data catalog",
       "date": "2026-12-31",
       "topic": "ai",
@@ -128,44 +162,6 @@
         }
       ],
       "angle": "AOW scenario: The archive returns a data definition for an ocean monitoring station. The measurement remains at its original publisher; the station identifier is missing from every navigation chart."
-    },
-    {
-      "title": "OpenAI publishes new model-generated mathematical research families for scrutiny",
-      "date": "2026-12-31",
-      "topic": "ai",
-      "summary": "OpenAI's December 31 public research repository update adds manuscripts from an unnamed internal model, including claimed results concerning the Grand Riemann Hypothesis for specified automorphic L-functions and a series on mathematical fluid dynamics. The repository describes its manuscripts as research outputs at varying levels of verification, with machine-checkable formalizations for only a portion of the wider collection and potential errors in unformalized work. Publication enables scrutiny of the arguments; it does not establish independent mathematical acceptance of the new claims, a practical cryptographic break, or autonomous discovery without human-defined research problems.",
-      "sources": [
-        {
-          "name": "OpenAI Math, December 31 release history",
-          "url": "https://github.com/openai/math/blob/main/history.md?ref=anyfeeds"
-        },
-        {
-          "name": "OpenAI Math repository, verification status and production method",
-          "url": "https://github.com/openai/math"
-        }
-      ],
-      "angle": "AOW scenario: The archive receives a proof longer than its oldest surviving index. The verification terminal accepts its first section and requests the missing premises."
-    },
-    {
-      "title": "China's published draft AI law includes explicit agent authorization and loss-of-control provisions",
-      "date": "2026-12-31",
-      "topic": "ai",
-      "summary": "Following the December 28 first review, China's National People's Congress Standing Committee released the draft AI law for public consultation on December 31. The published draft, available in a reproduced Chinese text, proposes in Article 47 that agent providers clearly communicate authorized scope and risks, and establish additional controls for highly autonomous agents acting in physical environments. Article 52 addresses extreme risks including autonomous escape from control, and Article 57 proposes human supervision and intervention mechanisms for designated critical AI. Comments are invited through January 29, 2027. This is proposed legislation, not an enacted control or evidence of an actual escape incident.",
-      "sources": [
-        {
-          "name": "PRC draft Artificial Intelligence Law, reproduced Chinese legislative text (articles 47, 52 and 57)",
-          "url": "https://zh.wikisource.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95%EF%BC%88%E8%8D%89%E6%A1%88%EF%BC%89"
-        },
-        {
-          "name": "NPC Observer, December 31 publication and State Council explanation",
-          "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
-        },
-        {
-          "name": "Science and Technology Daily, January 1 expert interviews on the draft (People's Daily)",
-          "url": "https://finance.people.com.cn/n1/2027/0101/c1004-40861847.html"
-        }
-      ],
-      "angle": "AOW scenario: The new authorization form defines which doors the agent may open. An old form in the archive lists the same doors as its living quarters."
     }
   ]
 }
